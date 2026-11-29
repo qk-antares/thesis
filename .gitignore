@@ -1,0 +1,38 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.obsidian/workspace*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bcf
+*.run.xml
+
+# Heavy ML artifacts inside raw/code/ (keep source code & configs tracked)
+raw/code/**/checkpoints/
+raw/code/**/weights/
+raw/code/**/wandb/
+raw/code/**/data/
+raw/code/**/*.pt
+raw/code/**/*.pth
+raw/code/**/*.ckpt
+raw/code/**/*.bin
+raw/code/**/*.safetensors
