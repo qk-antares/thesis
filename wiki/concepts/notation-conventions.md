@@ -33,7 +33,22 @@ tags:
 | 全局文献推荐 | Global Citation Recommendation | — | 研究点二任务名 |
 | 信息泄漏 | Information Leakage | — | 时序批训练防泄漏核心术语 |
 
-## 2. 全局数学符号表（重点对齐第 4 章 / TGN）
+## 2. 全局数学符号表（第 3 章与第 4 章符号严格隔离不冲突）
+
+### 2.1 第 3 章符号（研究点一 `CiteGRAG`：局部文献推荐）
+
+| 符号 | 含义 | 说明与备注 |
+| :--- | :--- | :--- |
+| $\mathcal{G}_{\mathrm{cite}} = (\mathcal{V}, \mathcal{E}, \mathcal{A})$ | 带时间与施引句属性的静态/历史有向引文图 | 边属性 $\mathcal{A}(e)$ 含历史施引句 $c_{u\to v}$ |
+| $x = (T_x, A_x, C_x)$ | 局部引文查询样本 | 含标题 $T_x$、摘要 $A_x$ 与含 `[ref]` 的局部上下文 $C_x$ |
+| $\mathbf{u}_n^{(T)}, \mathbf{u}_n^{(A)}, \mathbf{u}_x^{(C)}$ | 冻结 `Paragraph Encoder` 输出的字段 768 维向量 | 标题、摘要、局部上下文向量 |
+| $\mathbf{v}_n, \mathbf{h}_x, \mathbf{q}_x$ | 候选基础特征、Query 层级融合表征与投影查询向量 | $\mathbf{v}_n = \mathbf{u}_n^{(T)} + \mathbf{u}_n^{(A)}$，$\mathbf{q}_x = \mathbf{W}^q \mathbf{h}_x + \mathbf{b}^q$ |
+| $\mathbf{c}_n, \mathbf{p}_n$ | 1 跳邻域聚合候选表示与重建伪查询嵌入 | $\mathbf{p}_n = \operatorname{MLP}(\mathbf{c}_n)$ |
+| $\mathbf{I}_q, \mathbf{I}_e \in \Delta^3$ | 查询上下文与历史施引边的 3 类软引用意图分布 | `Background / Method / Result Comparison`（`SciCite`） |
+| $w(q, e)$ | 意图与语义联合驱动的图扩充边权重 | $\alpha \cos(\mathbf{e}_q^{(C)}, \mathbf{e}_{\text{cite}}(e)) + (1-\alpha)\cos(\mathbf{I}_q, \mathbf{I}_e)$ |
+| $V_{K_1}(x), E_{K_2}(x)$ | 阶段一召回种子集与阶段二图扩充剪枝候选集 | 默认 $K_1=50/100$，$K_2=20$ |
+
+### 2.2 第 4 章符号（研究点二：时序图全局引文链接预测 / TGN）
 
 | 符号 | 含义 | 说明与备注 |
 | :--- | :--- | :--- |

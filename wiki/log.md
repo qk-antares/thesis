@@ -17,3 +17,13 @@
 - **Inputs**: `raw/proposal/研究背景.md`、`raw/proposal/研究现状.md`、`raw/proposal/研究点二：时序图增强的引文链接预测模型.md`、`raw/proposal/基于引文网络的学术文献个性化推荐系统.md`、`raw/literature/2020_arXiv_TGN.pdf`、`raw/literature/2024_SDU-AAAI_TGN-TRec.pdf`、`raw/literature/tgn-notes/*`
 - **Pages**: 新建 `wiki/sources/rossi-2020-tgn.md`、`wiki/sources/shen-2024-tgn-trec.md`、`wiki/sources/proposal-background-and-survey.md`、`wiki/methods/tgn-framework.md`、`wiki/methods/tgn-trec.md`、`wiki/concepts/academic-paper-recommendation.md`、`wiki/concepts/notation-conventions.md`、`wiki/own-work/rp1-local-citation-recommendation.md`、`wiki/own-work/rp2-temporal-citation-link-prediction.md`、`wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/syntheses/tgn-to-citation-recommendation-evolution.md`；更新 `thesis/profile.md`、`thesis/references.bib`、`wiki/index.md`
 - **Notes**: 确立全局题目《图结构增强的学术文献推荐方法》及“局部推荐（第 3 章）+ 全局时序图推荐（第 4 章）+ 原型系统（第 5 章）”主线；识别出研究点二与 `TGN-TRec (2024)` 的关键差异化打磨点、时间编码 $\phi(t)$ 维度表述冲突（`needs-review`）以及防信息泄漏更新顺序中的梯度链路核验需求。
+
+## [2026-11-29] ingest | 摄入局部文献推荐与 GraphRAG 9 篇核心文献并评估研究点一方案
+- **Inputs**: `raw/literature/2021_Scientometrics_SCR-NTR.pdf`、`2022_arXiv_HAtten.pdf`、`2024_ACL_SymTax.pdf`、`2024_LREC-COLING_ILCiteR.pdf`、`2024_NeurIPS_HippoRAG.pdf`、`2025_ICML_HippoRAG2.pdf`、`2025_EMNLP_CiteBART.pdf`、`2025_KDD_LitFM.pdf`、`2026_WWW_CiteRAG.pdf` 及 `paper-read-notes/*`、`graph-rag-notes/*`
+- **Pages**: 新建 9 篇 `wiki/sources/`、5 篇 `wiki/methods/`、1 篇 `wiki/concepts/`（Transformer 架构）、1 篇 `wiki/syntheses/`（局部引文推荐五大范式）；更新 `wiki/own-work/rp1-local-citation-recommendation.md`、`thesis/references.bib`、`wiki/index.md`
+- **Notes**: 完成研究点一“HAtten+LitFM 召回 → 引用意图引导 GraphRAG 扩充 → LLM 重排”构想的知识库沉淀与可行性评估，标记 5 项核心技术隐患（字段不对称与端到端反传显存、施引边方向与时间防泄露、轻量级意图排序替代在线 LLM、小模型生成标题门槛与序号选排、`ArSyTa/LitFM-CS` 基准适配）供用户决策。
+
+## [2026-11-29] query | 研究点一 (/grill-me) 技术实现方案定稿为 CiteGRAG
+- **Inputs**: 用户 6 轮决策确认（`LitFM-CS`/`ArSyTa` 子集与单卡 24G–48G LoRA 算力、冻结 `SciBERT`/`SPECTER2` 离线字段向量 + 可训字段 `Document Encoder`、`LitFM` 图召回、出边+时间受限入边/共引 1~2 跳扩展、`SciCite` 3 类软意图分布、Top-20 证据增强 `Qwen2.5-7B`/`Qwen3-8B` Listwise 编号重排、模板五节紧凑结构）
+- **Pages**: 更新 `wiki/own-work/rp1-local-citation-recommendation.md`（升为 `verified`）、`wiki/concepts/notation-conventions.md`（补全第 3 章无冲突数学符号表）、`thesis/profile.md`、`wiki/index.md`
+- **Notes**: 研究点一技术路线已与第 3 章结构模板和第 4 章时序图符号完全对齐，下一步可直接启动第 1 章/第 3 章写作或研究点一代码实现。
