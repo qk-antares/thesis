@@ -42,8 +42,8 @@
 
 ## 5. 跨文献综合与研究脉络 (`syntheses/`)
 
-- [从 TGN 到动态引文推荐的技术演进与差异对比](syntheses/tgn-to-citation-recommendation-evolution.md) — 横向对比 TGN、TGN-TRec 与本文研究点二的核心机制、损失函数与创新切入点。
-- [局部文献推荐（LCR）五大技术范式演进综合](syntheses/local-citation-recommendation-paradigms.md) — 汇总双模态融合、纯文本预取精排、图扩充、证据/生成式与 GraphRAG/LLM 五大流派及研究点一定位。
+- [从 TGN 到动态引文推荐的技术演进与差异对比](syntheses/tgn-to-citation-recommendation-evolution.md) — 对比 TGN、TGN-TRec 与第 3 章研究点一的表示学习设计及其对第 4 章推荐的支撑。
+- [局部文献推荐（LCR）五大技术范式演进综合](syntheses/local-citation-recommendation-paradigms.md) — 汇总五大技术范式，定位第 4 章研究点二及其与第 3 章表示学习的衔接。
 
 ## 6. 学院规范与范文提炼 (`style-guides/`)
 

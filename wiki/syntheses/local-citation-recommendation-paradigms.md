@@ -3,7 +3,7 @@ title: "局部文献推荐（LCR）五大技术范式演进综合"
 type: synthesis
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - wiki/sources/qiu-2021-scr-ntr.md
   - wiki/sources/gu-2022-hatten.md
@@ -19,9 +19,9 @@ tags:
   - literature-review
 ---
 
-# 局部文献推荐（LCR）五大技术范式演进与本文研究点一契合分析
+# 局部文献推荐（LCR）五大技术范式演进与本文研究点二契合分析
 
-本综合页系统梳理了已摄入的 9 篇文献在**局部文献推荐与图增强检索**脉络中的演进关系，直接支撑**第 1 章 1.2 节研究现状**与**第 3 章研究点一方法论证**。
+本综合页系统梳理了已摄入的 9 篇文献在**局部文献推荐与图增强检索**脉络中的演进关系，直接支撑**第 1 章 1.2 节研究现状**与**第 4 章研究点二方法论证**。当前研究点二统一支持局部与全局推荐，并承接第 3 章研究点一输出的融合文献表示。
 
 ## 1. 技术演进五大流派对比矩阵
 
@@ -33,7 +33,7 @@ tags:
 | **4. 证据驱动 / 参数生成** | [ILCiteR](../sources/ghosh-roy-2024-ilciter.md) (2024)<br>[CiteBART](../sources/celik-2025-citebart.md) (2025) | `ILCiteR`：历史施引原句证据库<br>`CiteBART`：`<mask>` 局部+全局文本 | 长度条件词法/语义集成；BART 跨度去噪生成 | `ILCiteR` 免训练可解释；`CiteBART` 端到端高精度 | `ILCiteR` 无法冷启动新论文；`CiteBART` **闭库且耗时长** |
 | **5. GraphRAG / 多级 LLM RAG** | [HippoRAG 1](../sources/jimenez-gutierrez-2024-hipporag.md)/[2](../sources/jimenez-gutierrez-2025-hipporag2.md) (24/25)<br>[LitFM](../sources/zhang-2025-litfm.md) (2025)<br>[CiteRAG](../sources/zheng-2026-citerag.md) (2026) | `LitFM`：引文图+伪查询+LoRA LLM<br>`CiteRAG`：三层级全文+SFT 生成器<br>`HippoRAG`：OpenKG+段落节点+PPR | 伪查询图检索 / 多级 RRF / 联想 PPR + LLM 精排生成 | 低幻觉、支持持续增量更新与跨步推理 | `LitFM` 图检索用冻结 BERT 且重排偏篇级；`CiteRAG` **完全未用引文图**；`HippoRAG` 未针对引文意图加权 |
 
-## 2. 本文研究点一的生态位与差异化切入点
+## 2. 本文研究点二的生态位与差异化切入点
 
 将[研究点二（意图引导的文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)置于上述坐标中，其核心理论站位清晰且有说服力：
 - **承接第 3 章[研究点一](../own-work/rp1-paper-representation-learning.md)融合表示 + `LitFM`（伪查询召回）+ `HAtten`（Query 层级编码）**：在消费第 3 章门控融合表示的基础上做伪查询重建，既弥补 `HAtten` 无图结构与 `LitFM` 仅用冻结篇级 BERT 的双重短板，又避免重复邻域平滑；

@@ -3,7 +3,7 @@ title: "Ghosh Roy & Han (2024) ILCiteR: 基于证据的可解释零训练局部�
 type: source
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - raw/literature/2024_LREC-COLING_ILCiteR.pdf
   - raw/literature/paper-read-notes/2024_LREC-COLING_ILCiteR.md
@@ -28,6 +28,6 @@ tags:
 - 流程：BM25 预取候选证据 → 按 Query 长度阈值（50 tokens）条件分流（短查询用双词法集成，长查询融入 `SciBERT` 语义排序）→ 按“最小证据排名 → 总支持度 → 年份”对论文排序并附带支撑原句。
 - 实证发现：**无条件对短实体查询引入未微调 SciBERT 反而显著降点**，条件分流最优。
 
-## 2. 局限性与对研究点一的启发
+## 2. 局限性与对研究点二的启发
 - **重要启发**：`ILCiteR` 证明了**“他人历史施引原句（Evidence Spans / Citing Sentences）”承载极高价值的引文对齐信号与可解释性**！这直接印证了[研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)扩充阶段“利用历史施引句决定扩充走哪条边”的设计直觉。
 - **局限**：仅做字面精确去重导致同义证据碎片化；未结合论文全局摘要上下文；纯依赖已有证据库无法覆盖从未被引用过的新论文。

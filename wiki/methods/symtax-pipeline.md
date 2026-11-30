@@ -3,7 +3,7 @@ title: "SymTax 三阶段局部引文推荐剖析"
 type: method
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - raw/literature/2024_ACL_SymTax.pdf
   - raw/literature/paper-read-notes/2024_ACL_SymTax.md
@@ -30,6 +30,6 @@ tags:
    - 分类支路：将扁平 `arXiv` 类映射到层次 `ACM CCS98` 树（`SciBERT` 配向量均值融合，`SPECTER` 配 `GAT/APPNP` 图融合），投影至庞加莱球（$d=512$）计算双曲分离度 $s(e_q, e_c)$；
    - 用 Triplet Loss（$m=0.1$）端到端训练。
 
-## 2. 对研究点一的启发
+## 2. 对研究点二的启发
 - `SymTax` 消融证明了**仅靠图扩充就能带来巨大召回跃升**（`ArSyTa` R@50 从 `0.3105` 升至 `0.5029`），且无需训练百万级全图 GNN（仅需 ~5GB 显存）。
-- 缺点在于其扩充只看“1 跳出度频次”，忽略了用户当前引用句的细粒度意图，这正是研究点一结合[HippoRAG 联想图思路](hipporag-ppr-memory.md)与历史施引句排序的突破口。
+- 缺点在于其扩充只看“1 跳出度频次”，忽略了用户当前引用句的细粒度意图，这正是研究点二结合[HippoRAG 联想图思路](hipporag-ppr-memory.md)与历史施引句排序的突破口。

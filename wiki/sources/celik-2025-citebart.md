@@ -3,7 +3,7 @@ title: "Çelik & Tekir (2025) CiteBART: 基于生成式预训练的端到端局�
 type: source
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - raw/literature/2025_EMNLP_CiteBART.pdf
   - raw/literature/paper-read-notes/2025_EMNLP_CiteBART.md
@@ -30,4 +30,4 @@ tags:
 
 ## 2. 局限性与本文定位
 - **局限**：无法推荐未在训练集出现过的新论文（**闭库限制**），存在同名作者同年歧义，且在大数据集上持续预训练需 8~15 天。
-- **本文定位**：第 1 章综述与第 3 章实验的重要 SOTA 对比路线（代表“纯参数化生成式”分支，反衬出“图检索+RAG 重排”在**新论文可扩展性与防幻觉**上的必要性）。
+- **本文定位**：第 1 章综述与第 4 章推荐实验的重要 SOTA 对比路线（代表“纯参数化生成式”分支，反衬出“图检索+RAG 重排”在**新论文可扩展性与防幻觉**上的必要性）。

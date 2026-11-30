@@ -3,7 +3,7 @@ title: "Jiménez Gutiérrez et al. (2025) HippoRAG 2: 融合段落节点与识�
 type: source
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - raw/literature/2025_ICML_HippoRAG2.pdf
   - raw/literature/graph-rag-notes/2025_ICML_HippoRAG2.md
@@ -30,5 +30,5 @@ tags:
   3. **识别记忆（Triple Filtering）**：由 LLM 过滤相关三元组后与全局段落弱种子联合运行 PPR。
 - 首次在事实记忆、语义理解与多跳联想三大维度上全面超越最强 7B 稠密检索 `NV-Embed-v2`（多跳 `2Wiki` R@5 达 `90.4` vs `76.5`）。
 
-## 2. 对研究点一的参考价值
+## 2. 对研究点二的参考价值
 - 印证了**“查询应匹配带有关系语境的边/三元组（Query-to-Triple / Query-to-Citing-Sentence），而非仅匹配孤立节点”**，以及保留原文段落/摘要信号的重要性。

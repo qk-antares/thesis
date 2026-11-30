@@ -3,7 +3,7 @@ title: "Zhang et al. (2025) LitFM: 面向引文图的检索增强结构感知文
 type: source
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - raw/literature/2025_KDD_LitFM.pdf
   - raw/literature/paper-read-notes/2025_KDD_LitFM.md
@@ -30,6 +30,6 @@ tags:
   3. 构建覆盖 Medicine（210 万节点）、CS（34 万节点，**含局部引用句及前后句上下文**）、Physics（5.9 万节点）三大基准。
 - 图检索器在 CS/Physics/Medicine 的 P@10 上大幅超越 `G-Retriever` 与 `GRAG`；`LitFM-13B` 在六类任务平均超越 `GPT-4o` 等基线。
 
-## 2. 局限性与对研究点一的关联（关键核查！）
+## 2. 局限性与对研究点二的关联（关键核查！）
 - **重要细节**：LitFM 原版 Graph Retriever 的节点特征是**静态冻结 `BERT-base-uncased(T_i)+BERT(A_i)`**，且在 5 类 LLM 微调任务中，`Citation Recommendation` 输入的是**篇级标题+摘要及 10 选 1 候选**，并非针对百万库局部上下文的位置级检索！
 - [研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)在召回阶段借鉴其**伪查询重建与 InfoNCE 对比损失**思想（构建于第 3 章融合文献表示 $\mathbf{z}_n(t)$ 之上，省去重复邻域均值聚合，并将 Query 侧升级为 `HAtten` 层次化编码器）。

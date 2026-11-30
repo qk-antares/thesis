@@ -3,7 +3,7 @@ title: "LitFM 图检索器与多任务知识注入基座剖析"
 type: method
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source:
   - raw/literature/2025_KDD_LitFM.pdf
   - raw/literature/paper-read-notes/2025_KDD_LitFM.md
@@ -20,7 +20,9 @@ tags:
 - **对应文献**：[Zhang et al. (2025) LitFM](../sources/zhang-2025-litfm.md)（`Zhang2025LitFM`）
 - **关联页面**：[CiteRAG](citerag-multi-level-rag.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
-## 1. 自监督图检索器核心公式（研究点一召回阶段拟复用）
+## 1. 原版自监督图检索器核心公式与研究点二的借鉴边界
+> 以下公式描述 `LitFM` 原方法。本文第 4 章[研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)仅借鉴伪查询重建与 InfoNCE/重建联合训练目标，在第 3 章融合文献表示上进行候选投影与伪查询重建，不再重复执行原版的 1 层邻域均值聚合。
+
 1. **初始特征与查询编码**：原版用冻结 `BERT-base-uncased` 编码节点 $z_i = LM(T_i) + LM(A_i) \in \mathbb{R}^{768}$，查询投影 $q_x = W^q LM(x) + b^q \in \mathbb{R}^{d_1}$。
 2. **1 层邻居感知候选表示（Graph Augmentation）**：
    $$c_j = W^{c1} z_j + \frac{1}{|N(j)|}\sum_{k \in N(j)} W^{c2} z_k + b^c \in \mathbb{R}^{d_1}$$
