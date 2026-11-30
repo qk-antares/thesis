@@ -42,3 +42,8 @@
 - **Inputs**: 用户重构决策（第 3 章改为“文本+时序门控融合文献表示学习”，第 4 章改为“基于第 3 章表示与单/多意图 GraphRAG 的统一局部/全局文献推荐”，第 4 章召回不再重复做 LitFM 邻域均值聚合，全局模式显式构造多意图向量）
 - **Pages**: 新建 `wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`（替代旧命名文件）；更新 `wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/concepts/academic-paper-recommendation.md`、`wiki/concepts/notation-conventions.md`、`wiki/methods/*`、`wiki/sources/*`、`wiki/syntheses/*`、`wiki/index.md`、`thesis/profile.md`、`thesis/drafts/00_abstract.md`
 - **Notes**: 完成全库因果递进对齐（表示学习 → 意图推荐 → 原型系统），并同步重写中英文摘要草稿。
+
+## [2026-11-30] write | 敲定方法命名并精简润色论文摘要（`thesis/drafts/00_abstract.md`）
+- **Inputs**: 用户确认的两个研究点名称（“时序网络增强的文献表示学习方法”、“引用意图引导的学术文献推荐模型”）、摘要第一段修改版、`raw/proposal/摘要草稿.md` 及三篇模板篇幅基准
+- **Pages**: 更新 `thesis/drafts/00_abstract.md`、`thesis/profile.md`、`wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`、`wiki/index.md`
+- **Notes**: 对齐总起段与 3 项主要贡献的简明表达，控制篇幅贴合实验室模板区间。

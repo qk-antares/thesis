@@ -36,8 +36,8 @@
 
 ## 4. 个人研究与实验账本 (`own-work/`)
 
-- [研究点一：融合文本语义与时序网络特征的学术文献表示学习方法](own-work/rp1-paper-representation-learning.md) — 对应第 3 章，采用“冻结 SciBERT + 层级文本编码”与“TGN 连续时间动态图”双分支门控融合，输出 $\mathbf{z}_n(t)$ 支撑下游任务与第 4 章。
-- [研究点二：基于引文图与意图推理的文献推荐模型](own-work/rp2-intent-guided-paper-recommendation.md) — 对应第 4 章，消费第 3 章表示做伪查询召回 → 单/多意图 GraphRAG 扩充 → 7B/8B LoRA Listwise 编号重排，统一局部与全局推荐。
+- [研究点一：时序网络增强的文献表示学习方法](own-work/rp1-paper-representation-learning.md) — 对应第 3 章，采用“冻结 SciBERT + 层级文本编码”与“TGN 连续时间动态图”双分支门控融合，输出 $\mathbf{z}_n(t)$ 支撑下游任务与第 4 章。
+- [研究点二：引用意图引导的学术文献推荐模型](own-work/rp2-intent-guided-paper-recommendation.md) — 对应第 4 章，消费第 3 章表示做伪查询召回 → 单/多意图 GraphRAG 扩充 → 7B/8B LoRA Listwise 编号重排，统一局部与全局推荐。
 - [研究点三（第 5 章）：基于引文网络的学术文献个性化推荐系统](own-work/rp3-citation-recommendation-system.md) — 对应第 5 章，规划引文网络爬取可视化、局部推荐与带增量更新的全局推荐三大功能。
 
 ## 5. 跨文献综合与研究脉络 (`syntheses/`)

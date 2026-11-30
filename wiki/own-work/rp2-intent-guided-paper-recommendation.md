@@ -1,5 +1,5 @@
 ---
-title: "研究点二：基于引文图与意图推理的文献推荐模型"
+title: "研究点二：引用意图引导的学术文献推荐模型"
 type: own-work
 status: verified
 created: 2026-11-30
@@ -20,7 +20,7 @@ tags:
   - graph-rag
 ---
 
-# 研究点二：基于引文图与意图推理的文献推荐模型
+# 研究点二：引用意图引导的学术文献推荐模型
 
 - **对应论文章节**：第 4 章（承接第 3 章[研究点一：文献表示学习](rp1-paper-representation-learning.md)输出的融合表示 $\mathbf{z}_n(t)$，并最终集成于第 5 章[个性化推荐系统](rp3-citation-recommendation-system.md)）
 - **总体定位**：以统一的“**向量召回 → 意图引导 GraphRAG 扩充 → 证据增强大模型重排**”三阶段架构，同时解决[局部文献推荐与全局文献推荐](../concepts/academic-paper-recommendation.md)两类任务——二者仅在查询输入粒度与意图构造策略上存在差异。
