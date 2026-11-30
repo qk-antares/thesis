@@ -6,7 +6,7 @@
 
 （2）引用意图引导的学术文献推荐模型。针对现有方法忽视人类的引用意图与行为特征、以及大模型直接生成标题易产生幻觉的问题，论文构建“召回-扩充-重排”的三阶段框架，实现精准的局部与全局文献推荐。在召回阶段，利用分层注意力编码器融合标题、摘要及局部上下文生成查询向量，检索得到种子候选集；在扩充阶段，结合引用意图的匹配度在引文网络中对种子进行图搜索，扩充候选集并提取对应的搜索路径及施引证据；在重排阶段，利用 LoRA 微调 Qwen2.5-7B 结合施引证据对候选文献进行编号重排，避免标题幻觉。在 `[待补充数据集]` 上的实验结果表明，论文提出的方法在 `[待补充指标]` 上 `[待补充数值]`，较`[待补充对比方法][待补充结论]`。
 
-（3）基于引文网络的学术文献个性化推荐系统。面向科研人员的论文撰写需求，论文应用上述表示学习与意图引导推荐方法，构建涵盖文献数据管理、引文网络可视化、局部与全局推荐的应用系统。系统结合撰写位置的局部上下文实时推荐支撑文献，并依据论文标题与摘要提供多元全局参考文献推荐；同时随引文网络动态更新持续维护文献节点表示与记忆状态，提升文献检索与引用效率。
+（3）基于引文网络的学术文献个性化推荐系统。面向科研人员的论文撰写需求，应用上述表示学习与意图引导的推荐方法，构建涵盖文献数据管理、引文网络可视化、局部与全局文献推荐的应用系统。系统结合撰写位置的局部上下文实时推荐支撑文献，并依据论文标题与摘要提供多元全局参考文献推荐；同时随引文网络动态更新持续维护文献节点表示与记忆状态，为文献检索与参考文献选择提供支持，提高科研工作效率，促进人工智能技术与科研活动的深度融合。
 
 图 `[X]` 幅，表 `[Y]` 个，参考文献 `[Z]` 篇
 
@@ -23,7 +23,7 @@ Academic paper recommendation aims to assist researchers in acquiring relevant s
 
 (2) Citation-Intent Guided Academic Paper Recommendation Model. To address existing methods ignoring human citation behavior and citation intent as well as title hallucinations in direct LLM generation, this thesis builds a three-stage "recall-expansion-reranking" framework for accurate local and global paper recommendation. In recall, a hierarchical attention encoder fuses query title, abstract, and optional local context into a query vector to retrieve an initial candidate set. In expansion, citation-intent-guided graph search is conducted over the citation network around seed candidates to expand relevant papers along with search paths and citing evidence. In reranking, a LoRA fine-tuned Qwen2.5-7B model performs indexed listwise reranking using candidate abstracts, search paths, and citing evidence, avoiding title hallucination. Experiments on `[TBD Dataset]` show that compared with `[TBD Baselines]`, the proposed method achieves `[TBD Metrics & Conclusions]`.
 
-(3) Personalized Academic Paper Recommendation System Based on Citation Networks. Catering to practical scholarly writing needs, this thesis integrates the proposed representation learning and intent-guided recommendation methods into an end-to-end system covering literature management, citation network visualization, and local/global recommendation. The system provides real-time local citation recommendations from writing context and diverse global recommendations from titles and abstracts, while continuously updating node representations and memory states as the citation network evolves.
+(3) Personalized Academic Paper Recommendation System Based on Citation Networks. Catering to practical scholarly writing needs, this thesis integrates the proposed representation learning and intent-guided recommendation methods into an end-to-end system covering literature management, citation network visualization, and local/global recommendation. The system provides real-time local citation recommendations from writing context and diverse global recommendations from titles and abstracts, while continuously updating node representations and memory states as the citation network evolves to support efficient literature retrieval and reference selection and foster the deep integration of AI with scientific research.
 
 **Keywords**: Academic Paper Recommendation; Paper Representation Learning; Temporal Network; Citation Network; Citation Intent; Graph Retrieval-Augmented Generation  
 **Classification**: TP391
