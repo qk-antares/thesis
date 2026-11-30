@@ -58,3 +58,18 @@
 - **Pages**: 更新系统档案中的两种推荐模式对接说明、两篇综合页、开题资料编译页、LitFM/SymTax 方法页、ILCiteR/HippoRAG/HippoRAG 2/LitFM/CiteRAG/CiteBART 文献页、`wiki/index.md` 及英文摘要研究点一的问题描述；同步所改内容页的 `updated` 日期。
 - **Notes**: 第 3 章对应文献表示学习，第 4 章统一局部与全局推荐；TGN 综合页按现有表示学习档案更新定位与比较表，LitFM 方法页明确原方法与本文借鉴边界。原始材料及已有历史日志保持原样。用户明确暂不处理上一轮“已经确定的路线，还有以下几处未同步或表达不准确”项下的问题，技术方案的不规范细节也暂时搁置；本次未修改研究点一/二技术档案、系统其余技术描述或中文摘要。
 - **Validation**: `lint_wiki.py` 检查 32 篇内容页、144 项原始资源和 22 条 BibTeX，确定性问题为 0；`git diff --check` 通过。范围核对确认本轮仅涉及指定修复及索引/日志维护，中文摘要、研究点一/二技术档案、文献对照矩阵中的外部方法信息与既有日志均保持原样。
+
+## [2026-11-30] write | 草拟全论文六章目录初稿（`thesis/drafts/00_toc.md`）
+- **Inputs**: `wiki/style-guides/csu-cs-thesis-structure-guide.md`、`wiki/style-guides/tpl-*-2025-structure.md`、`thesis/profile.md`、`wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`、`wiki/own-work/rp3-citation-recommendation-system.md`
+- **Pages**: 新建 `thesis/drafts/00_toc.md`
+- **Notes**: 参照实验室三篇范文完成 6 章结构目录初稿（页码留空），并列出第 1.2 节、第 2 章子节深度、第 4.4 节实验拆分及第 5.4 节/文末项等 4 处结构待确认项。
+
+## [2026-11-30] ingest | 摄入历史开题版《国内外研究现状》并同步目录已确认项
+- **Inputs**: `raw/proposal/国内外研究现状.md`、用户确认的目录 `4.4` 与 `5.4` 意见
+- **Pages**: 更新 `wiki/sources/proposal-background-and-survey.md`、`thesis/drafts/00_toc.md`
+- **Notes**: 记录旧稿“文献内容/协同过滤/学术网络”三分法及其中已过时的 `GSID` 口径冲突（`superseded`）；`4.4` 已调整为与 `3.4` 完全对称的 4 小节，待用户最终拍板 `1.2` 与第 2 章拆分方案。
+
+## [2026-11-30] write | 定稿全论文六章目录（`thesis/drafts/00_toc.md`）
+- **Inputs**: 用户对 `1.2`（新三节）、第 2 章（3+1 含三级子标题均衡结构）、`4.4`（与 `3.4` 对称）与 `5.4`/文末项的最终确认
+- **Pages**: 更新 `thesis/drafts/00_toc.md`、`thesis/profile.md`
+- **Notes**: 完整六章目录已全部锁定（页码留空），可直接用于第 1 章绪论起草与后续各章展开。
