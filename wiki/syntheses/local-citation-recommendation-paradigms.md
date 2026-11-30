@@ -35,7 +35,7 @@ tags:
 
 ## 2. 本文研究点一的生态位与差异化切入点
 
-将[研究点一拟定方案](../own-work/rp1-local-citation-recommendation.md)置于上述坐标中，其核心理论站位清晰且有说服力：
-- **承接 `SymTax`（三阶段框架）+ `LitFM`（图检索器）+ `HAtten`（层级编码）**：把局部上下文和标题/摘要分层编码注入伪查询重建图检索，弥补 `HAtten` 无图结构与 `LitFM` 仅用冻结篇级 BERT 的双重短板；
+将[研究点二（意图引导的文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)置于上述坐标中，其核心理论站位清晰且有说服力：
+- **承接第 3 章[研究点一](../own-work/rp1-paper-representation-learning.md)融合表示 + `LitFM`（伪查询召回）+ `HAtten`（Query 层级编码）**：在消费第 3 章门控融合表示的基础上做伪查询重建，既弥补 `HAtten` 无图结构与 `LitFM` 仅用冻结篇级 BERT 的双重短板，又避免重复邻域平滑；
 - **升级 `SymTax` 扩充器（融合 `HippoRAG` GraphRAG 与 `ILCiteR` 施引证据直觉）**：用带**引用意图排序的历史施引句**驱动引文图边扩展，既克服 `SymTax` 无脑按频次扩充的噪声，又规避 `HippoRAG` 无关边语义缺失与 `ILCiteR` 无法泛化新论文的短板；
 - **接入 LLM 重排（借鉴 `CiteRAG` / `LitFM`）**：从纯粹判别式双曲特征重排进化为融合结构证据与局部语境的大语言模型精排/推荐输出。

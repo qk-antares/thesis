@@ -30,4 +30,4 @@ tags:
 
 ## 2. 局限性与对研究点一的关联
 - **局限**：底层使用冻结 200 维 `GloVe` + 1 层 Transformer，缺乏前沿词义泛化；纯文本检索未利用引文图结构与分类体系；`±200` 字符窗口易截断词句。
-- **研究点一关联**：用户拟在[研究点一](../own-work/rp1-local-citation-recommendation.md)召回阶段借鉴其**分字段层级编码结构**（`local context` / `title` / `abstract`），替代单层冻结 BERT。
+- **研究关联**：[研究点一](../own-work/rp1-paper-representation-learning.md)与[研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)均借鉴其**分字段层级编码结构**（`title` / `abstract` / `local context`），替代单层冻结 BERT。

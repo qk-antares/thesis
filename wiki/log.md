@@ -27,3 +27,18 @@
 - **Inputs**: 用户 6 轮决策确认（`LitFM-CS`/`ArSyTa` 子集与单卡 24G–48G LoRA 算力、冻结 `SciBERT`/`SPECTER2` 离线字段向量 + 可训字段 `Document Encoder`、`LitFM` 图召回、出边+时间受限入边/共引 1~2 跳扩展、`SciCite` 3 类软意图分布、Top-20 证据增强 `Qwen2.5-7B`/`Qwen3-8B` Listwise 编号重排、模板五节紧凑结构）
 - **Pages**: 更新 `wiki/own-work/rp1-local-citation-recommendation.md`（升为 `verified`）、`wiki/concepts/notation-conventions.md`（补全第 3 章无冲突数学符号表）、`thesis/profile.md`、`wiki/index.md`
 - **Notes**: 研究点一技术路线已与第 3 章结构模板和第 4 章时序图符号完全对齐，下一步可直接启动第 1 章/第 3 章写作或研究点一代码实现。
+
+## [2026-11-29] ingest | 摄入两份摘要标注模板与摘要草稿并整理摘要写作规范
+- **Inputs**: `raw/templates/abstract-templates/abstract_template_blockchain.jpg`、`raw/templates/abstract-templates/abstract_template_medical_mri.jpg`、`raw/proposal/摘要草稿.md`
+- **Pages**: 新建 `wiki/style-guides/abstract-writing-template.md`；更新 `wiki/index.md`
+- **Notes**: 提炼出“总起 5 槽位 + 研究点(1)(2) 6 槽位 + 系统(3) 5 槽位”的摘要写作模板，并将按用户反馈意见完善正式摘要写入 `thesis/drafts/`。
+
+## [2026-11-29] write | 起草并完善中英文摘要（`thesis/drafts/00_abstract.md`）
+- **Inputs**: `wiki/style-guides/abstract-writing-template.md`、`wiki/style-guides/csu-cs-thesis-structure-guide.md`、`wiki/own-work/rp1-local-citation-recommendation.md`、`wiki/own-work/rp2-temporal-citation-link-prediction.md`、`wiki/own-work/rp3-citation-recommendation-system.md`、`raw/proposal/摘要草稿.md`
+- **Pages**: 新建 `thesis/drafts/00_abstract.md`；补充 `wiki/style-guides/abstract-writing-template.md` 溯源及 `csu-cs-thesis-structure-guide.md` 交叉链接
+- **Notes**: 按用户反馈重点重写了总起段【研究思路对策】、补全研究点一 `CiteGRAG` 六槽位贡献、精炼研究点二学术表达与防信息泄露描述，扩充至 6 个规范关键词并给出备选方案；未运行实验的数值保留 `[待补充...]` 占位符。
+
+## [2026-11-30] write | 重构研究点一、二组织架构并同步更新知识库与正式摘要
+- **Inputs**: 用户重构决策（第 3 章改为“文本+时序门控融合文献表示学习”，第 4 章改为“基于第 3 章表示与单/多意图 GraphRAG 的统一局部/全局文献推荐”，第 4 章召回不再重复做 LitFM 邻域均值聚合，全局模式显式构造多意图向量）
+- **Pages**: 新建 `wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`（替代旧命名文件）；更新 `wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/concepts/academic-paper-recommendation.md`、`wiki/concepts/notation-conventions.md`、`wiki/methods/*`、`wiki/sources/*`、`wiki/syntheses/*`、`wiki/index.md`、`thesis/profile.md`、`thesis/drafts/00_abstract.md`
+- **Notes**: 完成全库因果递进对齐（表示学习 → 意图推荐 → 原型系统），并同步重写中英文摘要草稿。

@@ -32,4 +32,4 @@ tags:
 
 ## 2. 局限性与对研究点一的关联（关键核查！）
 - **重要细节**：LitFM 原版 Graph Retriever 的节点特征是**静态冻结 `BERT-base-uncased(T_i)+BERT(A_i)`**，且在 5 类 LLM 微调任务中，`Citation Recommendation` 输入的是**篇级标题+摘要及 10 选 1 候选**，并非针对百万库局部上下文的位置级检索！
-- 用户拟在[研究点一](../own-work/rp1-local-citation-recommendation.md)中**复用其 Graph Retriever 损失与 $\cos(q_x, c_n + p_n)$ 范式，但将查询编码器升级为 `HAtten` 层次化编码器**，这一改造切中了原版冻结 BERT 忽略局部上下文字段结构的问题（详见评估报告）。
+- [研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)在召回阶段借鉴其**伪查询重建与 InfoNCE 对比损失**思想（构建于第 3 章融合文献表示 $\mathbf{z}_n(t)$ 之上，省去重复邻域均值聚合，并将 Query 侧升级为 `HAtten` 层次化编码器）。

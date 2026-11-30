@@ -29,4 +29,4 @@ tags:
 
 ## 2. 局限性与对研究点一的关联
 - **局限**：`Enricher` 直接展开全部 1 跳出度邻居并仅按频次截断 Top-300，既可能偏好高被引热门论文，又无法区分扩充边的具体引用意图；对尚未被他文引用的新发表论文可能存在冷启动覆盖不足。
-- **研究点一关联**：用户拟直接借鉴其**“召回 → 图扩充 → 重排”三阶段总体框架**，但将 `Enricher` 升级为结合引用意图排序的 GraphRAG 图扩充（见[研究点一](../own-work/rp1-local-citation-recommendation.md)）。
+- **研究点二关联**：[研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)借鉴其**“召回 → 图扩充 → 重排”三阶段总体框架**，但将 `Enricher` 升级为结合引用意图排序的 GraphRAG 图扩充。

@@ -18,7 +18,7 @@ tags:
 # LitFM 图检索器与指令微调基座剖析
 
 - **对应文献**：[Zhang et al. (2025) LitFM](../sources/zhang-2025-litfm.md)（`Zhang2025LitFM`）
-- **关联页面**：[CiteRAG](citerag-multi-level-rag.md) | [研究点一](../own-work/rp1-local-citation-recommendation.md)
+- **关联页面**：[CiteRAG](citerag-multi-level-rag.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 自监督图检索器核心公式（研究点一召回阶段拟复用）
 1. **初始特征与查询编码**：原版用冻结 `BERT-base-uncased` 编码节点 $z_i = LM(T_i) + LM(A_i) \in \mathbb{R}^{768}$，查询投影 $q_x = W^q LM(x) + b^q \in \mathbb{R}^{d_1}$。

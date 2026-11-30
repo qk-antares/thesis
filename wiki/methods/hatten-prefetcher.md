@@ -17,7 +17,7 @@ tags:
 # HAtten 层级注意力预取器剖析
 
 - **对应文献**：[Gu et al. (2022) HAtten](../sources/gu-2022-hatten.md)（`Gu2022HAtten`）
-- **被复用与演进**：[SymTax](symtax-pipeline.md) | [研究点一（局部文献推荐）](../own-work/rp1-local-citation-recommendation.md)
+- **被复用与演进**：[SymTax](symtax-pipeline.md) | [研究点一（文献表示学习）](../own-work/rp1-paper-representation-learning.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 双层层级注意力架构（Prefetcher）
 1. **Paragraph Encoder（段落级编码器）**：

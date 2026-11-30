@@ -45,4 +45,4 @@ tags:
 
 ## 4. 局限性与对本文毕业论文的启示
 - **原文局限与可批评点**：超大规模网络扩展性受限于记忆更新开销；原文未完整披露具体训练损失函数公式、batch size、隐层维度，且未与原版 TGN / TGAT / Jodie 做横向对比；未充分解决新发表查询论文冷启动与引用方向性不对称问题。
-- **本文定位**：既可用于第 1 章研究背景（对应文献 `[4]`，阐明检索向主动推荐转型）与研究现状，也是第 4 章[研究点二](../own-work/rp2-temporal-citation-link-prediction.md)最直接的同类对比基线与差异化切入参照（见[演进与差异对比](../syntheses/tgn-to-citation-recommendation-evolution.md)）。
+- **本文定位**：既可用于第 1 章研究背景（对应文献 `[4]`，阐明检索向主动推荐转型）与研究现状，也是第 3 章[研究点一（文献表示学习）](../own-work/rp1-paper-representation-learning.md)最直接的同类对比基线与差异化切入参照（见[演进与差异对比](../syntheses/tgn-to-citation-recommendation-evolution.md)）。

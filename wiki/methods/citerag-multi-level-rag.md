@@ -18,7 +18,7 @@ tags:
 # CiteRAG 多层级混合 RAG 与微调生成器剖析
 
 - **对应文献**：[Zheng et al. (2026) CiteRAG](../sources/zheng-2026-citerag.md)（`Zheng2026CiteRAG`）
-- **关联页面**：[LitFM](litfm-graph-retriever.md) | [研究点一](../own-work/rp1-local-citation-recommendation.md)
+- **关联页面**：[LitFM](litfm-graph-retriever.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 核心架构
 1. **三层级语料切片**：`Level 1`（领域+标题+摘要）、`Level 2`（+引言，去引用标记）、`Level 3`（全文去参考文献+结论）。

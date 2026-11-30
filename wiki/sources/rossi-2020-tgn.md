@@ -47,4 +47,4 @@ tags:
 
 ## 4. 原文局限性与对本文毕业论文的定位
 - **原文局限**：未引入全图级（graph-wise）记忆；`msg` 仅测了 `id` 拼接；实验数据集均无节点初始属性且仅含边创建事件；同一 batch（默认 200）共享初始记忆快照，存在批内突发交互滞后。
-- **本文定位**：第 2 章核心理论基础与第 4 章[研究点二](../own-work/rp2-temporal-citation-link-prediction.md)（[全局文献推荐](../concepts/academic-paper-recommendation.md)）的直接架构基座与强基线；详见演进对比 [TGN 到动态引文推荐的技术演进](../syntheses/tgn-to-citation-recommendation-evolution.md)。
+- **本文定位**：第 2 章核心理论基础与第 3 章[研究点一（文献表示学习）](../own-work/rp1-paper-representation-learning.md)时序网络分支的直接架构基座与强基线；详见演进对比 [TGN 到动态引文推荐的技术演进](../syntheses/tgn-to-citation-recommendation-evolution.md)。

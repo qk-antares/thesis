@@ -29,5 +29,5 @@ tags:
 - 实证发现：**无条件对短实体查询引入未微调 SciBERT 反而显著降点**，条件分流最优。
 
 ## 2. 局限性与对研究点一的启发
-- **重要启发**：`ILCiteR` 证明了**“他人历史施引原句（Evidence Spans / Citing Sentences）”承载极高价值的引文对齐信号与可解释性**！这直接印证了用户在[研究点一](../own-work/rp1-local-citation-recommendation.md)扩充阶段“利用历史施引句决定扩充走哪条边”的直觉。
+- **重要启发**：`ILCiteR` 证明了**“他人历史施引原句（Evidence Spans / Citing Sentences）”承载极高价值的引文对齐信号与可解释性**！这直接印证了[研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)扩充阶段“利用历史施引句决定扩充走哪条边”的设计直觉。
 - **局限**：仅做字面精确去重导致同义证据碎片化；未结合论文全局摘要上下文；纯依赖已有证据库无法覆盖从未被引用过的新论文。

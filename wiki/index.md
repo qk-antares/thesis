@@ -36,8 +36,8 @@
 
 ## 4. 个人研究与实验账本 (`own-work/`)
 
-- [研究点一：基于引文图与意图推理的局部文献推荐模型 (CiteGRAG)](own-work/rp1-local-citation-recommendation.md) — 对应第 3 章，已定稿“冻结 SciBERT + 层级融合 LitFM 召回 → SciCite 意图引导 GraphRAG 扩充 → 7B/8B LoRA Listwise 编号重排”完整技术规格。
-- [研究点二：时序图增强的引文链接预测模型（全局文献推荐）](own-work/rp2-temporal-citation-link-prediction.md) — 对应第 4 章，完整记录 CTDG+GRU+时序注意力+BPR 方案及与 TGN/TGN-TRec 的差异化优化提醒。
+- [研究点一：融合文本语义与时序网络特征的学术文献表示学习方法](own-work/rp1-paper-representation-learning.md) — 对应第 3 章，采用“冻结 SciBERT + 层级文本编码”与“TGN 连续时间动态图”双分支门控融合，输出 $\mathbf{z}_n(t)$ 支撑下游任务与第 4 章。
+- [研究点二：基于引文图与意图推理的文献推荐模型](own-work/rp2-intent-guided-paper-recommendation.md) — 对应第 4 章，消费第 3 章表示做伪查询召回 → 单/多意图 GraphRAG 扩充 → 7B/8B LoRA Listwise 编号重排，统一局部与全局推荐。
 - [研究点三（第 5 章）：基于引文网络的学术文献个性化推荐系统](own-work/rp3-citation-recommendation-system.md) — 对应第 5 章，规划引文网络爬取可视化、局部推荐与带增量更新的全局推荐三大功能。
 
 ## 5. 跨文献综合与研究脉络 (`syntheses/`)
@@ -48,6 +48,7 @@
 ## 6. 学院规范与范文提炼 (`style-guides/`)
 
 - [实验室硕士学位论文通用结构与写作范式指南](style-guides/csu-cs-thesis-structure-guide.md) — 综合 2025 届 3 篇硕士论文提炼的六章骨架、篇幅配比、摘要与章节写作模板。
+- [硕士学位论文摘要精雕模板与槽位规范](style-guides/abstract-writing-template.md) — 综合两份标注版摘要模板（区块链、医学 MRI）提炼的总起 5 槽位、算法 6 槽位与系统 5 槽位写作规范。
 - [模板卡片：专业学位硕士论文结构特征（赵婕 2025）](style-guides/tpl-zhao-2025-structure.md) — 电子信息专硕结构模板（含第 1 章三图布局、第 3/4 章三步法及第 5 章多场景展示）。
 - [模板卡片：专业学位硕士论文结构特征（刘晓东 2025）](style-guides/tpl-liu-2025-structure.md) — 电子信息专硕结构模板（含 1.3 双难点引出、第 3/4 章四段实验对称结构及部署细节）。
 - [模板卡片：学术学位硕士论文结构特征（暨仕佳 2025）](style-guides/tpl-ji-2025-structure.md) — 计算机科学与技术学硕结构模板（含背景数据表、方法双节拆分及可视化实验小节）。

@@ -7,7 +7,7 @@ updated: 2026-11-28
 source:
   - wiki/sources/rossi-2020-tgn.md
   - wiki/sources/shen-2024-tgn-trec.md
-  - wiki/own-work/rp2-temporal-citation-link-prediction.md
+  - wiki/own-work/rp1-paper-representation-learning.md
 tags:
   - synthesis
   - temporal-graph

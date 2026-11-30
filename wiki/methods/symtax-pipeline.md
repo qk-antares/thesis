@@ -17,7 +17,7 @@ tags:
 # SymTax 三阶段局部引文推荐剖析
 
 - **对应文献**：[Goyal et al. (2024) SymTax](../sources/goyal-2024-symtax.md)（`Goyal2024SymTax`）
-- **核心参照**：[HAtten](hatten-prefetcher.md) | [研究点一](../own-work/rp1-local-citation-recommendation.md)
+- **核心参照**：[HAtten](hatten-prefetcher.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 三阶段流水线设计
 1. **Prefetcher（预取器）**：直接复用 `HAtten` 召回初始 Top-$m$（$m=100$）候选 $C_L$。
