@@ -63,6 +63,16 @@
 - [时间游走矩阵与节点对的相对表示（NeurIPS 2024）](sources/gnn/lu-2024-tpnet.md)
 - [长短间隔的编码与特定节点对的历史（NeurIPS 2025）](sources/gnn/yu-2025-tami.md)
 
+### 检索增强生成（第 2.3 节）
+
+- [检索结果作为生成模型的潜变量（NeurIPS 2020）](sources/rag/lewis-2020-rag.md)
+- [双编码器、内积检索与困难负例（EMNLP 2020）](sources/rag/karpukhin-2020-dpr.md)
+- [用同一语言模型筛选上下文与生成回答（NeurIPS 2024）](sources/rag/yu-2024-rankrag.md)
+- [面向互补证据的段落集合选择（ACL 2025）](sources/rag/lee-2025-setr.md)
+- [从事实三元组和段落种子传播查询相关性（ICML 2025）](sources/rag/jimenez-gutierrez-2025-hipporag2.md)
+- [兼顾相关性与连通性的证据子图（NeurIPS 2024）](sources/rag/he-2024-g-retriever.md)
+- [多跳检索中的桥接证据与上下文截断（EMNLP 2026）](sources/rag/guo-2026-bdtr.md)
+
 ## 2. 方法与代码剖析 (`methods/`)
 
 - [TGN 连续时间动态图通用架构剖析](methods/tgn-framework.md) — 详解 TGN 五大组件、防信息泄漏 Raw Message Store 机制与消融超参规律。
