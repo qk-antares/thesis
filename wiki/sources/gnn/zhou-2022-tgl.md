@@ -30,4 +30,4 @@ Zhou 等，PVLDB 15(8)，1572–1580 页。第 2.1–2.2 节式（1）–（4）
 
 ## 适用范围与本论文的联系
 
-同一批次的后续交互可能读到滞后的状态，需区分按事件的理论更新顺序和批训练实现。2.2.3 引用此处的正式复现，TGN 模型原作者为 Rossi 等；原作属于 ICML 2020 的 GRL+ 研讨会。[TGN 原作笔记](../rossi-2020-tgn.md) · [研讨会原文](https://grlplus.github.io/papers/58.pdf) [第 2.2 节草稿](../../../thesis/drafts/02_02_graph_representation_learning.md)
+同一批次的后续交互可能读到滞后的状态，需区分按事件的理论更新顺序和批训练实现。2.2.3 引用此处的正式复现，TGN 模型原作者为 Rossi 等；原作属于 ICML 2020 的 GRL+ 研讨会。[TGN 原作笔记](rossi-2020-tgn.md) · [研讨会原文](https://grlplus.github.io/papers/58.pdf) [第 2.2 节草稿](../../../thesis/drafts/02_02_graph_representation_learning.md)

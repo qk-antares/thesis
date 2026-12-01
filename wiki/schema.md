@@ -22,6 +22,7 @@
 ## 2. 文件命名规范
 
 - 统一使用小写 `kebab-case.md`（英文/拼音短横线分隔，不使用空格或特殊字符）。
+- 文献源页按[七个主题类目](../raw/README.md#文献分类导航)存入 `wiki/sources/<类目>/`，与原文的 `raw/literature/<类目>-pdf/` 对应。
 - 文献源页建议：`<first-author>-<year>-<short-keyword>.md`（如 `rossi-2020-tgn.md`）。
 - 方法与代码剖析建议：`<method-or-repo-slug>.md`（如 `tgn-temporal-graph-network.md`）。
 - 概念与符号页建议：`<concept-slug>.md`（如 `notation-conventions.md`、`temporal-link-prediction.md`）。
@@ -42,7 +43,7 @@ status: draft | verified | needs-review | superseded
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source:
-  - raw/literature/example.pdf
+  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
 citekey: Author2024Keyword   # 仅 source/method 适用；无则省略
 tags:
   - tag-one
@@ -63,7 +64,7 @@ tags:
 
 ## 4. 交叉链接规范
 
-- 优先使用**标准相对 Markdown 链接**：`[TGN 方法剖析](../methods/tgn.md)`。
+- 优先使用**标准相对 Markdown 链接**：`[TGN 方法剖析](methods/tgn-framework.md)`。
 - 每篇 `sources/` 页面至少应链接到它涉及的 `methods/` 或 `concepts/`，以及相关的 `syntheses/`（如有）。
 - 每篇 `own-work/` 页面必须反向链接到它所改进或对比的基线 `methods/` 与 `sources/`，形成“问题 → 现有工作缺陷 → 本文改进 → 实验验证”的闭环。
 

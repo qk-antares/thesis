@@ -3,10 +3,10 @@ title: "核心概念与全篇数学符号约定表"
 type: concept
 status: needs-review
 created: 2026-11-28
-updated: 2026-11-30
+updated: 2026-12-01
 source:
   - raw/proposal/研究点二：时序图增强的引文链接预测模型.md
-  - raw/literature/2020_arXiv_TGN.pdf
+  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
   - thesis/profile.md
 tags:
   - concept

@@ -30,4 +30,9 @@ Jiménez Gutiérrez 等，ICML 2025。方法示意图、表 2–3、附录的检
 
 ## 适用范围与本论文的联系
 
-第 2.3.2 节借此解释式（2-13）中种子分布的意义。知识图谱中的事实三元组与文献网络中的引用边承载不同信息，后者还需回到历史施引句理解其用途。[已有的研究点二文献笔记](../jimenez-gutierrez-2025-hipporag2.md) [第 2.3 节草稿](../../../thesis/drafts/02_03_retrieval_augmented_generation.md)
+第 2.3.2 节借此解释式（2-13）中种子分布的意义。知识图谱中的事实三元组与文献网络中的引用边承载不同信息，后者还需回到历史施引句理解其用途。[已有的研究点二文献笔记](jimenez-gutierrez-2025-hipporag2-recommendation.md) [第 2.3 节草稿](../../../thesis/drafts/02_03_retrieval_augmented_generation.md)
+
+## 相关文献
+
+- [按奖赏与边代价选择连通子图（G-Retriever）](he-2024-g-retriever.md)
+- [基于 HippoRAG 2 等骨干比较多跳检索与桥接证据重排（BDTR）](guo-2026-bdtr.md)

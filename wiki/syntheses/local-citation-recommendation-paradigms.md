@@ -3,15 +3,15 @@ title: "局部文献推荐（LCR）五大技术范式演进综合"
 type: synthesis
 status: verified
 created: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-01
 source:
-  - wiki/sources/qiu-2021-scr-ntr.md
-  - wiki/sources/gu-2022-hatten.md
-  - wiki/sources/goyal-2024-symtax.md
-  - wiki/sources/ghosh-roy-2024-ilciter.md
-  - wiki/sources/celik-2025-citebart.md
-  - wiki/sources/zhang-2025-litfm.md
-  - wiki/sources/zheng-2026-citerag.md
+  - wiki/sources/network-based-rec/qiu-2021-scr-ntr.md
+  - wiki/sources/content-based-rec/gu-2022-hatten.md
+  - wiki/sources/network-based-rec/goyal-2024-symtax.md
+  - wiki/sources/content-based-rec/ghosh-roy-2024-ilciter.md
+  - wiki/sources/llm-based-rec/celik-2025-citebart.md
+  - wiki/sources/llm-based-rec/zhang-2025-litfm.md
+  - wiki/sources/llm-based-rec/zheng-2026-citerag.md
   - wiki/methods/hipporag-ppr-memory.md
 tags:
   - synthesis
@@ -27,11 +27,11 @@ tags:
 
 | 技术范式 | 代表工作 | 核心输入与信息源 | 检索 / 推理核心机制 | 核心优势 | 典型瓶颈 / 局限 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. 静态异质图+文本融合** | [SCR-NTR](../sources/qiu-2021-scr-ntr.md) (2021) | 篇级摘要 + 作者/合著/残差引文网 | `HeGAN` + `BERT` 拼接融合 + RF 二分类 | 融合多模态结构与文本 | 需已知 60% 引用边，**新论文图冷启动失效**，无局部上下文 |
-| **2. 两阶段纯文本检索-精排** | [HAtten](../sources/gu-2022-hatten.md) (2022) | 局部上下文 + 引用论文标题/摘要 | 层级注意力双塔高速预取 + `SciBERT` 精排 | 8ms 百万库召回，破除 Oracle 假评测 | 底层冻结 GloVe，**完全忽略引文图与学科分类** |
-| **3. 召回-图扩充-重排** | [SymTax](../sources/goyal-2024-symtax.md) (2024) | 局部/全局文本 + 有向引文网 + 分类树 | `HAtten` 预取 + **1跳出度共生扩充** + 双曲分类重排 | 低显存（5GB）撬动图结构大幅提召回 | 扩充仅按出度频次截断，**忽略边上引用意图与施引语境** |
-| **4. 证据驱动 / 参数生成** | [ILCiteR](../sources/ghosh-roy-2024-ilciter.md) (2024)<br>[CiteBART](../sources/celik-2025-citebart.md) (2025) | `ILCiteR`：历史施引原句证据库<br>`CiteBART`：`<mask>` 局部+全局文本 | 长度条件词法/语义集成；BART 跨度去噪生成 | `ILCiteR` 免训练可解释；`CiteBART` 端到端高精度 | `ILCiteR` 无法冷启动新论文；`CiteBART` **闭库且耗时长** |
-| **5. GraphRAG / 多级 LLM RAG** | [HippoRAG 1](../sources/jimenez-gutierrez-2024-hipporag.md)/[2](../sources/jimenez-gutierrez-2025-hipporag2.md) (24/25)<br>[LitFM](../sources/zhang-2025-litfm.md) (2025)<br>[CiteRAG](../sources/zheng-2026-citerag.md) (2026) | `LitFM`：引文图+伪查询+LoRA LLM<br>`CiteRAG`：三层级全文+SFT 生成器<br>`HippoRAG`：OpenKG+段落节点+PPR | 伪查询图检索 / 多级 RRF / 联想 PPR + LLM 精排生成 | 低幻觉、支持持续增量更新与跨步推理 | `LitFM` 图检索用冻结 BERT 且重排偏篇级；`CiteRAG` **完全未用引文图**；`HippoRAG` 未针对引文意图加权 |
+| **1. 静态异质图+文本融合** | [SCR-NTR](../sources/network-based-rec/qiu-2021-scr-ntr.md) (2021) | 篇级摘要 + 作者/合著/残差引文网 | `HeGAN` + `BERT` 拼接融合 + RF 二分类 | 融合多模态结构与文本 | 需已知 60% 引用边，**新论文图冷启动失效**，无局部上下文 |
+| **2. 两阶段纯文本检索-精排** | [HAtten](../sources/content-based-rec/gu-2022-hatten.md) (2022) | 局部上下文 + 引用论文标题/摘要 | 层级注意力双塔高速预取 + `SciBERT` 精排 | 8ms 百万库召回，破除 Oracle 假评测 | 底层冻结 GloVe，**完全忽略引文图与学科分类** |
+| **3. 召回-图扩充-重排** | [SymTax](../sources/network-based-rec/goyal-2024-symtax.md) (2024) | 局部/全局文本 + 有向引文网 + 分类树 | `HAtten` 预取 + **1跳出度共生扩充** + 双曲分类重排 | 低显存（5GB）撬动图结构大幅提召回 | 扩充仅按出度频次截断，**忽略边上引用意图与施引语境** |
+| **4. 证据驱动 / 参数生成** | [ILCiteR](../sources/content-based-rec/ghosh-roy-2024-ilciter.md) (2024)<br>[CiteBART](../sources/llm-based-rec/celik-2025-citebart.md) (2025) | `ILCiteR`：历史施引原句证据库<br>`CiteBART`：`<mask>` 局部+全局文本 | 长度条件词法/语义集成；BART 跨度去噪生成 | `ILCiteR` 免训练可解释；`CiteBART` 端到端高精度 | `ILCiteR` 无法冷启动新论文；`CiteBART` **闭库且耗时长** |
+| **5. GraphRAG / 多级 LLM RAG** | [HippoRAG 1](../sources/rag/jimenez-gutierrez-2024-hipporag.md)/[2](../sources/rag/jimenez-gutierrez-2025-hipporag2-recommendation.md) (24/25)<br>[LitFM](../sources/llm-based-rec/zhang-2025-litfm.md) (2025)<br>[CiteRAG](../sources/llm-based-rec/zheng-2026-citerag.md) (2026) | `LitFM`：引文图+伪查询+LoRA LLM<br>`CiteRAG`：三层级全文+SFT 生成器<br>`HippoRAG`：OpenKG+段落节点+PPR | 伪查询图检索 / 多级 RRF / 联想 PPR + LLM 精排生成 | 低幻觉、支持持续增量更新与跨步推理 | `LitFM` 图检索用冻结 BERT 且重排偏篇级；`CiteRAG` **完全未用引文图**；`HippoRAG` 未针对引文意图加权 |
 
 ## 2. 本文研究点二的生态位与差异化切入点
 

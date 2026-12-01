@@ -3,10 +3,10 @@ title: "LitFM 图检索器与多任务知识注入基座剖析"
 type: method
 status: verified
 created: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-01
 source:
-  - raw/literature/2025_KDD_LitFM.pdf
-  - raw/literature/paper-read-notes/2025_KDD_LitFM.md
+  - raw/literature/llm-based-rec-pdf/2025_KDD_LitFM.pdf
+  - raw/literature/llm-based-rec-notes/2025_KDD_LitFM.md
 citekey: Zhang2025LitFM
 tags:
   - method
@@ -17,7 +17,7 @@ tags:
 
 # LitFM 图检索器与指令微调基座剖析
 
-- **对应文献**：[Zhang et al. (2025) LitFM](../sources/zhang-2025-litfm.md)（`Zhang2025LitFM`）
+- **对应文献**：[Zhang et al. (2025) LitFM](../sources/llm-based-rec/zhang-2025-litfm.md)（`Zhang2025LitFM`）
 - **关联页面**：[CiteRAG](citerag-multi-level-rag.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 原版自监督图检索器核心公式与研究点二的借鉴边界

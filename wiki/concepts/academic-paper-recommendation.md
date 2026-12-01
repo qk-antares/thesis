@@ -3,13 +3,13 @@ title: "学术文献推荐核心概念与任务边界"
 type: concept
 status: verified
 created: 2026-11-28
-updated: 2026-11-30
+updated: 2026-12-01
 source:
   - raw/proposal/研究背景.md
   - raw/proposal/研究现状.md
-  - raw/literature/2020_arXiv_TGN.pdf
-  - raw/literature/2024_SDU-AAAI_TGN-TRec.pdf
-  - raw/literature/2026_WWW_CiteRAG.pdf
+  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
+  - raw/literature/network-based-rec-pdf/2024_SDU-AAAI_TGN-TRec.pdf
+  - raw/literature/llm-based-rec-pdf/2026_WWW_CiteRAG.pdf
 tags:
   - concept
   - citation-recommendation
@@ -24,7 +24,7 @@ tags:
 3. **时序演化特征**：新论文不断发表并建立新引用，使主题分布与论文学术影响力随时间动态变化。
 
 ## 2. 局部文献推荐 vs. 全局文献推荐（统一于研究点二框架）
-依据 Tang & Zhang (2009) `[11]` 与 Dai et al. (2018) `[12]` 的经典划分（见[开题背景与研究现状基线](../sources/proposal-background-and-survey.md)）：
+依据 Tang & Zhang (2009) `[11]` 与 Dai et al. (2018) `[12]` 的经典划分（见[开题背景与研究现状基线](../sources/other/proposal-background-and-survey.md)）：
 
 | 维度 | 局部文献推荐（Local Citation Recommendation） | 全局文献推荐（Global Citation Recommendation） |
 | :--- | :--- | :--- |

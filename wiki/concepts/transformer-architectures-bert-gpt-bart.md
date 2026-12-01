@@ -3,9 +3,9 @@ title: "Transformer 三大架构辨析：Encoder (BERT) vs. Decoder (GPT) vs. En
 type: concept
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 source:
-  - raw/literature/paper-read-notes/Transformer_Architectures_BERT_GPT_BART.md
+  - raw/literature/pretrain-llm-notes/Transformer_Architectures_BERT_GPT_BART.md
 tags:
   - concept
   - transformer
@@ -14,8 +14,8 @@ tags:
 
 # Transformer 三大架构辨析（第 2 章理论基础素材）
 
-- **原始笔记**：`raw/literature/paper-read-notes/Transformer_Architectures_BERT_GPT_BART.md`
-- **关联方法**：[CiteBART](../sources/celik-2025-citebart.md) | [HAtten](../methods/hatten-prefetcher.md) | [LitFM](../methods/litfm-graph-retriever.md) | [CiteRAG](../methods/citerag-multi-level-rag.md)
+- **原始笔记**：[原始笔记](../../raw/literature/pretrain-llm-notes/Transformer_Architectures_BERT_GPT_BART.md)
+- **关联方法**：[CiteBART](../sources/llm-based-rec/celik-2025-citebart.md) | [HAtten](../methods/hatten-prefetcher.md) | [LitFM](../methods/litfm-graph-retriever.md) | [CiteRAG](../methods/citerag-multi-level-rag.md)
 
 ## 1. 核心架构对照
 | 维度 | Encoder-only (BERT / SciBERT) | Decoder-only (GPT / Qwen / Vicuna) | Encoder-Decoder (BART / CiteBART) |
@@ -26,3 +26,8 @@ tags:
 
 ## 2. 架构选型洞见
 - **局部引文推荐的双侧上下文特性**：引文占位符 `[ref]` 左右两侧文同样重要——Encoder（`HAtten` / `SciBERT`）和 Encoder-Decoder（`CiteBART`）天然双向可见；而采用 Decoder-only LLM 做精排/生成时，需通过 Prompt 结构化封装将完整上下文和候选集一同置入前缀中。
+
+## 相关文献
+
+- [Transformer 原作中的自注意力与编码器、解码器](../sources/pretrain-llm/vaswani-2017-transformer.md)
+- [ModernBERT 中的局部与全局注意力](../sources/pretrain-llm/warner-2025-modernbert.md)

@@ -30,4 +30,9 @@ Open Academic Graph 全图约有 1.79 亿节点及 20 多亿条边。作者在�
 
 ## 适用范围与本论文的联系
 
-论文实验面向带多类实体与关系的学术图，预测任务和引文推荐的标签不同。2.2.2 仅展开单头边注意力；第 3 章的引文图使用论文节点和有时序的有向引用。[已有任务笔记](../hu-2020-hgt.md) [第 2.2 节草稿](../../../thesis/drafts/02_02_graph_representation_learning.md)
+论文实验面向带多类实体与关系的学术图，预测任务和引文推荐的标签不同。2.2.2 仅展开单头边注意力；第 3 章的引文图使用论文节点和有时序的有向引用。[已有任务笔记](hu-2020-hgt.md) [第 2.2 节草稿](../../../thesis/drafts/02_02_graph_representation_learning.md)
+
+## 相关文献
+
+- [邻居采样与聚合的基本形式（GraphSAGE）](hamilton-2017-graphsage.md)
+- [异构图中的元路径组合（HGDL）](jin-2024-hgdl.md)

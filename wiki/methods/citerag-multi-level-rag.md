@@ -3,10 +3,10 @@ title: "CiteRAG 多层级混合 RAG 与引文生成器剖析"
 type: method
 status: verified
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 source:
-  - raw/literature/2026_WWW_CiteRAG.pdf
-  - raw/literature/paper-read-notes/2026_WWW_CiteRAG.md
+  - raw/literature/llm-based-rec-pdf/2026_WWW_CiteRAG.pdf
+  - raw/literature/llm-based-rec-notes/2026_WWW_CiteRAG.md
 citekey: Zheng2026CiteRAG
 tags:
   - method
@@ -17,7 +17,7 @@ tags:
 
 # CiteRAG 多层级混合 RAG 与微调生成器剖析
 
-- **对应文献**：[Zheng et al. (2026) CiteRAG](../sources/zheng-2026-citerag.md)（`Zheng2026CiteRAG`）
+- **对应文献**：[Zheng et al. (2026) CiteRAG](../sources/llm-based-rec/zheng-2026-citerag.md)（`Zheng2026CiteRAG`）
 - **关联页面**：[LitFM](litfm-graph-retriever.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 核心架构

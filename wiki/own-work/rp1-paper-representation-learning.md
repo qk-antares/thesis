@@ -3,13 +3,13 @@ title: "研究点一：时序网络增强的文献表示学习方法"
 type: own-work
 status: verified
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source:
   - raw/proposal/研究点二：时序图增强的引文链接预测模型.md
   - wiki/methods/tgn-framework.md
   - wiki/methods/hatten-prefetcher.md
-  - wiki/sources/qiu-2021-scr-ntr.md
-  - wiki/sources/shen-2024-tgn-trec.md
+  - wiki/sources/network-based-rec/qiu-2021-scr-ntr.md
+  - wiki/sources/network-based-rec/shen-2024-tgn-trec.md
 tags:
   - own-work
   - research-point-1

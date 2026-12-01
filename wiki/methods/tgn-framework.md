@@ -3,10 +3,10 @@ title: "TGN 连续时间动态图通用架构剖析"
 type: method
 status: verified
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 source:
-  - raw/literature/2020_arXiv_TGN.pdf
-  - raw/literature/tgn-notes/2020_arXiv_TGN.md
+  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
+  - raw/literature/gnn-notes/2020_arXiv_TGN.md
 citekey: Rossi2020TGN
 tags:
   - method
@@ -17,7 +17,7 @@ tags:
 
 # TGN 连续时间动态图通用架构剖析
 
-- **对应文献**：[Rossi et al. (2020) TGN](../sources/rossi-2020-tgn.md)（`Rossi2020TGN`）
+- **对应文献**：[Rossi et al. (2020) TGN](../sources/gnn/rossi-2020-tgn.md)（`Rossi2020TGN`）
 - **应用演进**：[TGN-TRec](tgn-trec.md) | [研究点一：文本+时序门控融合文献表示学习](../own-work/rp1-paper-representation-learning.md)
 
 ## 1. 核心架构与五大模块

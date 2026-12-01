@@ -31,3 +31,8 @@ Hamilton、Ying、Leskovec，NeurIPS 2017。第 3 节算法 1 给出逐层采样
 ## 适用范围与本论文的联系
 
 新节点需要具有可用属性或结构信息，均值聚合也可能丢失邻域内部的差异。2.2.1 采用算法 1 的均值拼接形式说明一层传播，式中省略输出归一化。[作者项目页](https://snap.stanford.edu/graphsage/) [第 2.2 节草稿](../../../thesis/drafts/02_02_graph_representation_learning.md)
+
+## 相关文献
+
+- [邻居特征相异时的聚合与链接预测](zhu-2024-feature-heterophily.md)
+- [深层传播中逐节点保留初始特征](shirzadi-2026-adaptive-irc.md)

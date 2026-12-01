@@ -4,7 +4,7 @@
 
 ---
 
-## 1. 文献源页 (`wiki/sources/<author>-<year>-<slug>.md`)
+## 1. 文献源页 (`wiki/sources/<类目>/<author>-<year>-<slug>.md`)
 
 ```markdown
 ---
@@ -14,7 +14,7 @@ status: verified
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source:
-  - raw/literature/<filename>.pdf
+  - raw/literature/<类目>-pdf/<filename>.pdf
 citekey: Author2024Slug
 tags:
   - literature
@@ -24,8 +24,8 @@ tags:
 # <Paper Title>
 
 - **作者与发表信息**：Author1, Author2, ... (Venue Year)
-- **Citekey**：`Author2024Slug`（见 [references.bib](../../thesis/references.bib)）
-- **原文位置**：`raw/literature/<filename>.pdf`
+- **Citekey**：`Author2024Slug`（见 [references.bib](../../../thesis/references.bib)）
+- **原文位置**：`raw/literature/<类目>-pdf/<filename>.pdf`
 
 ## 1. 研究动机与解决的核心痛点
 - ...
@@ -56,7 +56,7 @@ status: verified
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source:
-  - raw/literature/<paper>.pdf
+  - raw/literature/<类目>-pdf/<paper>.pdf
   - raw/code/<repo-dir>
 citekey: Author2024Slug
 tags:
@@ -66,7 +66,7 @@ tags:
 
 # <Method Name>
 
-- **对应文献**：[文献笔记](../sources/<author>-<year>-<slug>.md)
+- **对应文献**：[文献笔记](../sources/<类目>/<author>-<year>-<slug>.md)
 - **代码仓库**：`raw/code/<repo-dir>`
 
 ## 1. 算法思想与模型架构

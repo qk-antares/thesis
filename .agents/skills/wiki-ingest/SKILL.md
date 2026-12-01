@@ -22,12 +22,13 @@ description: >-
 ## 第二步：按材料类型提取与编译
 
 ### A. 参考文献 PDF / Markdown（`raw/literature/`）
+按 `raw/README.md` 的七类导航选择所属主题。原始精读笔记与 PDF 分别存入对应的 `<类目>-notes/` 与 `<类目>-pdf/`。
 1. 若为 PDF，运行辅助脚本分段提取文本（避免大文件一次性撑爆上下文）：
    ```bash
-   python3 .agents/skills/wiki-ingest/scripts/extract_pdf.py "raw/literature/<file>.pdf" --pages 1-6
+   python3 .agents/skills/wiki-ingest/scripts/extract_pdf.py "raw/literature/<类目>-pdf/<file>.pdf" --pages 1-6
    ```
    根据目录与章节页码继续读取实验、消融和结论页。
-2. 在 `wiki/sources/<first-author>-<year>-<slug>.md` 创建文献编译页：
+2. 在 `wiki/sources/<类目>/<first-author>-<year>-<slug>.md` 创建文献编译页：
    - 必须包含忠实摘要、研究动机/解决的痛点、核心方法、实验数据集与关键指标、原文明确承认的局限性、以及与本论文研究点的潜在关联。
 3. 若该论文提出了后续会重点对比或借鉴的核心算法，在 `wiki/methods/<method-slug>.md` 建立或补充方法剖析页（双向链接至 `sources/`）。
 4. 将核验过的真实引用元数据追加/更新至 `thesis/references.bib`（若缺少卷期/页码等字段，以 `% TODO` 标注，绝不猜测）。
