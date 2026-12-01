@@ -42,6 +42,16 @@
 - [Authority Bias in Conversational Search Engines for Academic Paper Recommendation.（EMNLP 2026）](sources/jinadu-2026-authoritybias.md) — 固定文献内容后检验大模型的权威偏好。
 - [CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation（ACL 2026）](sources/choi-2026-citeguard.md) — 以检索证据校验科学论断的引文归属。
 
+### 预训练与大语言模型技术（第 2.1 节）
+
+- [Transformer（NeurIPS 2017）](sources/pretrain-llm/vaswani-2017-transformer.md) — 以自注意力建立序列依赖。
+- [DAPT（ACL 2020）](sources/pretrain-llm/gururangan-2020-dapt.md) — 领域语料与任务语料上的继续预训练。
+- [QLoRA（NeurIPS 2023）](sources/pretrain-llm/dettmers-2023-qlora.md) — 量化基础权重并训练低秩适配器。
+- [PiSSA（NeurIPS 2024）](sources/pretrain-llm/meng-2024-pissa.md) — 低秩更新的初始化与主奇异分量。
+- [ModernBERT（ACL 2025）](sources/pretrain-llm/warner-2025-modernbert.md) — 局部与全局注意力交替的双向编码器。
+- [长上下文整表重排（ACL 2025）](sources/pretrain-llm/liu-2025-full-ranking.md) — 用候选编号序列监督长上下文列表重排。
+- [SemCSE-Multi（ACL 2026）](sources/pretrain-llm/brinner-2026-semcse-multi.md) — 按研究方面比较科学摘要的语义表示。
+
 ## 2. 方法与代码剖析 (`methods/`)
 
 - [TGN 连续时间动态图通用架构剖析](methods/tgn-framework.md) — 详解 TGN 五大组件、防信息泄漏 Raw Message Store 机制与消融超参规律。
