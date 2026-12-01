@@ -52,6 +52,17 @@
 - [长上下文整表重排（ACL 2025）](sources/pretrain-llm/liu-2025-full-ranking.md) — 用候选编号序列监督长上下文列表重排。
 - [SemCSE-Multi（ACL 2026）](sources/pretrain-llm/brinner-2026-semcse-multi.md) — 按研究方面比较科学摘要的语义表示。
 
+### 图表示学习方法（第 2.2 节）
+
+- [采样聚合与未见节点的表示（NeurIPS 2017）](sources/gnn/hamilton-2017-graphsage.md)
+- [特征相异邻居与链接解码器（NeurIPS 2024）](sources/gnn/zhu-2024-feature-heterophily.md)
+- [逐节点控制初始特征的保留比例（AAAI 2026）](sources/gnn/shirzadi-2026-adaptive-irc.md)
+- [按节点与边类型计算注意力和消息（WWW 2020）](sources/gnn/hu-2020-hgt-typed-messages.md)
+- [多条元路径的组合与标签分布学习（NeurIPS 2024）](sources/gnn/jin-2024-hgdl.md)
+- [时序邻居采样、节点记忆与批量更新（PVLDB 2022）](sources/gnn/zhou-2022-tgl.md)
+- [时间游走矩阵与节点对的相对表示（NeurIPS 2024）](sources/gnn/lu-2024-tpnet.md)
+- [长短间隔的编码与特定节点对的历史（NeurIPS 2025）](sources/gnn/yu-2025-tami.md)
+
 ## 2. 方法与代码剖析 (`methods/`)
 
 - [TGN 连续时间动态图通用架构剖析](methods/tgn-framework.md) — 详解 TGN 五大组件、防信息泄漏 Raw Message Store 机制与消融超参规律。
