@@ -1,0 +1,63 @@
+<mxGraphModel adaptiveColors="auto">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="in_t" value="&lt;b&gt;文献标题&lt;/b&gt;&lt;br/&gt;&lt;i&gt;T&lt;sub&gt;n&lt;/sub&gt;&lt;/i&gt; = [w&lt;sub&gt;1&lt;/sub&gt;, ..., w&lt;sub&gt;|T|&lt;/sub&gt;]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="25" y="85" width="145" height="65" as="geometry"/>
+    </mxCell>
+    <mxCell id="in_a" value="&lt;b&gt;文献摘要&lt;/b&gt;&lt;br/&gt;&lt;i&gt;A&lt;sub&gt;n&lt;/sub&gt;&lt;/i&gt; = [w&lt;sub&gt;1&lt;/sub&gt;, ..., w&lt;sub&gt;|A|&lt;/sub&gt;]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="25" y="215" width="145" height="65" as="geometry"/>
+    </mxCell>
+    <mxCell id="box_para" value="&lt;b&gt;段落级编码器（Paragraph Encoder，冻结）&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#F7F7F7;strokeColor=#888888;verticalAlign=top;fontSize=12;spacingTop=6;" vertex="1" parent="1">
+      <mxGeometry x="215" y="40" width="265" height="275" as="geometry"/>
+    </mxCell>
+    <mxCell id="p_t" value="&lt;b&gt;SciBERT + 平均池化&lt;/b&gt;&lt;br/&gt;输出标题向量 &lt;b&gt;u&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;(T)&lt;/sup&gt; ∈ ℝ&lt;sup&gt;768&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#666666;fontSize=12;" vertex="1" parent="box_para">
+      <mxGeometry x="35" y="45" width="195" height="65" as="geometry"/>
+    </mxCell>
+    <mxCell id="p_a" value="&lt;b&gt;SciBERT + 平均池化&lt;/b&gt;&lt;br/&gt;输出摘要向量 &lt;b&gt;u&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;(A)&lt;/sup&gt; ∈ ℝ&lt;sup&gt;768&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#666666;fontSize=12;" vertex="1" parent="box_para">
+      <mxGeometry x="35" y="175" width="195" height="65" as="geometry"/>
+    </mxCell>
+    <mxCell id="box_doc" value="&lt;b&gt;文档级编码器（Document Encoder，可训练融合层）&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#F4F8FF;strokeColor=#6C8EBF;verticalAlign=top;fontSize=12;spacingTop=6;" vertex="1" parent="1">
+      <mxGeometry x="525" y="40" width="650" height="275" as="geometry"/>
+    </mxCell>
+    <mxCell id="d_type_t" value="字段类型嵌入 &lt;b&gt;e&lt;/b&gt;&lt;sub&gt;type&lt;/sub&gt;&lt;sup&gt;(1)&lt;/sup&gt;&lt;br/&gt;&lt;b&gt;ũ&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;(T)&lt;/sup&gt; = &lt;b&gt;u&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;(T)&lt;/sup&gt; + &lt;b&gt;e&lt;/b&gt;&lt;sub&gt;type&lt;/sub&gt;&lt;sup&gt;(1)&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="box_doc">
+      <mxGeometry x="20" y="45" width="180" height="65" as="geometry"/>
+    </mxCell>
+    <mxCell id="d_type_a" value="字段类型嵌入 &lt;b&gt;e&lt;/b&gt;&lt;sub&gt;type&lt;/sub&gt;&lt;sup&gt;(2)&lt;/sup&gt;&lt;br/&gt;&lt;b&gt;ũ&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;(A)&lt;/sup&gt; = &lt;b&gt;u&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;(A)&lt;/sup&gt; + &lt;b&gt;e&lt;/b&gt;&lt;sub&gt;type&lt;/sub&gt;&lt;sup&gt;(2)&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="box_doc">
+      <mxGeometry x="20" y="175" width="180" height="65" as="geometry"/>
+    </mxCell>
+    <mxCell id="d_trans" value="&lt;b&gt;单层 Transformer 交互&lt;/b&gt;&lt;br/&gt;建立标题-摘要双向自注意力&lt;br/&gt;输出隐状态 &lt;b&gt;H&lt;/b&gt;&lt;sub&gt;doc&lt;/sub&gt; ∈ ℝ&lt;sup&gt;2×768&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="box_doc">
+      <mxGeometry x="240" y="102" width="185" height="82" as="geometry"/>
+    </mxCell>
+    <mxCell id="d_pool" value="&lt;b&gt;多头注意力池化与映射&lt;/b&gt;&lt;br/&gt;Multi-Head Pooling + 线性投影&lt;br/&gt;输出 &lt;b&gt;h&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;text&lt;/sup&gt; ∈ ℝ&lt;sup&gt;d&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" vertex="1" parent="box_doc">
+      <mxGeometry x="450" y="102" width="185" height="82" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C8EBF;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="box_doc" source="d_type_t" target="d_trans">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_d2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C8EBF;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.65;entryDx=0;entryDy=0;" edge="1" parent="box_doc" source="d_type_a" target="d_trans">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_d3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#82B366;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="box_doc" source="d_trans" target="d_pool">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="out_ht" value="&lt;b&gt;文献静态语义表征&lt;/b&gt;&lt;br/&gt;&lt;b&gt;h&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;&lt;sup&gt;text&lt;/sup&gt; ∈ ℝ&lt;sup&gt;d&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" vertex="1" parent="1">
+      <mxGeometry x="1220" y="150" width="150" height="66" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#444444;strokeWidth=1.5;" edge="1" parent="1" source="in_t" target="p_t">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#444444;strokeWidth=1.5;" edge="1" parent="1" source="in_a" target="p_a">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;" edge="1" parent="1" source="p_t" target="d_type_t">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;" edge="1" parent="1" source="p_a" target="d_type_a">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#82B366;strokeWidth=1.8;" edge="1" parent="1" source="d_pool" target="out_ht">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>

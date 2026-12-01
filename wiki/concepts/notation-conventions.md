@@ -64,6 +64,6 @@ tags:
 | $w(q, e)$ | 意图与语义联合驱动的图扩充边权重 | $\alpha \cos(\mathbf{e}_q, \mathbf{e}_{\text{cite}}(e)) + (1-\alpha)\cos(\mathbf{I}_q, \mathbf{I}_e)$ |
 | $V_{K_1}(x), E_{K_2}(x)$ | 阶段一召回种子集与阶段二图扩充剪枝候选集 | 默认 $K_1=50/100$，$K_2=20$ |
 
-## 3. 待统一口径检查项 (`needs-review`)
-1. **时间编码 $\phi(t)$ 输出维度写法**：`raw/proposal/研究点二...md` 中同时写为 $\phi:\mathbb{R}^+\to\mathbb{R}^d$ 与 $\phi(t)=\frac{1}{d}[\cos(\omega_1 t),\sin(\omega_1 t),\dots,\cos(\omega_d t),\sin(\omega_d t)]$（括号内共有 $2d$ 项分量，且原版 TGAT/TGN 归一化因子常为 $\frac{1}{\sqrt{d}}$ 或输入 $d/2$ 组频率参数）。定稿第 3 章时建议统一修正为 $\phi:\mathbb{R}^+\to\mathbb{R}^{2d}$（或取 $d/2$ 组频率使总维数为 $d$）。
-2. **向量粗体排版规范**：统一对向量 $\mathbf{s}_i^t, \mathbf{z}_n(t), \mathbf{q}_x$ 与矩阵 $\mathbf{W}$ 使用粗体，避免第 3、4 章混用斜体与粗体。
+## 3. 待统一口径检查项 (`needs-review` / 已落实修正)
+1. **时间编码 $\phi(\Delta t)$ 输出维度写法（已于第 3 章定稿统一）**：针对 `raw/proposal/研究点二...md` 中 $\phi:\mathbb{R}^+\to\mathbb{R}^d$ 与括号内 $2d$ 项正余弦分量不一致的笔误，第 3 章（式 `3-9`）已统一修正为 $\phi(\Delta t)=\sqrt{2/d_{\text{time}}}[\cos(\omega_1\Delta t),\sin(\omega_1\Delta t),\dots,\cos(\omega_{d_{\text{time}}/2}\Delta t),\sin(\omega_{d_{\text{time}}/2}\Delta t)]^\top \in \mathbb{R}^{d_{\text{time}}}$（偶数维 $d_{\text{time}}$，共 $d_{\text{time}}/2$ 组频率参数）。
+2. **向量粗体排版规范（第 3 章已全面落实）**：第 3 章统一对向量 $\mathbf{u}_n^{(T)}, \mathbf{u}_n^{(A)}, \mathbf{h}_n^{\text{text}}, \mathbf{s}_i^t, \mathbf{m}_i^t, \mathbf{h}_n^{\text{temp}}(t), \mathbf{g}_n^t, \mathbf{z}_n(t)$ 与矩阵 $\mathbf{W}, \mathbf{U}, \mathbf{H}_{\text{doc}}$ 使用粗体；GRU 内部更新门记为 $\mathbf{u}_i^{\mathrm{gru},t}$ 以避免与输出表示 $\mathbf{z}_n(t)$ 符号冲突。第 4 章撰写时须沿用同一排版规范。

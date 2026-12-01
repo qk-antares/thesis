@@ -129,3 +129,9 @@
 - [正文](../thesis/drafts/02_03_retrieval_augmented_generation.md)按定稿目录介绍向量检索增强生成与图检索增强生成。式（2-10）至式（2-14）说明内积召回、检索损失、序列生成概率、个性化 PageRank 和连通子图的选择。图 2-3 用两条具有不同施引语境的引用边说明查找方法原作的过程。
 - 各模板取 2.3 标题后至 2.4 标题前的 Markdown 字符串并去除首尾空白，保留内部标题、公式、图片标记与换行。《学术网络中时序超图的关联推理》为 1,790 字符、0 处显式编号引文，《用户特征增强的时空学术信息个性化推荐方法》为 3,743 字符、7 篇独立引文，《融合时空特征的学术知识图谱实体对齐方法》为 6,191 字符、13 篇独立引文。区间引文展开后去重。
 - 草稿正文为 3,891 个字符。按首次出现的次序将引用键换为数字编号后为 3,771 个字符，比三篇模板的中位数多 28 个字符。独立引文 7 篇。
+
+## [2026-12-01] write | 绘制第 3 章架构示意图并起草 3.1 至 3.3 节（`thesis/drafts/03_chapter3.md`）
+
+- **Inputs**：定稿目录 [00_toc.md](../thesis/drafts/00_toc.md)、[rp1-paper-representation-learning.md](own-work/rp1-paper-representation-learning.md)、[notation-conventions.md](concepts/notation-conventions.md)、[csu-cs-thesis-structure-guide.md](style-guides/csu-cs-thesis-structure-guide.md)、[references.bib](../thesis/references.bib) 与三篇毕业论文模板。
+- **Pages**：新建第 3 章草稿 [03_chapter3.md](../thesis/drafts/03_chapter3.md)（含章前导读、`3.1 研究动机`、`3.2 问题描述与模型架构`、`3.3 时序网络增强的文献表示学习`）；新建 3 组原生图源文件与 2x PNG 导出图（`thesis/drafts/figures/fig_3_1_tnpr_architecture.drawio{.png}`、`fig_3_2_hierarchical_text_encoder.drawio{.png}`、`fig_3_3_temporal_citation_network.drawio{.png}`）；更新 [notation-conventions.md](concepts/notation-conventions.md) 中 $\phi(\Delta t)$ 维度定义与 GRU 门控避冲突记号说明。
+- **Notes**：草稿 Markdown 总长 15,902 字符（去空白 14,808 字符，汉字 4,871 字），包含 3 幅结构/流程图、表 3-1 符号汇总、定义 3.1–3.2、18 个编号公式（`3-1` 至 `3-18`）与 14 条核验引文键。三篇模板对应 `3.1~3.3` 汉字数分别为 3,788、4,468 与 6,061 字，草稿汉字篇幅位于高标准区间；三幅示意图均已通过 `drawio` CLI 导出并在视觉核验后修正连线交叉与容器标题换行问题。
