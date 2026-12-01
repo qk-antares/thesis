@@ -98,7 +98,7 @@
 ## 3. 核心概念与术语符号 (`concepts/`)
 
 - [学术文献推荐核心概念与任务边界](concepts/academic-paper-recommendation.md) — 界定局部文献推荐 vs 全局文献推荐，及文本/结构/时序三维特征与 CTDG 范式。
-- [核心概念与全篇数学符号约定表](concepts/notation-conventions.md) — 统一全篇中英文术语与 CTDG/TGN/BPR 数学符号（含 3 项待统一口径检查项）。
+- [核心概念与全篇数学符号约定表](concepts/notation-conventions.md) — 统一全篇中英文术语与第 3 章（TNPR）/第 4 章（IGPR）数学符号体系（两项口径检查已落实修正）。
 - [Transformer 三大架构辨析：Encoder (BERT) vs. Decoder (GPT) vs. Encoder-Decoder (BART)](concepts/transformer-architectures-bert-gpt-bart.md) — 对比三类架构的注意力掩码、预训练目标、张量维度及引文任务选型依据。
 
 ## 4. 个人研究与实验账本 (`own-work/`)

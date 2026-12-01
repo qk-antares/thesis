@@ -141,3 +141,9 @@
 - [原始资料导航](../raw/README.md#文献分类导航)和[文献索引](index.md)使用同一套七类目录。归档包含 54 份独立 PDF、12 篇原始笔记、3 份原阅读索引和 57 篇 Wiki 编译页。两组原文副本（HGT、HippoRAG 2）经 SHA-256 核对一致，各自的两篇编译页保留并互链。
 - 已更新 Markdown 链接、Wiki 来源字段、BibTeX 中的原文路径，以及 Agent 的摄入示例。早期日志的纯文本路径记录当时的投入位置。相应批次可从[时序图精读索引](../raw/literature/other-notes/temporal-graph-index.md)、[引文推荐精读索引](../raw/literature/other-notes/citation-recommendation-index.md)和[HippoRAG 系列精读索引](../raw/literature/rag-notes/INDEX.md)查阅现址。
 - 已逐项比对 PDF 哈希、原始笔记正文及三份批次索引的表格内容。为第 2 章的专题笔记补入相关文献导航。体检覆盖 78 篇 Wiki 内容页、188 项原始资料、66 个 BibTeX 条目，未发现断链、缺失来源、漏索引页面、孤页或缺失引文键。
+
+## [2026-12-01] write | 绘制第 4 章架构与图扩充示意图并起草 4.1 至 4.3 节（`thesis/drafts/04_chapter4.md`）
+
+- **Inputs**：定稿目录 [00_toc.md](../thesis/drafts/00_toc.md)、[rp2-intent-guided-paper-recommendation.md](own-work/rp2-intent-guided-paper-recommendation.md)、[notation-conventions.md](concepts/notation-conventions.md)、[csu-cs-thesis-structure-guide.md](style-guides/csu-cs-thesis-structure-guide.md)、[references.bib](../thesis/references.bib) 与三篇毕业论文模板。
+- **Pages**：新建第 4 章草稿 [04_chapter4.md](../thesis/drafts/04_chapter4.md)（含章前导读、`4.1 研究动机`、`4.2 问题描述与模型架构`、`4.3 引用意图引导的学术文献推荐`）；新建 2 组原生图源文件与 2x PNG 导出图（`thesis/drafts/figures/fig_4_1_igpr_architecture.drawio{.png}`、`fig_4_2_intent_graph_expansion.drawio{.png}`）；更新 [notation-conventions.md](concepts/notation-conventions.md)（补充 `IGPR` 阶段二/三符号并将状态更新为 `verified`）及 [index.md](index.md)。
+- **Notes**：确定第 4 章模型简称为 `IGPR`（Intent-Guided Paper Recommendation）；三篇模板对应实验前方法小节汉字数分别为 2,905、4,100 与 5,371 字，本文草稿与第 3 章保持一致细节深度与体例；两幅示意图均已通过 `drawio` CLI 导出并在视觉核验后修正图 4-2 连线通道与索引框换行问题。

@@ -1,7 +1,7 @@
 ---
 title: "核心概念与全篇数学符号约定表"
 type: concept
-status: needs-review
+status: verified
 created: 2026-11-28
 updated: 2026-12-01
 source:
@@ -61,8 +61,9 @@ tags:
 | $\mathbf{h}_x, \mathbf{q}_x$ | 查询层级融合表征与召回空间投影向量 | $\mathbf{q}_x = \mathbf{W}^q \mathbf{h}_x + \mathbf{b}^q$ |
 | $\mathbf{c}_n, \mathbf{p}_n$ | 基于第 3 章 $\mathbf{z}_n(t_q)$ 的候选投影与伪查询重建向量 | $\mathbf{c}_n = \mathbf{W}^c \mathbf{z}_n(t_q) + \mathbf{b}^c$，$\mathbf{p}_n = \operatorname{MLP}(\mathbf{c}_n)$ |
 | $\mathbf{I}_q, \mathbf{I}_q^{(m)}, \mathbf{I}_e \in \Delta^3$ | 查询单意图、全局多意图与历史施引边软意图分布 | `Background / Method / Result Comparison`（`SciCite`） |
-| $w(q, e)$ | 意图与语义联合驱动的图扩充边权重 | $\alpha \cos(\mathbf{e}_q, \mathbf{e}_{\text{cite}}(e)) + (1-\alpha)\cos(\mathbf{I}_q, \mathbf{I}_e)$ |
-| $V_{K_1}(x), E_{K_2}(x)$ | 阶段一召回种子集与阶段二图扩充剪枝候选集 | 默认 $K_1=50/100$，$K_2=20$ |
+| $w(q, e),\ S_{\mathrm{exp}}(v)$ | 意图与语义联合驱动的图扩充边权重与扩充排序分 | $\alpha \cos(\mathbf{e}_q, \mathbf{e}_{\text{cite}}(e)) + (1-\alpha)\cos(\mathbf{I}, \mathbf{I}_e)$ |
+| $V_{K_1}(x), E_{K_2}(x)$ | 阶段一召回种子集与阶段二图扩充剪枝候选集 | 默认 $K_1=50/100$，$K_2=20$（附绑定路径 $p_{\text{path}}$、施引句 $c_{\text{cite}}$） |
+| $\mathcal{L}_{\mathrm{recall}},\ \mathcal{L}_{\mathrm{rank}}$ | 召回对比-重建联合损失与位置加权列表重排损失 | 式 `(4-7)` 与式 `(4-14)` |
 
 ## 3. 待统一口径检查项 (`needs-review` / 已落实修正)
 1. **时间编码 $\phi(\Delta t)$ 输出维度写法（已于第 3 章定稿统一）**：针对 `raw/proposal/研究点二...md` 中 $\phi:\mathbb{R}^+\to\mathbb{R}^d$ 与括号内 $2d$ 项正余弦分量不一致的笔误，第 3 章（式 `3-9`）已统一修正为 $\phi(\Delta t)=\sqrt{2/d_{\text{time}}}[\cos(\omega_1\Delta t),\sin(\omega_1\Delta t),\dots,\cos(\omega_{d_{\text{time}}/2}\Delta t),\sin(\omega_{d_{\text{time}}/2}\Delta t)]^\top \in \mathbb{R}^{d_{\text{time}}}$（偶数维 $d_{\text{time}}$，共 $d_{\text{time}}/2$ 组频率参数）。
