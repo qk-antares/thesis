@@ -18,7 +18,7 @@ tags:
 
 # Local Citation Recommendation with Hierarchical-Attention Text Encoder and SciBERT-based Reranking
 
-- **作者与发表信息**：Nianlong Gu, Yingqiang Gao, Richard H.R. Hahnloser (UZH / ETH Zurich) — `arXiv:2112.01206v3 [cs.IR]` (2022)
+- **作者与发表信息**：Nianlong Gu, Yingqiang Gao, Richard H.R. Hahnloser (UZH / ETH Zurich) — ECIR 2022，274–288 页。本地保存 arXiv:2112.01206v3 作者版本。[正式论文](https://link.springer.com/chapter/10.1007/978-3-030-99736-6_19)
 - **Citekey**：`Gu2022HAtten`（见 [references.bib](../../thesis/references.bib)）
 - **原文与笔记**：`raw/literature/2022_arXiv_HAtten.pdf`、`raw/literature/paper-read-notes/2022_arXiv_HAtten.md`
 - **方法深度剖析**：[HAtten 层级注意力预取器剖析](../methods/hatten-prefetcher.md)

@@ -18,6 +18,30 @@
 - [Zheng et al. (2026) CiteRAG: 面向学术引文预测的多层级 RAG 基准与框架](sources/zheng-2026-citerag.md) — 提出 55 万篇三层级 CS 语料、位置级 `PACA@k` 与检索增强 `CitationRetriever-8B / Generator-30B`（`Zheng2026CiteRAG`）。
 - [开题资料编译：研究背景与国内外研究现状基线](sources/proposal-background-and-survey.md) — 梳理开题背景、信息过载痛点、局部/全局推荐分类及 `[1]`–`[12]` 初始参考文献清单。
 
+- [Context-aware Citation Recommendation（WWW 2010）](sources/he-2010-contextaware.md) — 用历史施引语境估计篇级与位置级相关性。
+- [ClusCite: Effective Citation Recommendation by Information Network-Based Clustering（KDD 2014）](sources/ren-2014-cluscite.md) — 在异构学术网络中按兴趣群组学习相关性与权威性。
+- [A Neural Probabilistic Model for Context Based Citation Recommendation（AAAI 2015）](sources/huang-2015-npm.md) — 学习施引上下文到被引论文的条件概率。
+- [Neural Citation Network for Context-Aware Citation Recommendation（SIGIR 2017）](sources/ebesu-2017-ncn.md) — 根据局部语境和作者关系为候选标题评分。
+- [Content-Based Citation Recommendation（NAACL 2018）](sources/bhagavatula-2018-citeomatic.md) — 内容驱动的两阶段篇级引文推荐。
+- [Generative Adversarial Network Based Heterogeneous Bibliographic Network Representation for Personalized Citation Recommendation（AAAI 2018）](sources/cai-2018-ganhbnr.md) — 结合节点内容与结构的个性化引文推荐。
+- [hyperdoc2vec: Distributed Representations of Hypertext Documents（ACL 2018）](sources/han-2018-hyperdoc2vec.md) — 保留引用方向与施引语境的文献表示。
+- [SciBERT: A Pretrained Language Model for Scientific Text（EMNLP 2019）](sources/beltagy-2019-scibert.md) — 科学语料预训练与领域词表。
+- [Structural Scaffolds for Citation Intent Classification in Scientific Publications（NAACL 2019）](sources/cohan-2019-scicite.md) — 从施引语句辨认背景、方法与结果比较意图。
+- [Dual Attention Model for Citation Recommendation（COLING 2020）](sources/zhang-2020-dacr.md) — 结合章节和已有引文的双注意力局部推荐。
+- [Heterogeneous Graph Transformer（WWW 2020）](sources/hu-2020-hgt.md) — 面向异构学术图的类型感知注意力。
+- [Inductive Representation Learning on Temporal Graphs（ICLR 2020）](sources/xu-2020-tgat.md) — 基于历史邻域和时间差的归纳式图表示。
+- [SPECTER: Document-level Representation Learning using Citation-informed Transformers（ACL 2020）](sources/cohan-2020-specter.md) — 以引文三元组监督篇级文本编码。
+- [Large-scale Evaluation of Transformer-based Article Encoders on the Task of Citation Recommendation（Workshop on Scholarly Document Processing 2022）](sources/medic-2022-mdcr.md) — 跨领域难候选评测与词项检索基线。
+- [Multi-Vector Models with Textual Guidance for Fine-Grained Scientific Document Similarity（NAACL 2022）](sources/mysore-2022-aspire.md) — 以共引句监督文献不同方面的匹配。
+- [Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings（EMNLP 2022）](sources/ostendorff-2022-scincl.md) — 从引文图近邻选择对比训练样本。
+- [Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents（EMNLP 2023）](sources/sun-2023-rankgpt.md) — 通过候选编号排列进行列表式重排。
+- [SciRepEval: A Multi-Format Benchmark for Scientific Document Representations（EMNLP 2023）](sources/singh-2023-scirepeval.md) — 按任务形式评测并适配科学文献表示。
+- [CiteME: Can Language Models Accurately Cite Scientific Claims?（NeurIPS（Datasets and Benchmarks） 2024）](sources/press-2024-citeme.md) — 检验语言模型能否还原科学论断的真实出处。
+- [LitSearch: A Retrieval Benchmark for Scientific Literature Search（EMNLP 2024）](sources/ajith-2024-litsearch.md) — 以真实调研问题比较论文检索与重排。
+- [Recommending Missed Citations Identified by Reviewers: A New Task, Dataset and Baselines（LREC-COLING 2024）](sources/long-2024-rmcnet.md) — 从同行评审中发现稿件漏引的论文。
+- [Authority Bias in Conversational Search Engines for Academic Paper Recommendation.（EMNLP 2026）](sources/jinadu-2026-authoritybias.md) — 固定文献内容后检验大模型的权威偏好。
+- [CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation（ACL 2026）](sources/choi-2026-citeguard.md) — 以检索证据校验科学论断的引文归属。
+
 ## 2. 方法与代码剖析 (`methods/`)
 
 - [TGN 连续时间动态图通用架构剖析](methods/tgn-framework.md) — 详解 TGN 五大组件、防信息泄漏 Raw Message Store 机制与消融超参规律。
@@ -44,6 +68,8 @@
 
 - [从 TGN 到动态引文推荐的技术演进与差异对比](syntheses/tgn-to-citation-recommendation-evolution.md) — 对比 TGN、TGN-TRec 与第 3 章研究点一的表示学习设计及其对第 4 章推荐的支撑。
 - [局部文献推荐（LCR）五大技术范式演进综合](syntheses/local-citation-recommendation-paradigms.md) — 汇总五大技术范式，定位第 4 章研究点二及其与第 3 章表示学习的衔接。
+
+- [国内外文献推荐研究对照表](syntheses/survey-paper-recommendation-evidence.md) — 按 1.2 三节回查引文、实验任务、本文使用的证据和本地 PDF。
 
 ## 6. 学院规范与范文提炼 (`style-guides/`)
 

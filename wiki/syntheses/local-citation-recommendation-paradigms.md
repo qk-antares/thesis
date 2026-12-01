@@ -39,3 +39,5 @@ tags:
 - **承接第 3 章[研究点一](../own-work/rp1-paper-representation-learning.md)融合表示 + `LitFM`（伪查询召回）+ `HAtten`（Query 层级编码）**：在消费第 3 章门控融合表示的基础上做伪查询重建，既弥补 `HAtten` 无图结构与 `LitFM` 仅用冻结篇级 BERT 的双重短板，又避免重复邻域平滑；
 - **升级 `SymTax` 扩充器（融合 `HippoRAG` GraphRAG 与 `ILCiteR` 施引证据直觉）**：用带**引用意图排序的历史施引句**驱动引文图边扩展，既克服 `SymTax` 无脑按频次扩充的噪声，又规避 `HippoRAG` 无关边语义缺失与 `ILCiteR` 无法泛化新论文的短板；
 - **接入 LLM 重排（借鉴 `CiteRAG` / `LitFM`）**：从纯粹判别式双曲特征重排进化为融合结构证据与局部语境的大语言模型精排/推荐输出。
+
+关于全库检索、给定候选选择与出处归属三种实验口径，参见[国内外文献推荐研究对照表](survey-paper-recommendation-evidence.md)。
