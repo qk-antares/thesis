@@ -50,7 +50,7 @@
 
 围绕统一处理局部与全局查询并充分发挥引文网络多跳证据价值，本章设计如图 4-1 所示的 IGPR 三阶段渐进式推荐架构：
 
-![IGPR 整体模型架构](figures/fig_4_1_igpr_architecture.drawio.png)
+![IGPR 整体模型架构](figures/fig_4_1_igpr_architecture.png)
 
 *图 4-1 IGPR 整体模型架构*
 
@@ -124,7 +124,7 @@ $$
 
 阶段一筛选的种子集 $V_{K_1}(x)$ 虽然具备较高主题近似度，但仍难以仅凭文本向量的近邻搜索覆盖“通过核心方法溯源或沿关键对比脉络发现”的多跳潜在引用文献[@Goyal2024SymTax]。同时，学术网络若采用盲目 1 跳频次扩展或无边语义区分的 PPR 扩散，往往引入大量泛泛背景综述或主题偏离边[@JimenezGutierrez2024HippoRAG]。为此，本节设计如图 4-2 所示的引用意图引导图搜索扩充模块，利用历史边级引用意图与施引句原句语义同时驾驭局部单一意图精搜与全局多意图多元扩充。
 
-![引用意图引导的局部/全局图搜索扩充机制](figures/fig_4_2_intent_graph_expansion.drawio.png)
+![引用意图引导的局部/全局图搜索扩充机制](figures/fig_4_2_intent_graph_expansion.png)
 
 *图 4-2 引用意图引导的局部/全局图搜索扩充机制*
 

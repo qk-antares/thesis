@@ -50,7 +50,7 @@
 
 本章提出的 TNPR 模型总体结构如图 3-1 所示，由分层文本语义特征提取分支、连续时间动态引文网络分支和跨模态门控融合模块协同组成。
 
-![TNPR 整体模型架构](figures/fig_3_1_tnpr_architecture.drawio.png)
+![TNPR 整体模型架构](figures/fig_3_1_tnpr_architecture.png)
 
 *图 3-1 TNPR 整体模型架构*
 
@@ -66,7 +66,7 @@
 
 论文标题短小精悍、高度浓缩方法核心与研究主题，而摘要篇幅较长、侧重背景动机与实验概述。若直接将二者拼接输入编码器做整体池化，标题中的关键学术术语极易被摘要长序列稀释。受分层文档注意力架构启发[@Gu2022HAtten]，本节采用图 3-2 所示的“段落级编码—文档级融合”两阶段结构提取文献静态语义表征。
 
-![分层文本语义特征提取模块结构](figures/fig_3_2_hierarchical_text_encoder.drawio.png)
+![分层文本语义特征提取模块结构](figures/fig_3_2_hierarchical_text_encoder.png)
 
 *图 3-2 分层文本语义特征提取模块结构*
 
@@ -121,7 +121,7 @@ $$
 
 为刻画论文在引文交互流中的连续动态演进，本节基于连续时间动态引文网络构建图 3-3 所示的时序建模分支，包含语义初始化、方向敏感消息传递、GRU 记忆更新与多层时序图注意力聚合四个步骤。
 
-![时序引文网络建模与记忆更新流程](figures/fig_3_3_temporal_citation_network.drawio.png)
+![时序引文网络建模与记忆更新流程](figures/fig_3_3_temporal_citation_network.png)
 
 *图 3-3 时序引文网络建模与记忆更新流程*
 
