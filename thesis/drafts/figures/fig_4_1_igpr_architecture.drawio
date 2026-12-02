@@ -1,27 +1,27 @@
-<mxGraphModel adaptiveColors="auto">
+<mxGraphModel math="1" adaptiveColors="auto">
   <root>
     <mxCell id="0"/>
     <mxCell id="1" parent="0"/>
-    <mxCell id="in_local" value="&lt;b&gt;局部推荐查询 &lt;i&gt;x&lt;/i&gt;&lt;sub&gt;local&lt;/sub&gt;&lt;/b&gt;&lt;br/&gt;标题 &lt;i&gt;T&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;、摘要 &lt;i&gt;A&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;&lt;br/&gt;含 [ref] 局部上下文 &lt;i&gt;C&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
-      <mxGeometry x="25" y="45" width="185" height="80" as="geometry"/>
+    <mxCell id="in_local" value="&lt;b&gt;局部推荐查询 \(x_{\text{local}}\)&lt;/b&gt;&lt;br/&gt;标题 \(T_x\)、摘要 \(A_x\)、上下文 \(C_x\)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="20" y="46" width="182" height="54" as="geometry"/>
     </mxCell>
-    <mxCell id="in_global" value="&lt;b&gt;全局推荐查询 &lt;i&gt;x&lt;/i&gt;&lt;sub&gt;global&lt;/sub&gt;&lt;/b&gt;&lt;br/&gt;待写论文标题 &lt;i&gt;T&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;、摘要 &lt;i&gt;A&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
-      <mxGeometry x="25" y="148" width="185" height="68" as="geometry"/>
+    <mxCell id="in_global" value="&lt;b&gt;全局推荐查询 \(x_{\text{global}}\)&lt;/b&gt;&lt;br/&gt;待写论文标题 \(T_x\)、摘要 \(A_x\)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="20" y="108" width="182" height="50" as="geometry"/>
     </mxCell>
-    <mxCell id="in_ch3" value="&lt;b&gt;第 3 章候选文献表示&lt;/b&gt;&lt;br/&gt;&lt;b&gt;z&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;(t&lt;sub&gt;q&lt;/sub&gt;) ∈ ℝ&lt;sup&gt;d&lt;/sup&gt;&lt;br/&gt;（免重复邻域平均聚合）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;" vertex="1" parent="1">
-      <mxGeometry x="25" y="295" width="185" height="82" as="geometry"/>
+    <mxCell id="in_ch3" value="&lt;b&gt;第 3 章候选文献表示&lt;/b&gt;&lt;br/&gt;\(\mathbf{z}_n(t_q) \in \mathbb{R}^d\)&lt;br/&gt;（免重复邻域平均聚合）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="20" y="268" width="182" height="74" as="geometry"/>
     </mxCell>
-    <mxCell id="box_recall" value="&lt;b&gt;阶段一：层次化查询编码与伪查询向量召回&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#F4F8FF;strokeColor=#6C8EBF;verticalAlign=top;align=left;spacingLeft=14;fontSize=13;spacingTop=6;" vertex="1" parent="1">
-      <mxGeometry x="255" y="20" width="320" height="378" as="geometry"/>
+    <mxCell id="box_recall" value="&lt;b&gt;阶段一：层次化查询编码与向量召回&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#F4F8FF;strokeColor=#6C8EBF;verticalAlign=top;align=left;spacingLeft=14;fontSize=12;spacingTop=6;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="232" y="18" width="320" height="340" as="geometry"/>
     </mxCell>
-    <mxCell id="s1_qenc" value="&lt;b&gt;层次化查询编码器&lt;/b&gt;&lt;br/&gt;冻结 SciBERT + Type Emb + Transformer&lt;br/&gt;投影输出查询向量 &lt;b&gt;q&lt;/b&gt;&lt;sub&gt;x&lt;/sub&gt; = &lt;b&gt;W&lt;/b&gt;&lt;sup&gt;q&lt;/sup&gt;&lt;b&gt;h&lt;/b&gt;&lt;sub&gt;x&lt;/sub&gt; + &lt;b&gt;b&lt;/b&gt;&lt;sup&gt;q&lt;/sup&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="box_recall">
-      <mxGeometry x="20" y="45" width="280" height="86" as="geometry"/>
+    <mxCell id="s1_qenc" value="&lt;b&gt;层次化查询编码器&lt;/b&gt;&lt;br/&gt;冻结 SciBERT + Type Emb + Transformer&lt;br/&gt;输出查询向量 \(\mathbf{q}_x = \mathbf{W}^q \mathbf{h}_x + \mathbf{b}^q\)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_recall">
+      <mxGeometry x="15" y="38" width="290" height="92" as="geometry"/>
     </mxCell>
-    <mxCell id="s1_sim" value="&lt;b&gt;余弦检索与种子筛选&lt;/b&gt;&lt;br/&gt;cos(&lt;b&gt;q&lt;/b&gt;&lt;sub&gt;x&lt;/sub&gt;, &lt;b&gt;c&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt; + &lt;b&gt;p&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;) → Top-&lt;i&gt;K&lt;/i&gt;&lt;sub&gt;1&lt;/sub&gt; 种子集 &lt;i&gt;V&lt;/i&gt;&lt;sub&gt;&lt;i&gt;K&lt;/i&gt;&lt;sub&gt;1&lt;/sub&gt;&lt;/sub&gt;(x)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="box_recall">
-      <mxGeometry x="20" y="162" width="280" height="72" as="geometry"/>
+    <mxCell id="s1_sim" value="&lt;b&gt;余弦检索与种子筛选&lt;/b&gt;&lt;br/&gt;\(\cos(\mathbf{q}_x, \mathbf{c}_n + \mathbf{p}_n) \to \text{Top-}K_1\) 种子集 \(V_{K_1}(x)\)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_recall">
+      <mxGeometry x="15" y="150" width="290" height="64" as="geometry"/>
     </mxCell>
-    <mxCell id="s1_cand" value="&lt;b&gt;候选投影与伪查询重建&lt;/b&gt;&lt;br/&gt;&lt;b&gt;c&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt; = &lt;b&gt;W&lt;/b&gt;&lt;sup&gt;c&lt;/sup&gt;&lt;b&gt;z&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;(t&lt;sub&gt;q&lt;/sub&gt;) + &lt;b&gt;b&lt;/b&gt;&lt;sup&gt;c&lt;/sup&gt;,  &lt;b&gt;p&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt; = MLP&lt;sub&gt;re&lt;/sub&gt;(&lt;b&gt;c&lt;/b&gt;&lt;sub&gt;n&lt;/sub&gt;)&lt;br/&gt;（InfoNCE + ℓ&lt;sub&gt;1&lt;/sub&gt; 伪查询重建损失联合训练）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="box_recall">
-      <mxGeometry x="20" y="266" width="280" height="90" as="geometry"/>
+    <mxCell id="s1_cand" value="&lt;b&gt;候选投影与伪查询重建&lt;/b&gt;&lt;br/&gt;\(\mathbf{c}_n = \mathbf{W}^c \mathbf{z}_n(t_q) + \mathbf{b}^c,\ \mathbf{p}_n = \operatorname{MLP}_{\mathrm{re}}(\mathbf{c}_n)\)&lt;br/&gt;（InfoNCE + \(\ell_1\) 伪查询重建损失联合训练）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_recall">
+      <mxGeometry x="15" y="250" width="290" height="74" as="geometry"/>
     </mxCell>
     <mxCell id="e_r1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C8EBF;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="box_recall" source="s1_qenc" target="s1_sim">
       <mxGeometry relative="1" as="geometry"/>
@@ -29,17 +29,17 @@
     <mxCell id="e_r2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6C8EBF;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="box_recall" source="s1_cand" target="s1_sim">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
-    <mxCell id="box_expand" value="&lt;b&gt;阶段二：引用意图引导的图搜索扩充&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#FFFDF4;strokeColor=#D6B656;verticalAlign=top;align=left;spacingLeft=14;fontSize=13;spacingTop=6;" vertex="1" parent="1">
-      <mxGeometry x="620" y="20" width="305" height="378" as="geometry"/>
+    <mxCell id="box_expand" value="&lt;b&gt;阶段二：引用意图引导的图搜索扩充&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#FFFDF4;strokeColor=#D6B656;verticalAlign=top;align=left;spacingLeft=14;fontSize=12;spacingTop=6;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="582" y="18" width="315" height="340" as="geometry"/>
     </mxCell>
-    <mxCell id="s2_intent" value="&lt;b&gt;单 / 多引用意图构造&lt;/b&gt;&lt;br/&gt;局部：由 &lt;i&gt;C&lt;sub&gt;x&lt;/sub&gt;&lt;/i&gt; 预测唯一分布 &lt;b&gt;I&lt;/b&gt;&lt;sub&gt;q&lt;/sub&gt; ∈ Δ&lt;sup&gt;3&lt;/sup&gt;&lt;br/&gt;全局：构造多意图原型 {&lt;b&gt;I&lt;/b&gt;&lt;sub&gt;q&lt;/sub&gt;&lt;sup&gt;(1)&lt;/sup&gt;, …, &lt;b&gt;I&lt;/b&gt;&lt;sub&gt;q&lt;/sub&gt;&lt;sup&gt;(M)&lt;/sup&gt;}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="box_expand">
-      <mxGeometry x="20" y="45" width="265" height="86" as="geometry"/>
+    <mxCell id="s2_intent" value="&lt;b&gt;单 / 多引用意图构造&lt;/b&gt;&lt;br/&gt;局部：由 \(C_x\) 预测唯一分布 \(\mathbf{I}_q \in \Delta^3\)&lt;br/&gt;全局：构造多意图原型 \(\{\mathbf{I}_q^{(1)}, \dots, \mathbf{I}_q^{(M)}\}\)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_expand">
+      <mxGeometry x="15" y="38" width="285" height="92" as="geometry"/>
     </mxCell>
-    <mxCell id="s2_graph" value="&lt;b&gt;因果受限子图意图加权扩充&lt;/b&gt;&lt;br/&gt;出边 &lt;i&gt;s&lt;/i&gt;→&lt;i&gt;v&lt;/i&gt; 与历史入边/共引 &lt;i&gt;u&lt;/i&gt;→&lt;i&gt;s&lt;/i&gt; (&lt;i&gt;t&lt;sub&gt;u&lt;/sub&gt;&lt;/i&gt;&lt;&lt;i&gt;t&lt;sub&gt;q&lt;/sub&gt;&lt;/i&gt;)&lt;br/&gt;按边权 &lt;i&gt;w&lt;/i&gt;(q, e) 沿引文图 1–2 跳扩散" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="box_expand">
-      <mxGeometry x="20" y="158" width="265" height="86" as="geometry"/>
+    <mxCell id="s2_graph" value="&lt;b&gt;因果受限子图意图加权扩充&lt;/b&gt;&lt;br/&gt;出边 \(s \to v\) 与历史入边 \(u \to s\ (t_u &lt; t_q)\)&lt;br/&gt;按边权 \(w(q, e)\) 沿引文图 1–2 跳扩散" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_expand">
+      <mxGeometry x="15" y="150" width="285" height="64" as="geometry"/>
     </mxCell>
-    <mxCell id="s2_evid" value="&lt;b&gt;Top-&lt;i&gt;K&lt;/i&gt;&lt;sub&gt;2&lt;/sub&gt; 剪枝与证据绑定&lt;/b&gt;&lt;br/&gt;输出候选集 &lt;i&gt;E&lt;/i&gt;&lt;sub&gt;&lt;i&gt;K&lt;/i&gt;&lt;sub&gt;2&lt;/sub&gt;&lt;/sub&gt;(x) (K&lt;sub&gt;2&lt;/sub&gt;=20)&lt;br/&gt;保留路径 &lt;i&gt;p&lt;/i&gt;&lt;sub&gt;path&lt;/sub&gt;、施引句 &lt;i&gt;c&lt;/i&gt;&lt;sub&gt;cite&lt;/sub&gt; 与意图匹配" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="box_expand">
-      <mxGeometry x="20" y="272" width="265" height="84" as="geometry"/>
+    <mxCell id="s2_evid" value="&lt;b&gt;Top-\(K_2\) 剪枝与证据绑定&lt;/b&gt;&lt;br/&gt;输出候选集 \(E_{K_2}(x)\ (K_2 = 20)\)&lt;br/&gt;保留路径 \(p_{\text{path}}\)、施引句 \(c_{\text{cite}}\) 与意图" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_expand">
+      <mxGeometry x="15" y="250" width="285" height="74" as="geometry"/>
     </mxCell>
     <mxCell id="e_ex1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D6B656;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="box_expand" source="s2_intent" target="s2_graph">
       <mxGeometry relative="1" as="geometry"/>
@@ -47,25 +47,25 @@
     <mxCell id="e_ex2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D6B656;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="box_expand" source="s2_graph" target="s2_evid">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
-    <mxCell id="box_rerank" value="&lt;b&gt;阶段三：证据增强大模型编号重排&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#F3FBF3;strokeColor=#82B366;verticalAlign=top;align=left;spacingLeft=14;fontSize=13;spacingTop=6;" vertex="1" parent="1">
-      <mxGeometry x="970" y="65" width="275" height="288" as="geometry"/>
+    <mxCell id="box_rerank" value="&lt;b&gt;阶段三：基于微调大语言模型的候选重排&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;dashed=1;dashPattern=5 5;fillColor=#F3FBF3;strokeColor=#82B366;verticalAlign=top;align=left;spacingLeft=14;fontSize=12;spacingTop=6;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="927" y="58" width="284" height="260" as="geometry"/>
     </mxCell>
-    <mxCell id="s3_prompt" value="&lt;b&gt;结构化证据 Prompt 构造&lt;/b&gt;&lt;br/&gt;查询文本与意图描述&lt;br/&gt;+[ID] 标题、摘要、搜索路径与历史施引句" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" vertex="1" parent="box_rerank">
-      <mxGeometry x="20" y="50" width="235" height="90" as="geometry"/>
+    <mxCell id="s3_prompt" value="&lt;b&gt;结构化证据 Prompt 构造&lt;/b&gt;&lt;br/&gt;查询文本与意图描述&lt;br/&gt;+ [ID] 标题、摘要、路径与施引句" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_rerank">
+      <mxGeometry x="15" y="42" width="254" height="76" as="geometry"/>
     </mxCell>
-    <mxCell id="s3_llm" value="&lt;b&gt;LoRA 微调大模型列表式重排&lt;/b&gt;&lt;br/&gt;Qwen2.5-7B 候选序打乱防位置偏置&lt;br/&gt;输出 JSON 排序 ID（0% 标题幻觉）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;" vertex="1" parent="box_rerank">
-      <mxGeometry x="20" y="172" width="235" height="90" as="geometry"/>
+    <mxCell id="s3_llm" value="&lt;b&gt;LoRA 微调大模型列表式重排&lt;/b&gt;&lt;br/&gt;Qwen2.5-7B 候选序打乱防位置偏置&lt;br/&gt;输出 JSON 排序 ID（0% 标题幻觉）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="box_rerank">
+      <mxGeometry x="15" y="158" width="254" height="76" as="geometry"/>
     </mxCell>
     <mxCell id="e_rr1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#82B366;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="box_rerank" source="s3_prompt" target="s3_llm">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
-    <mxCell id="out_rec" value="&lt;b&gt;有序文献推荐结果&lt;/b&gt;&lt;br/&gt;局部精准引用 / 全局多元参考&lt;br/&gt;附带可解释施引证据" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
-      <mxGeometry x="1285" y="185" width="175" height="84" as="geometry"/>
+    <mxCell id="out_rec" value="&lt;b&gt;有序文献推荐结果&lt;/b&gt;&lt;br/&gt;局部精准引用 / 全局多元参考&lt;br/&gt;附带可解释施引证据" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;fontFamily=Times New Roman, SimSun, Songti SC, Liberation Serif, Noto Serif CJK SC;" vertex="1" parent="1">
+      <mxGeometry x="1241" y="216" width="168" height="76" as="geometry"/>
     </mxCell>
-    <mxCell id="e_in1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#444444;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="in_local" target="s1_qenc">
+    <mxCell id="e_in1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#444444;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.18478;entryDx=0;entryDy=0;" edge="1" parent="1" source="in_local" target="s1_qenc">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
-    <mxCell id="e_in2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#444444;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.72;entryDx=0;entryDy=0;" edge="1" parent="1" source="in_global" target="s1_qenc">
+    <mxCell id="e_in2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#444444;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.83696;entryDx=0;entryDy=0;" edge="1" parent="1" source="in_global" target="s1_qenc">
       <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     <mxCell id="e_in3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9673A6;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="in_ch3" target="s1_cand">
@@ -77,18 +77,13 @@
     <mxCell id="e_23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D6B656;strokeWidth=1.6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="s2_evid" target="s3_prompt">
       <mxGeometry relative="1" as="geometry">
         <Array as="points">
-          <mxPoint x="945" y="334"/>
-          <mxPoint x="945" y="160"/>
+          <mxPoint x="912" y="305"/>
+          <mxPoint x="912" y="138"/>
         </Array>
       </mxGeometry>
     </mxCell>
     <mxCell id="e_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#82B366;strokeWidth=1.8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3_llm" target="out_rec">
-      <mxGeometry relative="1" as="geometry">
-        <Array as="points">
-          <mxPoint x="1265" y="282"/>
-          <mxPoint x="1265" y="227"/>
-        </Array>
-      </mxGeometry>
+      <mxGeometry relative="1" as="geometry"/>
     </mxCell>
   </root>
 </mxGraphModel>
