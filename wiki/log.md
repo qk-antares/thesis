@@ -147,3 +147,8 @@
 - **Inputs**：定稿目录 [00_toc.md](../thesis/drafts/00_toc.md)、[rp2-intent-guided-paper-recommendation.md](own-work/rp2-intent-guided-paper-recommendation.md)、[notation-conventions.md](concepts/notation-conventions.md)、[csu-cs-thesis-structure-guide.md](style-guides/csu-cs-thesis-structure-guide.md)、[references.bib](../thesis/references.bib) 与三篇毕业论文模板。
 - **Pages**：新建第 4 章草稿 [04_chapter4.md](../thesis/drafts/04_chapter4.md)（含章前导读、`4.1 研究动机`、`4.2 问题描述与模型架构`、`4.3 引用意图引导的学术文献推荐`）；新建 2 组原生图源文件与 2x PNG 导出图（`thesis/drafts/figures/fig_4_1_igpr_architecture.drawio{.png}`、`fig_4_2_intent_graph_expansion.drawio{.png}`）；更新 [notation-conventions.md](concepts/notation-conventions.md)（补充 `IGPR` 阶段二/三符号并将状态更新为 `verified`）及 [index.md](index.md)。
 - **Notes**：确定第 4 章模型简称为 `IGPR`（Intent-Guided Paper Recommendation）；三篇模板对应实验前方法小节汉字数分别为 2,905、4,100 与 5,371 字，本文草稿与第 3 章保持一致细节深度与体例；两幅示意图均已通过 `drawio` CLI 导出并在视觉核验后修正图 4-2 连线通道与索引框换行问题。
+
+## [2026-12-02] write | 起草 2.4 本章小结
+
+- [2.4 本章小结](../thesis/drafts/02_04_chapter_summary.md)用一个自然段概括 2.1 至 2.3，并说明这些技术如何用于文献表示学习、候选检索和重排。
+- 去除节标题、章间分隔线和首尾空白后，三篇模板同节正文分别为 97、154、286 个字符，均为单段。本节正文为 149 个字符。
