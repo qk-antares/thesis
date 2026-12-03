@@ -3,7 +3,7 @@ title: "国内外文献推荐研究对照表"
 type: synthesis
 status: verified
 created: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-03
 source:
   - wiki/sources/content-based-rec/he-2010-contextaware.md
   - wiki/sources/content-based-rec/huang-2015-npm.md
@@ -100,3 +100,5 @@ tags:
 | [JimenezGutierrez2025HippoRAG2](../sources/rag/jimenez-gutierrez-2025-hipporag2-recommendation.md) | ICML 2025 | 以段落节点和事实识别改进图检索，原文任务为问答 | [PDF](../../raw/literature/rag-pdf/2025_ICML_HippoRAG2.pdf) |
 | [Cohan2019SciCite](../sources/other/cohan-2019-scicite.md) | NAACL 2019 | 从施引语句辨认背景、方法与结果比较意图 | [PDF](../../raw/literature/other-pdf/2019_NAACL_SciCite.pdf) |
 | [Choi2026CiteGuard](../sources/llm-based-rec/choi-2026-citeguard.md) | ACL 2026 | 以检索证据校验科学论断的引文归属 | [PDF](../../raw/literature/llm-based-rec-pdf/2026_ACL_CiteGuard.pdf) |
+
+各方法的公开代码、数据样本和时序评测适配见[引文推荐数据选型报告](citation-recommendation-datasets.md)。

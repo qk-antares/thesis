@@ -109,6 +109,8 @@
 
 ## 5. 跨文献综合与研究脉络 (`syntheses/`)
 
+- [引文推荐的代码、评测样本与时序数据选型](syntheses/citation-recommendation-datasets.md) — 作者仓库、真实样本、Citeomatic、HAtten 与 ArSyTa 的年份和引文核验，以及两章共用的时间切分协议。
+
 - [从 TGN 到动态引文推荐的技术演进与差异对比](syntheses/tgn-to-citation-recommendation-evolution.md) — 对比 TGN、TGN-TRec 与第 3 章研究点一的表示学习设计及其对第 4 章推荐的支撑。
 - [局部文献推荐（LCR）五大技术范式演进综合](syntheses/local-citation-recommendation-paradigms.md) — 汇总五大技术范式，定位第 4 章研究点二及其与第 3 章表示学习的衔接。
 

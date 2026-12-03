@@ -163,3 +163,7 @@
 - [第 5 章草稿](../thesis/drafts/05_chapter5.md)依据定稿摘要、目录及第 3、4 章方法，覆盖章前导读、5.1、5.2 和 5.3.1 至 5.3.4。按作者确认的架构设计口径说明业务与模型接口，数据源、数据库、服务框架与部署环境待选型。
 - 随稿提供[业务流程图](../thesis/drafts/figures/fig_5_1_business_workflow.drawio)、[系统分层架构图](../thesis/drafts/figures/fig_5_2_system_architecture.drawio)和[引文边与施引证据示例](../thesis/drafts/figures/fig_5_3_citation_evidence.drawio)及对应的 PNG。
 - 分别取 5.1、5.2、5.3 标题后的 Markdown 正文，去除首尾空白后相加，保留 5.3 的子标题、图片标记、图注与内部换行。三篇模板共 3,783、4,440、5,193 个字符，草稿三节分别为 915、848、2,845 个字符，合计 4,608 个字符。
+
+## [2026-12-03] query | 引文推荐代码与数据集选型
+
+- [数据集选型报告](syntheses/citation-recommendation-datasets.md)按两个研究点的字段需求比较已引论文使用的数据集与公开语料，记录获取入口、原始样本和适用任务，并核验 Citeomatic、HAtten 各子集的年份与引文，以及从 ArSyTa 论文 ID 还原预印本年月、按月或按年筛选引用位置的可行性。
