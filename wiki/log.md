@@ -157,3 +157,9 @@
 
 - [1.1 草稿](../thesis/drafts/01_01_research_background_and_significance.md)新增两幅图。图 1-1 裁自[美国国家科学委员会图 29 原图](../raw/literature/other-figures/nsbsep20261-fig029.png)，保留全部图线、坐标轴与图例，数据与官网配套表核对。图 1-2 合并[开题材料](../raw/proposal/研究现状.md)的局部与全局推荐子图。
 - 以唯一文献计，1.1 从 4 项增至 12 项。时序超图、用户特征推荐、实体对齐三篇模板的 1.1 分别为 9、10、14 项，文末参考文献分别为 69、78、92 项。草稿全文已引用 61 项，文献库共 66 项。
+
+## [2026-12-02] write | 起草第 5 章业务分析、系统架构与关键技术实现
+
+- [第 5 章草稿](../thesis/drafts/05_chapter5.md)依据定稿摘要、目录及第 3、4 章方法，覆盖章前导读、5.1、5.2 和 5.3.1 至 5.3.4。按作者确认的架构设计口径说明业务与模型接口，数据源、数据库、服务框架与部署环境待选型。
+- 随稿提供[业务流程图](../thesis/drafts/figures/fig_5_1_business_workflow.drawio)、[系统分层架构图](../thesis/drafts/figures/fig_5_2_system_architecture.drawio)和[引文边与施引证据示例](../thesis/drafts/figures/fig_5_3_citation_evidence.drawio)及对应的 PNG。
+- 分别取 5.1、5.2、5.3 标题后的 Markdown 正文，去除首尾空白后相加，保留 5.3 的子标题、图片标记、图注与内部换行。三篇模板共 3,783、4,440、5,193 个字符，草稿三节分别为 915、848、2,845 个字符，合计 4,608 个字符。

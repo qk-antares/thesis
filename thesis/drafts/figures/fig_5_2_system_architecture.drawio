@@ -1,0 +1,172 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="fig_5_2_system_architecture" name="系统设计">
+    <mxGraphModel page="1" pageWidth="1130" pageHeight="600" background="#FFFFFF" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#F6F3F8;strokeColor=#674E80;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="20" y="20" width="1090" height="108" />
+        </mxCell>
+        <mxCell id="c3" parent="1" value="应用层" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=24;fontColor=#674E80;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="30" y="37" width="165" height="37" />
+        </mxCell>
+        <mxCell id="c4" parent="1" value="写作与资料查阅" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="28" y="79" width="168" height="24" />
+        </mxCell>
+        <mxCell id="c5" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="210" y="33" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c6" parent="1" value="文献管理" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#674E80;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="215" y="40" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c7" parent="1" value="题录详情 · 稿件引用列表" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="214" y="75" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c8" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="505" y="33" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c9" parent="1" value="引文网络可视化" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#674E80;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="510" y="40" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c10" parent="1" value="关联子图 · 原句定位" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="509" y="75" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c11" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="800" y="33" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c12" parent="1" value="写作辅助" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#674E80;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="805" y="40" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c13" parent="1" value="局部推荐 · 全局推荐" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="804" y="75" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c14" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#F0F7F6;strokeColor=#126A70;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="20" y="170" width="1090" height="108" />
+        </mxCell>
+        <mxCell id="c15" parent="1" value="业务层" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=24;fontColor=#126A70;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="30" y="187" width="165" height="37" />
+        </mxCell>
+        <mxCell id="c16" parent="1" value="模型与资料处理" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="28" y="229" width="168" height="24" />
+        </mxCell>
+        <mxCell id="c17" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="210" y="183" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c18" parent="1" value="资料维护" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#126A70;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="215" y="190" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c19" parent="1" value="文献归并 · 表示与索引更新" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="214" y="225" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c20" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="505" y="183" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c21" parent="1" value="检索与图查询" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#126A70;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="510" y="190" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c22" parent="1" value="向量召回 · 图扩充 · 证据绑定" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="509" y="225" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c23" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="800" y="183" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c24" parent="1" value="候选重排" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#126A70;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="805" y="190" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c25" parent="1" value="编号排序 · 校验与补全" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="804" y="225" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c26" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#F1F6F9;strokeColor=#28678A;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="20" y="320" width="1090" height="108" />
+        </mxCell>
+        <mxCell id="c27" parent="1" value="存储层" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=24;fontColor=#28678A;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="30" y="337" width="165" height="37" />
+        </mxCell>
+        <mxCell id="c28" parent="1" value="按标识与版本关联" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="28" y="379" width="168" height="24" />
+        </mxCell>
+        <mxCell id="c29" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="210" y="333" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c30" parent="1" value="文献与引文" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#28678A;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="215" y="340" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c31" parent="1" value="题录 · 引文邻接 · 原句位置" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="214" y="375" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c32" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="505" y="333" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c33" parent="1" value="模型状态与索引" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#28678A;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="510" y="340" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c34" parent="1" value="节点记忆 · 候选检索向量" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="509" y="375" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c35" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="800" y="333" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c36" parent="1" value="版本信息" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#28678A;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="805" y="340" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c37" parent="1" value="事件截止时间 · 模型版本" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="804" y="375" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c38" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FBF7F1;strokeColor=#8F5729;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="20" y="470" width="1090" height="108" />
+        </mxCell>
+        <mxCell id="c39" parent="1" value="数据源层" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=24;fontColor=#8F5729;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="30" y="487" width="165" height="37" />
+        </mxCell>
+        <mxCell id="c40" parent="1" value="外部资料与请求" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="28" y="529" width="168" height="24" />
+        </mxCell>
+        <mxCell id="c41" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="210" y="483" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c42" parent="1" value="学术题录" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#8F5729;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="215" y="490" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c43" parent="1" value="论文标识 · 标题 · 摘要" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="214" y="525" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c44" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="505" y="483" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c45" parent="1" value="参考文献表与正文" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#8F5729;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="510" y="490" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c46" parent="1" value="被引对象 · 施引句 · 来源" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="509" y="525" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c47" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#CDD9DC;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="800" y="483" width="277" height="82" />
+        </mxCell>
+        <mxCell id="c48" parent="1" value="写作请求" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#8F5729;fontStyle=1;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="805" y="490" width="267" height="31" />
+        </mxCell>
+        <mxCell id="c49" parent="1" value="稿件标题、摘要及可选上下文" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#183942;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="804" y="525" width="269" height="27" />
+        </mxCell>
+        <mxCell id="c50" parent="1" value="查询响应与证据展示" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="474" y="129" width="180" height="38" />
+        </mxCell>
+        <mxCell id="c51" parent="1" source="c14" target="c2" style="html=1;rounded=1;strokeWidth=2;strokeColor=#45616B;endArrow=block;endSize=8;endFill=1;exitX=0.396;exitY=0;exitDx=0;exitDy=0;entryX=0.396;entryY=1;entryDx=0;entryDy=0;" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c52" parent="1" value="持久化与按版本读取" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="474" y="279" width="180" height="38" />
+        </mxCell>
+        <mxCell id="c53" parent="1" source="c26" target="c14" style="html=1;rounded=1;strokeWidth=2;strokeColor=#45616B;endArrow=block;endSize=8;endFill=1;exitX=0.396;exitY=0;exitDx=0;exitDy=0;entryX=0.396;entryY=1;entryDx=0;entryDy=0;" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c54" parent="1" value="资料接入" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;strokeWidth=1.5;fillColor=none;strokeColor=none;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#45616B;fontStyle=0;align=center;verticalAlign=middle;spacing=1;" vertex="1">
+          <mxGeometry as="geometry" x="474" y="429" width="180" height="38" />
+        </mxCell>
+        <mxCell id="c55" parent="1" source="c38" target="c26" style="html=1;rounded=1;strokeWidth=2;strokeColor=#45616B;endArrow=block;endSize=8;endFill=1;exitX=0.396;exitY=0;exitDx=0;exitDy=0;entryX=0.396;entryY=1;entryDx=0;entryDy=0;" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
