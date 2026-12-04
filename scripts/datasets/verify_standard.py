@@ -37,7 +37,6 @@ def verify(root, folder):
     n, earlier, same, later, loops = BASELINES[dataset]
     require(manifest["dataset_id"] == dataset and manifest["schema_version"] == "1.0", "Wrong dataset/version")
     years = {}
-    quality = Counter()
     labels = set()
     previous = None
     for row in rows(folder / "papers.jsonl"):
@@ -46,17 +45,10 @@ def verify(root, folder):
         require(type(year) is int and isinstance(pid, str) and pid not in years and
                 (previous is None or previous < key), f"Invalid or unordered paper: {key}")
         require(isinstance(row["title"], str) and isinstance(row["abstract"], str), f"Invalid text: {pid}")
-        status = row["text_status"]
-        require(status in {"suspect", "unchecked", "verified", "repaired"}, f"Invalid status: {pid}")
-        if status == "verified":
-            require(row.get("text_checked_fields") == ["title", "abstract"], f"Incomplete verification: {pid}")
-        if status in {"suspect", "repaired"}:
-            require(row.get("text_note"), f"Missing text note: {pid}")
         years[pid] = year
         previous = key
-        quality[status] += 1
         labels.add(row["topic_id"])
-    require(len(years) == n == stats["papers"] and quality == stats["text_status"], "Node totals mismatch")
+    require(len(years) == n == stats["papers"], "Node totals mismatch")
     require(labels == (set(map(str, range(40))) if dataset == "ogbn-arxiv" else {None}), "Invalid topics")
 
     links = defaultdict(set)
@@ -94,7 +86,7 @@ def verify(root, folder):
                 (previous is None or previous < key), f"Wrong context endpoints/order: {cid}")
         previous = key
         expected_text = src["masked_text"].replace("TARGETCIT", "[ref]").replace("OTHERCIT", "[other_ref]")
-        require(row["masked_text"] == expected_text and row["raw_text"] == src.get("citation_context"),
+        require(row["masked_text"] == expected_text,
                 f"Wrong context text: {cid}")
         targets[a].add(b)
         positions += 1

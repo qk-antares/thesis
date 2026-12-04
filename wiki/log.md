@@ -171,5 +171,5 @@
 ## [2026-12-04] write | 设计并实现五套标准引文数据预处理
 
 - [标准格式与实测规模](own-work/standard-citation-dataset.md)统一五套数据的论文、引文、位置和篇级查询格式，采用年份时间戳，保留主题标签和同年非自环边，剔除自环及被引年更晚的关系。
-- [预处理入口](../scripts/datasets/preprocess.py)、[原始数据读取与 ACL 题摘核验](../scripts/datasets/citation_sources.py)及[验收脚本](../scripts/datasets/verify_standard.py)完成转换。两套 HAtten 使用全部上下文；官方划分仅用于统计覆盖。五套数据均通过端点、时间、排序及样本对账，并支持重复构建核验。
-- ACL-200 使用固定版本 ACL Anthology XML 按 ID 对照题摘。本次 4,871 篇发生字段替换，其中仅标题 4,825 篇、仅摘要 42 篇、标题和摘要均替换 4 篇。XML 未提供的字段保留 HAtten 原值，再按统一规则标记可疑项。重建后五套数据通过验收，引文、位置和全局查询统计保持一致。
+- [预处理入口](../scripts/datasets/preprocess.py)、[原始数据读取](../scripts/datasets/citation_sources.py)及[验收脚本](../scripts/datasets/verify_standard.py)完成转换。两套 HAtten 使用全部上下文；五套数据均通过端点、时间、排序及样本对账。
+- 五套数据均直接保留来源题摘，不做标题摘要核验、替换或可疑标记。数据已重建并通过验收。

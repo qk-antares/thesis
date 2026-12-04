@@ -36,7 +36,7 @@ tags:
 
 ## 2. 字段和实际样本
 
-五个数据集统一以整数年份作为时间戳，下列 ID 均为字符串。论文表的 `text_status` 为必填，标记为可疑或发生字段替换时另填 `text_note`（见第 5 节）。主键只在本数据集内唯一，跨库标识为 `(dataset_id, paper_id)`。保留 arXiv 版本后缀、前导零及 ACL ID 的大小写。各文件的外键均指向同目录中的表。
+五个数据集统一以整数年份作为时间戳，下列 ID 均为字符串。题摘直接采用来源数据，允许其中存在噪声。主键只在本数据集内唯一，跨库标识为 `(dataset_id, paper_id)`。保留 arXiv 版本后缀、前导零及 ACL ID 的大小写。各文件的外键均指向同目录中的表。
 
 ### 2.1 论文表和引文表
 
@@ -50,8 +50,8 @@ tags:
 以下示例来自 FullTextPeerRead，题摘与位置文本为便于审阅作了节选。正式文件保留完整来源文本。
 
 ```jsonl
-{"paper_id":"1705.10900v1","title":"Does the Geometry of Word Embeddings Help Document Classification? A Case Study on Persistent Homology Based Representations","abstract":"…","year":2017,"topic_id":null,"text_status":"unchecked"}
-{"paper_id":"1310.4546v1","title":"Distributed Representations of Words and Phrases and their Compositionality","abstract":"…","year":2013,"topic_id":null,"text_status":"unchecked"}
+{"paper_id":"1705.10900v1","title":"Does the Geometry of Word Embeddings Help Document Classification? A Case Study on Persistent Homology Based Representations","abstract":"…","year":2017,"topic_id":null}
+{"paper_id":"1310.4546v1","title":"Distributed Representations of Words and Phrases and their Compositionality","abstract":"…","year":2013,"topic_id":null}
 ```
 
 ```jsonl
@@ -65,13 +65,13 @@ tags:
 | 文件 | 字段 | 含义 |
 | --- | --- | --- |
 | 位置 | `context_id, citing_id, target_ids` | 来源位置主键、施引论文 ID、该位置在源数据中关联的被引 ID 数组。当前两库每个位置一个目标；一般格式允许多目标。每个目标均对应引文表中的一条边。 |
-| 位置 | `masked_text, raw_text` | 前者为模型使用的遮蔽文本，将 `TARGETCIT` 统一为 `[ref]`，`OTHERCIT` 统一为 `[other_ref]`。后者为来源提供的原始语境，可为空，仅供追溯。FullTextPeerRead 只有遮蔽窗口，ACL-200 另有 `citation_context`。 |
+| 位置 | `masked_text` | 模型使用的遮蔽文本，将 `TARGETCIT` 统一为 `[ref]`，`OTHERCIT` 统一为 `[other_ref]`。 |
 | 全局 | `citing_id, target_ids` | 主键为施引论文 ID。标签为该论文在标准引文表中全部已解析目标的去重集合，按字符串排序。有已解析位置的施引论文生成一行；实验读取时按查询时点筛目标。 |
 
 同一篇论文的局部与全局样本如下。局部查询只用论文题摘和 `masked_text`；位置 ID 内含目标编号，只用于联表。全局查询只用题摘。该例的三个篇级目标均可从本地引用位置回连得到。
 
 ```jsonl
-{"context_id":"1705.10900v1_1310.4546v1_0","citing_id":"1705.10900v1","target_ids":["1310.4546v1"],"masked_text":"… using a word2vec [ref] model trained on the Google News dataset3. …","raw_text":null}
+{"context_id":"1705.10900v1_1310.4546v1_0","citing_id":"1705.10900v1","target_ids":["1310.4546v1"],"masked_text":"… using a word2vec [ref] model trained on the Google News dataset3. …"}
 ```
 
 ```jsonl
@@ -91,7 +91,7 @@ tags:
 | `time_source, query_scope` | 记录论文年份的来源及覆盖率。HAtten 两库取 `all_contexts`，纳入上下文表中的全部已解析位置。 |
 | `topic_labels, target_scope` | 前者为类别 ID 到来源类别名的字典，无标签时为空字典。后者在 HAtten 为 `"resolved_in_corpus_citations"`，无推荐任务时为 `null`。 |
 | `inputs` | 对象数组，每项为 `{"path":相对原始数据根目录的路径,"sha256":文件哈希}`。记录实际参与转换的 ZIP、tar.gz 或 JSON。 |
-| `stats` | 记录节点数、位置数、唯一有向边数、不同施引论文数、端点匹配和题摘质量、年份覆盖及边的时间关系计数。另列官方位置清单覆盖数以供对照。 |
+| `stats` | 记录节点数、位置数、唯一有向边数、不同施引论文数、端点匹配、年份覆盖及边的时间关系计数。另列官方位置清单覆盖数以供对照。 |
 
 标准文件不设 `split`、`source_split` 或实验切点。预处理按施引时间排序，同期用稳定 ID 排序。稳定 ID 仅用于文件排序，不赋予同年事件时间先后。全局表和位置表的时间由 `citing_id` 回连论文表获得。
 
@@ -114,7 +114,7 @@ tags:
 
 作者的三个位置清单含 30,390＋9,381＋9,585＝49,356 个不同位置。余下 14,412 个位置仍有完整的两端 ID，涉及 3,947 篇施引论文、1,908 篇被引论文和 9,414 个不同论文对。采用全表时，原始基数为 **63,768 个位置、42,287 条不同引文、12,003 篇施引论文**；建候选库使用完整论文表。以上计数均在清洗文本和应用时间条件之前。
 
-**题摘质量。** 19,776 篇的 `title` 和 `abstract` 都非空，所有位置的两端均可回连，但有实际端点的字段内容错误。例如 `P13-2093` 的摘要仅含邮箱，`W06-1106` 的标题仅含符号，两篇各涉及两个位置。官方 XML 提供了 W06-1106 的标题，转换时据此替换。P13-2093 的官方记录缺少摘要，沿用 HAtten 原值；其邮箱摘要仍命中统一筛查规则并标为 `suspect`。筛查条件见第 6 节。字符数可用于定位可疑项，不能单独证明完整性。[P13-2093 官方记录](https://aclanthology.org/P13-2093/) · [W06-1106 官方记录](https://aclanthology.org/W06-1106/)
+**题摘质量。** 19,776 篇的 `title` 和 `abstract` 都非空，所有位置的两端均可回连，但有实际端点的字段内容错误。例如 `P13-2093` 的摘要仅含邮箱，`W06-1106` 的标题仅含符号，两篇各涉及两个位置。标准数据直接保留 HAtten 提供的题摘，将其视为含噪输入。[P13-2093 官方记录](https://aclanthology.org/P13-2093/) · [W06-1106 官方记录](https://aclanthology.org/W06-1106/)
 
 **FullTextPeerRead 的原划分。** 三份清单覆盖全部 16,669 个位置。以施引论文 ID 求交集，训练与验证共有 400 篇，训练与测试、验证与测试各有 0 篇。重划时同一施引论文的所有位置、出边和篇级标签一并归组。
 
@@ -139,7 +139,7 @@ tags:
 ## 5. 预处理后的验收条件
 
 - **节点和边。** 核对 ID 唯一性及引文两端；遇到冲突元数据时报告来源。边时间取施引论文时间，同一论文对去重。转换时将自环、被引年份更晚的边从关系表和关联监督目标中剔除，保留原始文件与各类排除计数；同年非自环保留，年度预测与年末更新分别取用。
-- **题摘和位置。** 论文表的 `text_checked_fields` 列出官方 XML 中核对过的非空字段。双字段核验一致时标为 `verified`，发生替换时标为 `repaired`；若最终题摘仍命中异常规则则优先标为 `suspect`，其他记录为 `unchecked`。`text_note` 记录异常原因或替换字段及来源。对位置验证原始目标 ID、文本及目标标记；位置 ID、原始未遮蔽文本和来源提供的排序分数不作为查询特征。实验时才对局部、篇级标签取可见交集并统计空标签。
+- **题摘和位置。** 所有数据集均直接使用来源题摘，不做质量核验或异常标记。对位置验证原始目标 ID、文本及目标标记；位置 ID、原始未遮蔽文本和来源提供的排序分数不作为查询特征。实验时才对局部、篇级标签取可见交集并统计空标签。
 - **对账。** 标准文件与原始位置数、可回连节点数、去重边数及篇级引用集合核对；实验另报文本、时间过滤后的有效规模与分组数。上述 FullTextPeerRead 篇级示例仍可从本地目标集合回查。
 - **回归基准。** 以下是原始全库按论文对去重的年度统计，供检查方向、时间比较和过滤顺序。最后三列互斥，同年列已扣除自环。FullTextPeerRead 此处以论文表年份为准。
 
@@ -167,7 +167,7 @@ ACL-200 中 `A00-1043` 与 `A00-2024` 直接互引。即使收缩强连通分量
 
 **已确认：** 五库统一按年，保留 `topic_id`。**讨论建议：** 同年非自环引文在年末作为一批已观测事件进入历史；是否另做训练期同年引文重建或拓扑消融，留待评审。
 
-## 6. 生成、核验与首批数据规模
+## 6. 生成、验收与首批数据规模
 
 在仓库根目录使用 Python 3.11 或以上版本执行以下命令。第一条转换五库，第二条从磁盘逐行回读五库并对照第 5 节的原始统计。两条命令均支持 `--data-root` 和 `--output-root`。单独转换某套语料可加 `--dataset hatten-acl-200` 等参数。每套数据完整写出后才公布，已有文件逐字节相同时可重复运行，结果不同时须指定另一输出目录。[转换入口](../../scripts/datasets/preprocess.py) · [原始数据读取](../../scripts/datasets/citation_sources.py) · [验收脚本](../../scripts/datasets/verify_standard.py)
 
@@ -186,6 +186,4 @@ python3 scripts/datasets/verify_standard.py
 
 ACL-200 的 63,768 个原始位置中，29 个自引位置和 37 个被引年份更晚的位置被剔除。FullTextPeerRead 的 16,669 个位置中，125 个因被引年份更晚被剔除。各库的时间统计先按唯一论文对计数，再独立统计位置。两套 HAtten 的三个官方清单可选，仅用于计算 `stats.official_positions`。即使缺少这三个文件，也可以用 `papers.json` 和 `contexts.json` 构建全部任务表。
 
-**题摘筛查。** 五库对最终写出的题摘使用同一规则。标题或摘要缺少字母、摘要少于 5 个空白分词、或摘要含 `@` 且少于 8 个空白分词时，标记为 `suspect` 并记录原因。ACL-200 核验后有 16 篇命中规则，均保留在标准数据中。
-
-**ACL-200 书目核验。** 在数据根目录提供 `metadata/acl-anthology/anthology.tar.gz` 即启用核验。按 ACL ID 匹配官方 XML，分别比较标题与摘要，比较时归一化空白。官方字段非空且有差异时采用 XML 值；缺失字段沿用 HAtten 原值。仅提供 HAtten 原始文件时仍可转换，此时只做题摘筛查。清单记录实际输入文件的 SHA-256、书目版本及各类替换数。本次 19,776 篇中精确匹配 19,356 篇，其中 88 篇同时核到了标题与摘要。4,825 篇仅替换标题，42 篇仅替换摘要，4 篇两项都替换。[固定版本官方 XML](https://github.com/acl-org/acl-anthology/tree/1c5ebfda689c5030c946bc3c966aa417866623fc/data/xml)
+**题摘处理。** 五套数据均直接使用各自原始记录中的标题和摘要。预处理不核验、替换或标记题摘，也不依赖 ACL Anthology metadata。

@@ -68,7 +68,6 @@ def build(dataset, root, out):
                  raw_reference_records=data.raw_references, raw_unique_edges=sum(counts.values()),
                  raw_citing_papers=raw_sources, edges_by_time=counts,
                  citations=counts["earlier"] + counts["same"], citing_papers=len(sources),
-                 text_status=dict(sorted(Counter(p["text_status"] for p in papers.values()).items())),
                  contexts=0, global_queries=0, **data.audit)
     tasks = ["link_prediction"]
     if data.labels:

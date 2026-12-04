@@ -31,27 +31,12 @@ class Corpus:
         if not all(isinstance(s, str) for s in (title, abstract)):
             raise ValueError(f"Expected text for {pid}")
         paper = dict(paper_id=pid, title=title, abstract=abstract, year=int(float(year)),
-                     topic_id=topic, text_status="unchecked")
-        mark_text_problems(paper)
+                     topic_id=topic)
         self.papers[pid] = paper
 
     def cite(self, source, target):
         self.raw_references += 1
         self.references[source].add(target)
-
-
-def mark_text_problems(paper):
-    problems = []
-    for key in ("title", "abstract"):
-        value = paper[key].strip()
-        if not any(ch.isalpha() for ch in value):
-            problems.append(f"{key}: empty or without letters")
-        elif key == "abstract" and ("@" in value and len(value.split()) < 8):
-            problems.append("abstract: possible contact information")
-        elif key == "abstract" and len(value.split()) < 5:
-            problems.append("abstract: fewer than five words")
-    if problems:
-        paper.update(text_status="suspect", text_note="; ".join(problems))
 
 
 def load_json(path):
@@ -124,67 +109,6 @@ def acl_year(pid):
     return (1900 if yy >= 70 else 2000) + yy
 
 
-def acl_articles(bundle, prefixes):
-    """Yield legacy Anthology IDs and XML records from the relevant collections."""
-    for member in bundle:
-        path = PurePosixPath(member.name)
-        if path.parts[-3:-1] != ("data", "xml") or path.suffix != ".xml" or path.stem not in prefixes:
-            continue
-        root = ET.parse(bundle.extractfile(member)).getroot()
-        collection = root.attrib["id"]
-        for volume in root.findall("volume"):
-            v = int(volume.attrib["id"])
-            # Width conventions from acl_anthology.utils.ids.build_id for pre-2020 IDs.
-            short_numbers = collection.startswith("W") or collection == "C69" or (collection == "D19" and v >= 5)
-            for article in volume.findall("paper"):
-                i = int(article.attrib["id"])
-                suffix = f"{v:02d}{i:02d}" if short_numbers else f"{v}{i:03d}"
-                yield f"{collection}-{suffix}", article
-
-
-def check_acl_metadata(data, archive):
-    data.inputs.append(archive)
-    prefixes = {pid[:3] for pid in data.papers}
-    matched = set()
-    counts = Counter()
-    changes = Counter()
-    with tarfile.open(archive, "r|gz") as bundle:
-        revision = bundle.pax_headers.get("comment")
-        for pid, article in acl_articles(bundle, prefixes):
-            if pid not in data.papers:
-                continue
-            if pid in matched:
-                raise ValueError(f"Duplicate official record: {pid}")
-            matched.add(pid)
-            paper = data.papers[pid]
-            checked, changed = [], []
-            for key in ("title", "abstract"):
-                node = article.find(key)
-                value = " ".join("".join(node.itertext()).split()) if node is not None else ""
-                if value:
-                    checked.append(key)
-                    if value != " ".join(paper[key].split()):
-                        paper[key] = value
-                        changed.append(key)
-            if not checked:
-                continue
-            paper["text_checked_fields"] = checked
-            counts["both_fields" if len(checked) == 2 else "one_field"] += 1
-            paper.pop("text_note", None)
-            paper["text_status"] = "verified" if len(checked) == 2 else "unchecked"
-            if changed:
-                changes["+".join(changed)] += 1
-                paper["text_status"] = "repaired"
-            mark_text_problems(paper)
-            if changed:
-                notes = [paper["text_note"]] if "text_note" in paper else []
-                notes.append(f"Updated {', '.join(changed)} from https://aclanthology.org/{pid}/")
-                paper["text_note"] = "; ".join(notes)
-    data.audit["acl_metadata"] = dict(revision=revision, matched_ids=len(matched),
-                                      unmatched_ids=len(data.papers) - len(matched),
-                                      papers_with_edits=sum(changes.values()), edits_by_fields=dict(changes), **counts)
-
-
 def hatten(root, subset):
     folder = root / "hatten" / subset
     papers, contexts = folder / "papers.json", folder / "contexts.json"
@@ -195,19 +119,13 @@ def hatten(root, subset):
             raise ValueError(f"Conflicting paper ID: {pid}")
         year = acl_year(pid) if acl else row["year"]
         data.add_paper(pid, row["title"], row["abstract"], year)
-    if acl:
-        archive = root / "metadata/acl-anthology/anthology.tar.gz"
-        if archive.is_file():
-            check_acl_metadata(data, archive)
     data.contexts = {}
     for cid, row in load_json(contexts).items():
         source, target, masked = row["citing_id"], row["refid"], row["masked_text"]
         if row.get("context_id", cid) != cid or masked.count("TARGETCIT") != 1:
             raise ValueError(f"Invalid context or marker: {cid}")
-        raw = row["citation_context"] if acl else None
         data.contexts[cid] = dict(context_id=cid, citing_id=source, target_ids=[target],
-                                  masked_text=masked.replace("TARGETCIT", "[ref]").replace("OTHERCIT", "[other_ref]"),
-                                  raw_text=raw)
+                                  masked_text=masked.replace("TARGETCIT", "[ref]").replace("OTHERCIT", "[other_ref]"))
         data.cite(source, target)
     split_paths = [folder / (name + ".json") for name in ("train", "val", "test")]
     if all(path.is_file() for path in split_paths):
