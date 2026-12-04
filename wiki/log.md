@@ -167,3 +167,9 @@
 ## [2026-12-03] query | 引文推荐代码与数据集选型
 
 - [数据集选型报告](syntheses/citation-recommendation-datasets.md)按两个研究点的字段需求比较已引论文使用的数据集与公开语料，记录获取入口、原始样本和适用任务，并核验 Citeomatic、HAtten 各子集的年份与引文，以及从 ArSyTa 论文 ID 还原预印本年月、按月或按年筛选引用位置的可行性。
+
+## [2026-12-04] write | 设计并实现五套标准引文数据预处理
+
+- [标准格式与实测规模](own-work/standard-citation-dataset.md)统一五套数据的论文、引文、位置和篇级查询格式，采用年份时间戳，保留主题标签和同年非自环边，剔除自环及被引年更晚的关系。
+- [预处理入口](../scripts/datasets/preprocess.py)、[原始数据读取与 ACL 题摘核验](../scripts/datasets/citation_sources.py)及[验收脚本](../scripts/datasets/verify_standard.py)完成转换。两套 HAtten 使用全部上下文；官方划分仅用于统计覆盖。五套数据均通过端点、时间、排序及样本对账，并支持重复构建核验。
+- ACL-200 使用固定版本 ACL Anthology XML 按 ID 对照题摘。本次 4,871 篇发生字段替换，其中仅标题 4,825 篇、仅摘要 42 篇、标题和摘要均替换 4 篇。XML 未提供的字段保留 HAtten 原值，再按统一规则标记可疑项。重建后五套数据通过验收，引文、位置和全局查询统计保持一致。

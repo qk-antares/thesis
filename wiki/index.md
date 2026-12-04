@@ -107,6 +107,8 @@
 - [研究点二：引用意图引导的学术文献推荐模型](own-work/rp2-intent-guided-paper-recommendation.md) — 对应第 4 章，消费第 3 章表示做伪查询召回 → 单/多意图 GraphRAG 扩充 → 7B/8B LoRA Listwise 编号重排，统一局部与全局推荐。
 - [研究点三（第 5 章）：基于引文网络的学术文献个性化推荐系统](own-work/rp3-citation-recommendation-system.md) — 对应第 5 章，规划引文网络爬取可视化、局部推荐与带增量更新的全局推荐三大功能。
 
+- [时序文献表示与引文推荐的标准数据集格式（v1.0）](own-work/standard-citation-dataset.md) — 五套小型语料的统一年度格式、同年引文处理、转换命令与实测样本规模。
+
 ## 5. 跨文献综合与研究脉络 (`syntheses/`)
 
 - [引文推荐的代码、评测样本与时序数据选型](syntheses/citation-recommendation-datasets.md) — 作者仓库、真实样本、Citeomatic、HAtten 与 ArSyTa 的年份和引文核验，以及两章共用的时间切分协议。

@@ -3,7 +3,7 @@ title: "局部与全局引文推荐的代码、评测样本与时序数据选型
 type: synthesis
 status: verified
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 source:
   - wiki/syntheses/survey-paper-recommendation-evidence.md
   - wiki/own-work/rp1-paper-representation-learning.md
@@ -28,6 +28,8 @@ tags:
 
 **年份可以作为边的时间戳。** 若 A 在 2016 年引用 B，这条边记在 2016 年。按整年评测时，用截至 2015 年底的候选、引文及施引句预测 2016 年的查询，待该年查询全部完成后再更新图。同年边单列，时序预测按施引论文划分。若语料提供多个全文版本，应记录实际读取的版本及其公开时间，不能把后续版本中的引文一律提前到首版。
 
+已下载的五套小型语料如何生成训练与评测样本，见[标准数据集格式评审稿](../own-work/standard-citation-dataset.md)。
+
 ## 2. 可以直接使用或简单处理后使用的数据集
 
 ### 仅用于研究点一
@@ -45,7 +47,7 @@ tags:
 | **unarXive 2024** [下载](https://doi.org/10.5281/zenodo.17431594) · [样本][unar-sample] | **时序引文预测、主题分类、局部与全局推荐**。作为两章主语料，可先取有学科标签、引文两端能用库内 ID 对齐的计算机科学子集。 | 从正文引用标记定位句子，从参考条目取目标 ID，保留两端题摘、时间齐全的记录。以所用全文版本定时，可避免把修订时新增的引文提前计入。 |
 | **ArSyTa** [固定版本数据](https://huggingface.co/datasets/goyalkaraniit/ArSyTa/tree/f105e66a49ee9e2a81c04dc903a20063d6e52afc) | **时序引文预测、主题分类、局部与全局推荐**。按施引论文汇总去重，可得到库内已解析的篇级引用标签。 | 474,341 个论文 ID 均可还原 arXiv 编号年月。用施引论文编号月份近似引文时间，保留被引论文在更早月份已进入 arXiv 的记录，或按整年筛选。实际引用出现在哪个版本仍未知。见 A.3。 |
 | **HAtten FullTextPeerRead** [下载][peer] | **时序引文预测＋位置级推荐**，适合先做小规模验证。 | 4,837 篇全部有题摘和年份，16,669 个引用位置已对齐两端。归一化年份，重划年度验证集即可。 |
-| **HAtten ACL-200** [下载][acl] | **时序引文预测＋位置级推荐**，原查询已按年份分组。 | 19,776 篇均有题摘。无显式年份，全部可从 ACL ID 恢复年码，保留施引位置即可建年度子图。 |
+| **HAtten ACL-200** [下载][acl] | **时序引文预测＋位置级推荐**，原查询已按年份分组。 | 19,776 篇题摘字段均非空，但有标题误抽为符号、摘要误抽为邮箱的实际端点。需要完整题摘时先核对或修复。ACL ID 可解年，另有 16,991 篇可从官方书目精确补到单一月份。[端点与月份核验](../own-work/standard-citation-dataset.md) |
 | **HAtten 自建 arXiv** [下载][hat-arxiv] | **时序引文预测＋位置级推荐**，适合较大规模实验。 | 1,661,201 篇全部有题摘、年和月。年份取自预印本元数据。原验证和测试同在 2020 年，按年评测时须统一历史截止时间。 |
 | **HAtten RefSeer 的有效年份子集** [下载][refseer] | **时序引文预测＋位置级推荐**。 | 624,957 篇中有 480,689 篇的题摘、年份可用。保留两端均属这部分论文的引文，剩余 23.1% 论文需补年份才能纳入。 |
 
@@ -57,6 +59,25 @@ tags:
 | --- | --- |
 | **HAtten 四库** | `papers.json` 按论文 ID 存题摘；`contexts.json` 按位置 ID 存 `citing_id, refid, masked_text`；`train.json / val.json / test.json` 均为 JSON 数组，每个样本含 `context_id, positive_ids`。例如 FullTextPeerRead 的位置 `1606.03622v1_1409.3215v1_0` 联到一条 **2016 → 2014** 的引文。位置 ID 用于查表，模型输入取遮蔽文本。[作者代码及可读样例][hat-git] |
 | **unarXive 2024** | JSONL 每行一篇。样本 `2310.00826` 的摘要在 `abstract.text`，类别为 `cs.CV eess.IV`，`metadata.versions` 记录 v1（2023-10-02）至 v4（2024-09-30）。引言中一处引用的字符范围为 169–218，按 `ref_id` 查 `bib_entries` 得 DOI `10.3390/rs8030166` 和 OpenAlex ID `W2273708466`。该条目标没有 arXiv ID，只用 arXiv ID 建库时应过滤或另行对齐。[官方原始记录][unar-sample] |
+
+### 下载与存储空间
+
+下表按论文实验所需的发布文件计，采用十进制 MB、GB。**十项合计 161.78 GB；暂缓 unarXive 2024 时，其余九项合计 56.91 GB。** 合计是下载后按原格式保存的文件大小，另行解包、建库及生成向量的空间单算。
+
+| 数据集 | 下载后原样保存 | 文件范围 |
+| --- | ---: | --- |
+| ogbn-arxiv | 153.27 MB | [图包](https://snap.stanford.edu/ogb/data/nodeproppred/arxiv.zip) 83.06 MB＋[题摘表](https://snap.stanford.edu/ogb/data/misc/ogbn_arxiv/titleabs.tsv.gz) 70.21 MB。解开外层 ZIP 后图目录内文件合计 83.20 MB（内部 CSV 仍是 gzip）。官方文件名为 `titleabs.tsv.gz`，实际是 tar.gz，包内 `titleabs.tsv` 为 209.70 MB。两个包解出后约 292.90 MB，题摘可按 MAG ID 覆盖全部 169,343 个图节点。 |
+| [Citeomatic DBLP][dblp] | 135.77 MB | 单个未压缩的 corpus.json。 |
+| [Citeomatic PubMed][pubmed] | 167.82 MB | 单个未压缩的 corpus.json。 |
+| [Citeomatic OpenCorpus][oc] | 25.78 GB | 单个未压缩的 corpus.json。 |
+| [HAtten FullTextPeerRead][peer] | 15.72 MB | 五个核心 JSON。另选作者预生成的重排候选文件需加 520.56 MB。 |
+| [HAtten ACL-200][acl] | 199.33 MB | 五个核心 JSON。可选重排候选文件另加 230.88 MB。 |
+| [HAtten 自建 arXiv][hat-arxiv] | 5.39 GB | 五个核心 JSON。可选重排候选文件另加 2.57 GB。 |
+| [HAtten RefSeer][refseer] | 4.46 GB | 五个核心 JSON，指年份过滤前的完整发布版。可选重排候选文件另加 2.86 GB。 |
+| [ArSyTa 固定版本](https://huggingface.co/datasets/goyalkaraniit/ArSyTa/tree/f105e66a49ee9e2a81c04dc903a20063d6e52afc) | 20.60 GB | 五个核心 JSON，其中 contexts.json 占 18.50 GB。另有四个 SciBERT/SPECTER 辅助 JSON，合计 12.54 MB。 |
+| [unarXive 2024](https://zenodo.org/records/17431595) | 104.87 GB | 完整 tar.gz。Zenodo 另提供 53.6 kB 预览，未列可单独下载的 CS 子集。作者未给出解包后总大小。 |
+
+HAtten 与 ArSyTa 的五个核心文件均为论文表、上下文表及训练、验证、测试三份划分，下载大小即这些 JSON 的原始文件大小。容量核对于 2026-12-04，依据为作者文件清单、对象响应头及压缩文件目录。
 
 ## 附录 A　已引论文的 Git 代码与实际数据集
 
