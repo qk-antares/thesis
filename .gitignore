@@ -36,3 +36,6 @@ raw/code/**/*.pth
 raw/code/**/*.ckpt
 raw/code/**/*.bin
 raw/code/**/*.safetensors
+
+demo/dist
+demo/node_modules
