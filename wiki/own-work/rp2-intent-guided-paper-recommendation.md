@@ -1,9 +1,9 @@
 ---
-title: "研究点二：引用意图引导的学术文献推荐模型"
+title: "研究点二：意图感知图检索增强的学术文献推荐模型"
 type: own-work
 status: verified
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-28
 source:
   - raw/proposal/研究现状.md
   - wiki/own-work/rp1-paper-representation-learning.md
@@ -20,10 +20,10 @@ tags:
   - graph-rag
 ---
 
-# 研究点二：引用意图引导的学术文献推荐模型
+# 研究点二：意图感知图检索增强的学术文献推荐模型
 
 - **对应论文章节**：第 4 章（承接第 3 章[研究点一：文献表示学习](rp1-paper-representation-learning.md)输出的融合表示 $\mathbf{z}_n(t)$，并最终集成于第 5 章[个性化推荐系统](rp3-citation-recommendation-system.md)）
-- **总体定位**：以统一的“**向量召回 → 意图引导 GraphRAG 扩充 → 证据增强大模型重排**”三阶段架构，同时解决[局部文献推荐与全局文献推荐](../concepts/academic-paper-recommendation.md)两类任务——二者仅在查询输入粒度与意图构造策略上存在差异。
+- **总体定位**：以统一的“**向量召回 → 意图感知 GraphRAG 扩充 → 证据增强大模型重排**”三阶段架构，同时解决[局部文献推荐与全局文献推荐](../concepts/academic-paper-recommendation.md)两类任务——二者仅在查询输入粒度与意图构造策略上存在差异。
 - **技术脉络参照**：[局部文献推荐五大技术范式演进综合](../syntheses/local-citation-recommendation-paradigms.md)。
 
 ---
@@ -50,12 +50,12 @@ tags:
    - **训练目标**：联合 InfoNCE 对比损失与伪查询 $\ell_1$ 重建损失 $\mathcal{L}_{\text{recall}} = \mathcal{L}_{\text{nce}} + \lambda_{\text{re}} \|\mathbf{v}_{x_{\text{paper}}} - \mathbf{p}_{n^+}\|_1$（相似度为 $\cos(\mathbf{q}_x, \mathbf{c}_n + \mathbf{p}_n)$，训练期严防将查询自身真值边泄漏进第 3 章候选快照）。
    - **种子输出**：检索得分最高的 Top-$K_1$ 候选作为种子集 $V_{K_1}(x)$（如 $K_1 = 50$ 或 $100$）。
 
-### 2.2 阶段二：意图引导的 GraphRAG 局部子图扩充模块
+### 2.2 阶段二：意图感知的 GraphRAG 引文子图扩充模块
 1. **离线引用意图与施引句索引**：
    - 采用基于 `SciCite` 3 类意图（`Background / Method / Result Comparison`）微调的轻量 `SciBERT` 分类器，离线为引文网络每条边 $e=(u,v)$ 的历史施引句 $c_{u\to v}$ 预计算软意图分布 $\mathbf{I}_e \in \Delta^3$ 与冻结施引句向量 $\mathbf{e}_{\text{cite}}(e)$。
 2. **局部有向防泄露子图**：
    - 从种子集 $V_{K_1}(x)$ 出发，沿**出边（$s \to v$）**及**受时间戳约束的历史入边/同句共引（$u \to s, t_u < t_q$）**构建局部扩展子图。
-3. **单意图 vs. 多意图引导机制（核心创新设计）**：
+3. **单意图 vs. 多意图感知扩充机制（核心创新设计）**：
    - **局部推荐（精确单意图）**：对局部上下文 $C_x$ 实时预测唯一软意图向量 $\mathbf{I}_q \in \Delta^3$ 与语义向量 $\mathbf{e}_q^{(C)}$，按公式计算边权并执行 1~2 跳意图加权扩散：
      $$w(q, e) = \alpha \cos\big(\mathbf{e}_q^{(C)}, \mathbf{e}_{\text{cite}}(e)\big) + (1 - \alpha) \cos(\mathbf{I}_q, \mathbf{I}_e)$$
    - **全局推荐（多意图分流与多元参考）**：由于全局查询仅包含标题与摘要，缺乏单一句子级引用意图，本模块**显式构造多个不同的目标意图向量 $\{\mathbf{I}_q^{(1)}, \mathbf{I}_q^{(2)}, \dots, \mathbf{I}_q^{(M)}\}$**（例如分别对应 `Background`、`Method`、`Result Comparison` 三类典型引用需求，或由标题/摘要分句编码配合不同意图向量），沿引文子图**分意图独立扩展并融合排序**，确保扩充结果同时覆盖理论背景、核心方法与对比基线等多元参考文献。
@@ -69,5 +69,5 @@ tags:
 
 ## 3. 实验与消融规划
 - **双场景评测**：同时在局部文献推荐与全局文献推荐上对比 `BM25`、`HAtten+SciBERT`、`SymTax`、`CiteBART`、`LitFM`、`TGN-TRec`、`CiteRAG` 等基线；
-- **关键消融**：① 替换第 3 章门控融合表示 vs 纯文本/纯 TGN；② 移除伪查询 $\mathbf{p}_n$；③ 对比无扩充 / `SymTax` 频次扩充 / 无意图 `PPR` / **单意图与多意图引导扩充**；④ 移除 Prompt 中的施引句证据 & 对比 Cross-Encoder 重排。
+- **关键消融**：① 替换第 3 章门控融合表示 vs 纯文本/纯 TGN；② 移除伪查询 $\mathbf{p}_n$；③ 对比无扩充 / `SymTax` 频次扩充 / 无意图 `PPR` / **单意图与多意图感知扩充**；④ 移除 Prompt 中的施引句证据 & 对比 Cross-Encoder 重排。
 - **数据状态**：`[待补充数据集与实验数据]`。

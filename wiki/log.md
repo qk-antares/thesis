@@ -73,3 +73,8 @@
 - **Inputs**: 用户对 `1.2`（新三节）、第 2 章（3+1 含三级子标题均衡结构）、`4.4`（与 `3.4` 对称）与 `5.4`/文末项的最终确认
 - **Pages**: 更新 `thesis/drafts/00_toc.md`、`thesis/profile.md`
 - **Notes**: 完整六章目录已全部锁定（页码留空），可直接用于第 1 章绪论起草与后续各章展开。
+
+## [2026-12-28] write | 调整研究点二标题为“意图感知图检索增强的学术文献推荐模型”并全库同步
+- **Inputs**: 导师对原研究点二标题（“引用意图引导的学术文献推荐模型”）未显式体现图结构机制的修改意见及用户最终确认的新标题
+- **Pages**: 更新 `thesis/drafts/00_abstract.md`、`thesis/drafts/00_toc.md`、`thesis/profile.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`、`wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/methods/citerag-multi-level-rag.md`、`wiki/methods/hatten-prefetcher.md`、`wiki/methods/hipporag-ppr-memory.md`、`wiki/methods/litfm-graph-retriever.md`、`wiki/methods/symtax-pipeline.md`、`wiki/syntheses/local-citation-recommendation-paradigms.md`、`wiki/syntheses/tgn-to-citation-recommendation-evolution.md`、`wiki/concepts/notation-conventions.md`、`wiki/index.md`
+- **Notes**: 统一将研究点二标题与第 4 章相关表述调整为“意图感知图检索增强的学术文献推荐模型”，同步更新中英文摘要、目录（`第 4 章`、`4.3`、`4.3.2`）、论文总档案及全库交叉引用表述，并保留原文件 slug（`rp2-intent-guided-paper-recommendation.md`）以确保历史链接稳定。
