@@ -158,7 +158,7 @@
 - [1.1 草稿](../thesis/drafts/01_01_research_background_and_significance.md)新增两幅图。图 1-1 裁自[美国国家科学委员会图 29 原图](../raw/literature/other-figures/nsbsep20261-fig029.png)，保留全部图线、坐标轴与图例，数据与官网配套表核对。图 1-2 合并[开题材料](../raw/proposal/研究现状.md)的局部与全局推荐子图。
 - 以唯一文献计，1.1 从 4 项增至 12 项。时序超图、用户特征推荐、实体对齐三篇模板的 1.1 分别为 9、10、14 项，文末参考文献分别为 69、78、92 项。草稿全文已引用 61 项，文献库共 66 项。
 
-## [2026-12-28] write | 调整研究点二标题为“意图感知图检索增强的学术文献推荐模型”并全库同步
+## [2026-12-28] write | 调整研究点二标题为“意图感知图检索增强的文献推荐模型”并全库同步
 - **Inputs**: 导师对原研究点二标题（“引用意图引导的学术文献推荐模型”）未显式体现图结构机制的修改意见及用户最终确认的新标题
-- **Pages**: 更新 `thesis/drafts/00_abstract.md`、`thesis/drafts/00_toc.md`、`thesis/profile.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`、`wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/methods/citerag-multi-level-rag.md`、`wiki/methods/hatten-prefetcher.md`、`wiki/methods/hipporag-ppr-memory.md`、`wiki/methods/litfm-graph-retriever.md`、`wiki/methods/symtax-pipeline.md`、`wiki/syntheses/local-citation-recommendation-paradigms.md`、`wiki/syntheses/tgn-to-citation-recommendation-evolution.md`、`wiki/concepts/notation-conventions.md`、`wiki/index.md`
-- **Notes**: 统一将研究点二标题与第 4 章相关表述调整为“意图感知图检索增强的学术文献推荐模型”，同步更新中英文摘要、目录（`第 4 章`、`4.3`、`4.3.2`）、论文总档案及全库交叉引用表述，并保留原文件 slug（`rp2-intent-guided-paper-recommendation.md`）以确保历史链接稳定。
+- **Pages**: 更新 `thesis/drafts/00_abstract.md`、`thesis/drafts/00_toc.md`、`thesis/profile.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`、`wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/methods/citerag-multi-level-rag.md`、`wiki/methods/hatten-prefetcher.md`、`wiki/methods/hipporag-ppr-memory.md`、`wiki/methods/litfm-graph-retriever.md`、`wiki/methods/symtax-pipeline.md`、`wiki/syntheses/local-citation-recommendation-paradigms.md`、`wiki/syntheses/tgn-to-citation-recommendation-evolution.md`、`wiki/index.md`
+- **Notes**: 统一将研究点二标题与第 4 章相关表述调整为“意图感知图检索增强的文献推荐模型”，同步更新中英文摘要、目录（`第 4 章`、`4.3`、`4.3.2`）、论文总档案及全库交叉引用表述，并保留原文件 slug（`rp2-intent-guided-paper-recommendation.md`）以确保历史链接稳定。

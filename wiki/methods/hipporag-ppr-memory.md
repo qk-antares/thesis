@@ -19,7 +19,7 @@ tags:
 # HippoRAG 与 HippoRAG 2 联想图检索剖析
 
 - **对应文献**：[HippoRAG (NeurIPS 2024)](../sources/rag/jimenez-gutierrez-2024-hipporag.md)（`JimenezGutierrez2024HippoRAG`）、[HippoRAG 2 (ICML 2025)](../sources/rag/jimenez-gutierrez-2025-hipporag2-recommendation.md)（`JimenezGutierrez2025HippoRAG2`）
-- **关联页面**：[研究点二（意图感知图检索增强推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
+- **关联页面**：[研究点二（意图感知的文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 核心设计演进（HippoRAG 1 → 2）
 1. **初代 HippoRAG（2024）**：
