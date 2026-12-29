@@ -3,7 +3,7 @@ title: "核心概念与全篇数学符号约定表"
 type: concept
 status: verified
 created: 2026-11-28
-updated: 2026-12-01
+updated: 2026-12-28
 source:
   - raw/proposal/研究点二：时序图增强的引文链接预测模型.md
   - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
@@ -52,7 +52,7 @@ tags:
 | $\mathbf{g}_n^t, \mathbf{z}_n(t)$ | 门控融合权重与第 3 章最终输出的融合文献表示 | $\mathbf{z}_n(t) = \mathbf{g}_n^t \odot \mathbf{h}_n^{\text{text}} + (1-\mathbf{g}_n^t)\odot \mathbf{h}_n^{\text{temp}}(t)$ |
 | $\mathcal{L}_{\mathrm{BPR}}$ | 贝叶斯个性化排序（BPR）损失 | 用于引文链接预测下游任务优化 |
 
-### 2.2 第 4 章符号（研究点二：基于 $\mathbf{z}_n(t)$ 与意图推理的文献推荐）
+### 2.2 第 4 章符号（研究点二：意图感知图检索增强的学术文献推荐模型）
 
 | 符号 | 含义 | 说明与备注 |
 | :--- | :--- | :--- |

@@ -3,7 +3,7 @@ title: "LitFM 图检索器与多任务知识注入基座剖析"
 type: method
 status: verified
 created: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-28
 source:
   - raw/literature/llm-based-rec-pdf/2025_KDD_LitFM.pdf
   - raw/literature/llm-based-rec-notes/2025_KDD_LitFM.md
@@ -18,7 +18,7 @@ tags:
 # LitFM 图检索器与指令微调基座剖析
 
 - **对应文献**：[Zhang et al. (2025) LitFM](../sources/llm-based-rec/zhang-2025-litfm.md)（`Zhang2025LitFM`）
-- **关联页面**：[CiteRAG](citerag-multi-level-rag.md) | [研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
+- **关联页面**：[CiteRAG](citerag-multi-level-rag.md) | [研究点二（意图感知图检索增强推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 原版自监督图检索器核心公式与研究点二的借鉴边界
 > 以下公式描述 `LitFM` 原方法。本文第 4 章[研究点二](../own-work/rp2-intent-guided-paper-recommendation.md)仅借鉴伪查询重建与 InfoNCE/重建联合训练目标，在第 3 章融合文献表示上进行候选投影与伪查询重建，不再重复执行原版的 1 层邻域均值聚合。

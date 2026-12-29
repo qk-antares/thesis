@@ -3,7 +3,7 @@ title: "研究点三（第 5 章）：基于引文网络的学术文献个性化
 type: own-work
 status: draft
 created: 2026-11-28
-updated: 2026-11-30
+updated: 2026-12-28
 source:
   - raw/proposal/基于引文网络的学术文献个性化推荐系统.md
 tags:
@@ -15,7 +15,7 @@ tags:
 # 研究点三（第 5 章）：基于引文网络的学术文献个性化推荐系统
 
 - **对应论文章节**：第 5 章（参考[实验室结构指南](../style-guides/csu-cs-thesis-structure-guide.md#25-第-5-章-原型系统设计与实现)）
-- **集成的理论模型**：[研究点一（文献表示学习）](rp1-paper-representation-learning.md) + [研究点二（意图引导的文献推荐）](rp2-intent-guided-paper-recommendation.md)
+- **集成的理论模型**：[研究点一（文献表示学习）](rp1-paper-representation-learning.md) + [研究点二（意图感知图检索增强推荐）](rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 核心业务流程
 形成“**文献数据库构建 — 时序引文网络建模 — 文献撰写辅助 — 个性化推荐**”闭环流水线。
