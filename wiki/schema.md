@@ -22,7 +22,7 @@
 ## 2. 文件命名规范
 
 - 统一使用小写 `kebab-case.md`（英文/拼音短横线分隔，不使用空格或特殊字符）。
-- 文献源页按[七个主题类目](../raw/README.md#文献分类导航)存入 `wiki/sources/<类目>/`，与原文的 `raw/literature/<类目>-pdf/` 对应。
+- 文献源页按[七个章节前缀类目](../raw/README.md#文献分类导航)存入 `wiki/sources/<类目>/`，与原文的 `raw/literature/pdfs/<类目>/` 及 `raw/literature/notes/<类目>/` 严格一一对应。
 - 文献源页建议：`<first-author>-<year>-<short-keyword>.md`（如 `rossi-2020-tgn.md`）。
 - 方法与代码剖析建议：`<method-or-repo-slug>.md`（如 `tgn-temporal-graph-network.md`）。
 - 概念与符号页建议：`<concept-slug>.md`（如 `notation-conventions.md`、`temporal-link-prediction.md`）。
@@ -43,7 +43,7 @@ status: draft | verified | needs-review | superseded
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source:
-  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
+  - raw/literature/pdfs/01_02_02-network-based-rec/2020_arXiv_TGN.pdf
 citekey: Author2024Keyword   # 仅 source/method 适用；无则省略
 tags:
   - tag-one

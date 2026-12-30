@@ -35,4 +35,4 @@ tags:
 2. **区分表示学习与推荐任务**：第 3 章输出融合表示 $\mathbf{z}_n(t)$，链接预测与主题分类等属于候选验证任务；第 4 章再基于该表示执行召回、意图引导图扩充与重排。内积与 BPR 是当前链接预测候选任务的解码和优化选择，不再代表第 4 章推荐模型的整体架构。
 3. **对比与消融定位**：`TGN`、`TGN-TRec` 等时序方法主要用于第 3 章表示学习的对比分析，并结合纯文本、纯时序及门控/拼接融合等变体评估表示质量。具体任务、数据集和实验配置随后续方案细化确定，详见[研究点一档案](../own-work/rp1-paper-representation-learning.md)。
 
-[TGAT](../sources/gnn/xu-2020-tgat.md)提供了以查询时刻为界聚合历史邻域的另一种表示方法，原文实验使用交互网络。TGN-TRec 将带节点记忆的时序建模用于引文预测，两类实验的数据和任务见[国内外文献推荐研究对照表](survey-paper-recommendation-evidence.md)。
+[TGAT](../sources/01_02_02-network-based-rec/xu-2020-tgat.md)提供了以查询时刻为界聚合历史邻域的另一种表示方法，原文实验使用交互网络。TGN-TRec 将带节点记忆的时序建模用于引文预测，两类实验的数据和任务见[国内外文献推荐研究对照表](survey-paper-recommendation-evidence.md)。

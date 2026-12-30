@@ -5,10 +5,10 @@ status: verified
 created: 2026-11-29
 updated: 2026-12-01
 source:
-  - raw/literature/rag-pdf/2024_NeurIPS_HippoRAG.pdf
-  - raw/literature/rag-pdf/2025_ICML_HippoRAG2.pdf
-  - raw/literature/rag-notes/2024_NeurIPS_HippoRAG.md
-  - raw/literature/rag-notes/2025_ICML_HippoRAG2.md
+  - raw/literature/pdfs/01_02_03-llm-based-rec/2024_NeurIPS_HippoRAG.pdf
+  - raw/literature/pdfs/01_02_03-llm-based-rec/2025_ICML_HippoRAG2.pdf
+  - raw/literature/notes/01_02_03-llm-based-rec/2024_NeurIPS_HippoRAG.md
+  - raw/literature/notes/01_02_03-llm-based-rec/2025_ICML_HippoRAG2.md
 citekey: JimenezGutierrez2024HippoRAG
 tags:
   - method
@@ -18,7 +18,7 @@ tags:
 
 # HippoRAG 与 HippoRAG 2 联想图检索剖析
 
-- **对应文献**：[HippoRAG (NeurIPS 2024)](../sources/rag/jimenez-gutierrez-2024-hipporag.md)（`JimenezGutierrez2024HippoRAG`）、[HippoRAG 2 (ICML 2025)](../sources/rag/jimenez-gutierrez-2025-hipporag2-recommendation.md)（`JimenezGutierrez2025HippoRAG2`）
+- **对应文献**：[HippoRAG (NeurIPS 2024)](../sources/01_02_03-llm-based-rec/jimenez-gutierrez-2024-hipporag.md)（`JimenezGutierrez2024HippoRAG`）、[HippoRAG 2 (ICML 2025)](../sources/01_02_03-llm-based-rec/jimenez-gutierrez-2025-hipporag2.md)（`JimenezGutierrez2025HippoRAG2`）
 - **关联页面**：[研究点二（意图引导文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 核心设计演进（HippoRAG 1 → 2）

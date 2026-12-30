@@ -7,9 +7,9 @@ updated: 2026-12-01
 source:
   - raw/proposal/研究背景.md
   - raw/proposal/研究现状.md
-  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
-  - raw/literature/network-based-rec-pdf/2024_SDU-AAAI_TGN-TRec.pdf
-  - raw/literature/llm-based-rec-pdf/2026_WWW_CiteRAG.pdf
+  - raw/literature/pdfs/01_02_02-network-based-rec/2020_arXiv_TGN.pdf
+  - raw/literature/pdfs/01_02_02-network-based-rec/2024_SDU-AAAI_TGN-TRec.pdf
+  - raw/literature/pdfs/01_02_03-llm-based-rec/2026_WWW_CiteRAG.pdf
 tags:
   - concept
   - citation-recommendation

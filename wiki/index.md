@@ -9,81 +9,80 @@
 
 ### 基于文献内容的推荐方法（第 1.2.1 节）
 
-- [Gu et al. (2022) HAtten: 层级注意力文本编码器与 SciBERT 重排局部引文推荐](sources/content-based-rec/gu-2022-hatten.md) — 提出 `HAtten` 轻量化层级编码器双塔高速预取 + `SciBERT` 精排范式及 320 万上下文数据集（`Gu2022HAtten`）。
-- [Ghosh Roy & Han (2024) ILCiteR: 基于证据的可解释零训练局部引文推荐](sources/content-based-rec/ghosh-roy-2024-ilciter.md) — 构建 21 万历史施引原句证据库，按 Query 长度条件集成词法与 `SciBERT` 排序（`GhoshRoy2024ILCiteR`）。
-- [Context-aware Citation Recommendation（WWW 2010）](sources/content-based-rec/he-2010-contextaware.md) — 用历史施引语境估计篇级与位置级相关性。
-- [A Neural Probabilistic Model for Context Based Citation Recommendation（AAAI 2015）](sources/content-based-rec/huang-2015-npm.md) — 学习施引上下文到被引论文的条件概率。
-- [Neural Citation Network for Context-Aware Citation Recommendation（SIGIR 2017）](sources/content-based-rec/ebesu-2017-ncn.md) — 根据局部语境和作者关系为候选标题评分。
-- [Content-Based Citation Recommendation（NAACL 2018）](sources/content-based-rec/bhagavatula-2018-citeomatic.md) — 内容驱动的两阶段篇级引文推荐。
-- [SPECTER: Document-level Representation Learning using Citation-informed Transformers（ACL 2020）](sources/content-based-rec/cohan-2020-specter.md) — 以引文三元组监督篇级文本编码。
-- [Large-scale Evaluation of Transformer-based Article Encoders on the Task of Citation Recommendation（Workshop on Scholarly Document Processing 2022）](sources/content-based-rec/medic-2022-mdcr.md) — 跨领域难候选评测与词项检索基线。
-- [Multi-Vector Models with Textual Guidance for Fine-Grained Scientific Document Similarity（NAACL 2022）](sources/content-based-rec/mysore-2022-aspire.md) — 以共引句监督文献不同方面的匹配。
-- [Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings（EMNLP 2022）](sources/content-based-rec/ostendorff-2022-scincl.md) — 从引文图近邻选择对比训练样本。
-- [SciRepEval: A Multi-Format Benchmark for Scientific Document Representations（EMNLP 2023）](sources/content-based-rec/singh-2023-scirepeval.md) — 按任务形式评测并适配科学文献表示。
+- [Gu et al. (2022) HAtten: 层级注意力文本编码器与 SciBERT 重排局部引文推荐](sources/01_02_01-content-based-rec/gu-2022-hatten.md) — 提出 `HAtten` 轻量化层级编码器双塔高速预取 + `SciBERT` 精排范式及 320 万上下文数据集（`Gu2022HAtten`）。
+- [Ghosh Roy & Han (2024) ILCiteR: 基于证据的可解释零训练局部引文推荐](sources/01_02_01-content-based-rec/ghosh-roy-2024-ilciter.md) — 构建 21 万历史施引原句证据库，按 Query 长度条件集成词法与 `SciBERT` 排序（`GhoshRoy2024ILCiteR`）。
+- [Context-aware Citation Recommendation（WWW 2010）](sources/01_02_01-content-based-rec/he-2010-contextaware.md) — 用历史施引语境估计篇级与位置级相关性。
+- [A Neural Probabilistic Model for Context Based Citation Recommendation（AAAI 2015）](sources/01_02_01-content-based-rec/huang-2015-npm.md) — 学习施引上下文到被引论文的条件概率。
+- [Neural Citation Network for Context-Aware Citation Recommendation（SIGIR 2017）](sources/01_02_01-content-based-rec/ebesu-2017-ncn.md) — 根据局部语境和作者关系为候选标题评分。
+- [Content-Based Citation Recommendation（NAACL 2018）](sources/01_02_01-content-based-rec/bhagavatula-2018-citeomatic.md) — 内容驱动的两阶段篇级引文推荐。
+- [SciBERT: A Pretrained Language Model for Scientific Text（EMNLP 2019）](sources/01_02_01-content-based-rec/beltagy-2019-scibert.md) — 科学语料预训练与领域词表（首次出现于 1.2.1）。
+- [SPECTER: Document-level Representation Learning using Citation-informed Transformers（ACL 2020）](sources/01_02_01-content-based-rec/cohan-2020-specter.md) — 以引文三元组监督篇级文本编码。
+- [Large-scale Evaluation of Transformer-based Article Encoders on the Task of Citation Recommendation（Workshop on Scholarly Document Processing 2022）](sources/01_02_01-content-based-rec/medic-2022-mdcr.md) — 跨领域难候选评测与词项检索基线。
+- [Multi-Vector Models with Textual Guidance for Fine-Grained Scientific Document Similarity（NAACL 2022）](sources/01_02_01-content-based-rec/mysore-2022-aspire.md) — 以共引句监督文献不同方面的匹配。
+- [Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings（EMNLP 2022）](sources/01_02_01-content-based-rec/ostendorff-2022-scincl.md) — 从引文图近邻选择对比训练样本。
+- [SciRepEval: A Multi-Format Benchmark for Scientific Document Representations（EMNLP 2023）](sources/01_02_01-content-based-rec/singh-2023-scirepeval.md) — 按任务形式评测并适配科学文献表示。
 
 ### 基于学术网络的推荐方法（第 1.2.2 节）
 
-- [Shen et al. (2024) TGN-TRec: 基于时序图神经网络的动态引文网络论文推荐](sources/network-based-rec/shen-2024-tgn-trec.md) — 将 TGN 迁移至 31 万篇 PaperWithCode 动态引文网络，结合 SciBERT 初始化与 Graph Transformer 实现全局推荐（`Shen2024TGNTRec`）。
-- [Qiu et al. (2021) SCR-NTR: 融合网络与文本表示的科学引文推荐模型](sources/network-based-rec/qiu-2021-scr-ntr.md) — 早期 `HeGAN` 异质网与 `BERT` 摘要拼接融合及 RF 链接预测模型（`Qiu2021SCRNTR`）。
-- [Goyal et al. (2024) SymTax: 共生关系扩充与双曲分类融合的局部引文推荐](sources/network-based-rec/goyal-2024-symtax.md) — 提出预取-1跳出度共生扩充-双曲分类重排三阶段架构及 827 万 `ArSyTa` 数据集（`Goyal2024SymTax`）。
-- [ClusCite: Effective Citation Recommendation by Information Network-Based Clustering（KDD 2014）](sources/network-based-rec/ren-2014-cluscite.md) — 在异构学术网络中按兴趣群组学习相关性与权威性。
-- [Generative Adversarial Network Based Heterogeneous Bibliographic Network Representation for Personalized Citation Recommendation（AAAI 2018）](sources/network-based-rec/cai-2018-ganhbnr.md) — 结合节点内容与结构的个性化引文推荐。
-- [hyperdoc2vec: Distributed Representations of Hypertext Documents（ACL 2018）](sources/network-based-rec/han-2018-hyperdoc2vec.md) — 保留引用方向与施引语境的文献表示。
-- [Dual Attention Model for Citation Recommendation（COLING 2020）](sources/network-based-rec/zhang-2020-dacr.md) — 结合章节和已有引文的双注意力局部推荐。
-- [Recommending Missed Citations Identified by Reviewers: A New Task, Dataset and Baselines（LREC-COLING 2024）](sources/network-based-rec/long-2024-rmcnet.md) — 从同行评审中发现稿件漏引的论文。
+- [Shen et al. (2024) TGN-TRec: 基于时序图神经网络的动态引文网络论文推荐](sources/01_02_02-network-based-rec/shen-2024-tgn-trec.md) — 将 TGN 迁移至 31 万篇 PaperWithCode 动态引文网络，结合 SciBERT 初始化与 Graph Transformer 实现全局推荐（`Shen2024TGNTRec`）。
+- [Qiu et al. (2021) SCR-NTR: 融合网络与文本表示的科学引文推荐模型](sources/01_02_02-network-based-rec/qiu-2021-scr-ntr.md) — 早期 `HeGAN` 异质网与 `BERT` 摘要拼接融合及 RF 链接预测模型（`Qiu2021SCRNTR`）。
+- [Goyal et al. (2024) SymTax: 共生关系扩充与双曲分类融合的局部引文推荐](sources/01_02_02-network-based-rec/goyal-2024-symtax.md) — 提出预取-1跳出度共生扩充-双曲分类重排三阶段架构及 827 万 `ArSyTa` 数据集（`Goyal2024SymTax`）。
+- [ClusCite: Effective Citation Recommendation by Information Network-Based Clustering（KDD 2014）](sources/01_02_02-network-based-rec/ren-2014-cluscite.md) — 在异构学术网络中按兴趣群组学习相关性与权威性。
+- [Generative Adversarial Network Based Heterogeneous Bibliographic Network Representation for Personalized Citation Recommendation（AAAI 2018）](sources/01_02_02-network-based-rec/cai-2018-ganhbnr.md) — 结合节点内容与结构的个性化引文推荐。
+- [hyperdoc2vec: Distributed Representations of Hypertext Documents（ACL 2018）](sources/01_02_02-network-based-rec/han-2018-hyperdoc2vec.md) — 保留引用方向与施引语境的文献表示。
+- [Heterogeneous Graph Transformer（WWW 2020）](sources/01_02_02-network-based-rec/hu-2020-hgt.md) — 面向异构学术图的类型感知注意力与消息计算（合并原 1.2.2 与 2.1.2 笔记）。
+- [Inductive Representation Learning on Temporal Graphs（ICLR 2020）](sources/01_02_02-network-based-rec/xu-2020-tgat.md) — 基于历史邻域和时间差的归纳式图表示（首次出现于 1.2.2）。
+- [Rossi et al. (2020) TGN: 用于动态图深度学习的时序图网络](sources/01_02_02-network-based-rec/rossi-2020-tgn.md) — 提出基于节点记忆、Raw Message Store 延迟更新与 1 层时间图注意力的通用 CTDG 框架（`Rossi2020TGN`，首次出现于 1.2.2）。
+- [Dual Attention Model for Citation Recommendation（COLING 2020）](sources/01_02_02-network-based-rec/zhang-2020-dacr.md) — 结合章节和已有引文的双注意力局部推荐。
+- [Recommending Missed Citations Identified by Reviewers: A New Task, Dataset and Baselines（LREC-COLING 2024）](sources/01_02_02-network-based-rec/long-2024-rmcnet.md) — 从同行评审中发现稿件漏引的论文。
 
 ### 基于大语言模型的推荐方法（第 1.2.3 节）
 
-- [Çelik & Tekir (2025) CiteBART: 基于生成式预训练的端到端局部引文推荐](sources/llm-based-rec/celik-2025-citebart.md) — 对 `BART-base` 做作者-年份引文跨度掩码持续预训练，端到端生成局部推荐（`Celik2025CiteBART`）。
-- [Zhang et al. (2025) LitFM: 面向引文图的检索增强结构感知文献基座模型](sources/llm-based-rec/zhang-2025-litfm.md) — 提出带伪查询重建与多样性重排的自监督图检索器及 5 任务 LoRA 微调文献基座（`Zhang2025LitFM`）。
-- [Zheng et al. (2026) CiteRAG: 面向学术引文预测的多层级 RAG 基准与框架](sources/llm-based-rec/zheng-2026-citerag.md) — 提出 55 万篇三层级 CS 语料、位置级 `PACA@k` 与检索增强 `CitationRetriever-8B / Generator-30B`（`Zheng2026CiteRAG`）。
-- [Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents（EMNLP 2023）](sources/llm-based-rec/sun-2023-rankgpt.md) — 通过候选编号排列进行列表式重排。
-- [CiteME: Can Language Models Accurately Cite Scientific Claims?（NeurIPS（Datasets and Benchmarks） 2024）](sources/llm-based-rec/press-2024-citeme.md) — 检验语言模型能否还原科学论断的真实出处。
-- [LitSearch: A Retrieval Benchmark for Scientific Literature Search（EMNLP 2024）](sources/llm-based-rec/ajith-2024-litsearch.md) — 以真实调研问题比较论文检索与重排。
-- [Authority Bias in Conversational Search Engines for Academic Paper Recommendation.（EMNLP 2026）](sources/llm-based-rec/jinadu-2026-authoritybias.md) — 固定文献内容后检验大模型的权威偏好。
-- [CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation（ACL 2026）](sources/llm-based-rec/choi-2026-citeguard.md) — 以检索证据校验科学论断的引文归属。
+- [Structural Scaffolds for Citation Intent Classification in Scientific Publications（NAACL 2019）](sources/01_02_03-llm-based-rec/cohan-2019-scicite.md) — 从施引语句辨认背景、方法与结果比较意图（首次出现于 1.2.3）。
+- [Çelik & Tekir (2025) CiteBART: 基于生成式预训练的端到端局部引文推荐](sources/01_02_03-llm-based-rec/celik-2025-citebart.md) — 对 `BART-base` 做作者-年份引文跨度掩码持续预训练，端到端生成局部推荐（`Celik2025CiteBART`）。
+- [Zhang et al. (2025) LitFM: 面向引文图的检索增强结构感知文献基座模型](sources/01_02_03-llm-based-rec/zhang-2025-litfm.md) — 提出带伪查询重建与多样性重排的自监督图检索器及 5 任务 LoRA 微调文献基座（`Zhang2025LitFM`）。
+- [Zheng et al. (2026) CiteRAG: 面向学术引文预测的多层级 RAG 基准与框架](sources/01_02_03-llm-based-rec/zheng-2026-citerag.md) — 提出 55 万篇三层级 CS 语料、位置级 `PACA@k` 与检索增强 `CitationRetriever-8B / Generator-30B`（`Zheng2026CiteRAG`）。
+- [Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents（EMNLP 2023）](sources/01_02_03-llm-based-rec/sun-2023-rankgpt.md) — 通过候选编号排列进行列表式重排。
+- [CiteME: Can Language Models Accurately Cite Scientific Claims?（NeurIPS Datasets and Benchmarks 2024）](sources/01_02_03-llm-based-rec/press-2024-citeme.md) — 检验语言模型能否还原科学论断的真实出处。
+- [LitSearch: A Retrieval Benchmark for Scientific Literature Search（EMNLP 2024）](sources/01_02_03-llm-based-rec/ajith-2024-litsearch.md) — 以真实调研问题比较论文检索与重排。
+- [Jiménez Gutiérrez et al. (2024) HippoRAG: 受海马体启发的大模型长期记忆 GraphRAG 框架](sources/01_02_03-llm-based-rec/jimenez-gutierrez-2024-hipporag.md) — 结合 OpenIE 开放 KG、同义边与 PPR 实现单步多跳联想检索（`JimenezGutierrez2024HippoRAG`，首次出现于 1.2.3）。
+- [Jiménez Gutiérrez et al. (2025) HippoRAG 2: 融合段落节点与识别记忆的非参数持续学习](sources/01_02_03-llm-based-rec/jimenez-gutierrez-2025-hipporag2.md) — 引入段落节点与 Query-to-Triple 匹配及识别记忆过滤（合并原 1.2.3 与 2.3.2 笔记，`JimenezGutierrez2025HippoRAG2`）。
+- [Authority Bias in Conversational Search Engines for Academic Paper Recommendation.（EMNLP 2026）](sources/01_02_03-llm-based-rec/jinadu-2026-authoritybias.md) — 固定文献内容后检验大模型的权威偏好。
+- [CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation（ACL 2026）](sources/01_02_03-llm-based-rec/choi-2026-citeguard.md) — 以检索证据校验科学论断的引文归属。
 
-### 预训练与大语言模型技术（第 2.1 节）
+### 图表示学习方法（第 2.1 节）
 
-- [SciBERT: A Pretrained Language Model for Scientific Text（EMNLP 2019）](sources/pretrain-llm/beltagy-2019-scibert.md) — 科学语料预训练与领域词表。
-- [Transformer（NeurIPS 2017）](sources/pretrain-llm/vaswani-2017-transformer.md) — 以自注意力建立序列依赖。
-- [DAPT（ACL 2020）](sources/pretrain-llm/gururangan-2020-dapt.md) — 领域语料与任务语料上的继续预训练。
-- [QLoRA（NeurIPS 2023）](sources/pretrain-llm/dettmers-2023-qlora.md) — 量化基础权重并训练低秩适配器。
-- [PiSSA（NeurIPS 2024）](sources/pretrain-llm/meng-2024-pissa.md) — 低秩更新的初始化与主奇异分量。
-- [ModernBERT（ACL 2025）](sources/pretrain-llm/warner-2025-modernbert.md) — 局部与全局注意力交替的双向编码器。
-- [长上下文整表重排（ACL 2025）](sources/pretrain-llm/liu-2025-full-ranking.md) — 用候选编号序列监督长上下文列表重排。
-- [SemCSE-Multi（ACL 2026）](sources/pretrain-llm/brinner-2026-semcse-multi.md) — 按研究方面比较科学摘要的语义表示。
+- [采样聚合与未见节点的表示（NeurIPS 2017）](sources/02_01-gnn/hamilton-2017-graphsage.md)
+- [特征相异邻居与链接解码器（NeurIPS 2024）](sources/02_01-gnn/zhu-2024-feature-heterophily.md)
+- [逐节点控制初始特征的保留比例（AAAI 2026）](sources/02_01-gnn/shirzadi-2026-adaptive-irc.md)
+- [多条元路径的组合与标签分布学习（NeurIPS 2024）](sources/02_01-gnn/jin-2024-hgdl.md)
+- [时序邻居采样、节点记忆与批量更新（PVLDB 2022）](sources/02_01-gnn/zhou-2022-tgl.md)
+- [时间游走矩阵与节点对的相对表示（NeurIPS 2024）](sources/02_01-gnn/lu-2024-tpnet.md)
+- [长短间隔的编码与特定节点对的历史（NeurIPS 2025）](sources/02_01-gnn/yu-2025-tami.md)
 
-### 图表示学习方法（第 2.2 节）
+### 预训练与大语言模型技术（第 2.2 节）
 
-- [Rossi et al. (2020) TGN: 用于动态图深度学习的时序图网络](sources/gnn/rossi-2020-tgn.md) — 提出基于节点记忆、Raw Message Store 延迟更新与 1 层时间图注意力的通用 CTDG 框架（`Rossi2020TGN`）。
-- [Heterogeneous Graph Transformer（WWW 2020）](sources/gnn/hu-2020-hgt.md) — 面向异构学术图的类型感知注意力。
-- [Inductive Representation Learning on Temporal Graphs（ICLR 2020）](sources/gnn/xu-2020-tgat.md) — 基于历史邻域和时间差的归纳式图表示。
-- [采样聚合与未见节点的表示（NeurIPS 2017）](sources/gnn/hamilton-2017-graphsage.md)
-- [特征相异邻居与链接解码器（NeurIPS 2024）](sources/gnn/zhu-2024-feature-heterophily.md)
-- [逐节点控制初始特征的保留比例（AAAI 2026）](sources/gnn/shirzadi-2026-adaptive-irc.md)
-- [按节点与边类型计算注意力和消息（WWW 2020）](sources/gnn/hu-2020-hgt-typed-messages.md)
-- [多条元路径的组合与标签分布学习（NeurIPS 2024）](sources/gnn/jin-2024-hgdl.md)
-- [时序邻居采样、节点记忆与批量更新（PVLDB 2022）](sources/gnn/zhou-2022-tgl.md)
-- [时间游走矩阵与节点对的相对表示（NeurIPS 2024）](sources/gnn/lu-2024-tpnet.md)
-- [长短间隔的编码与特定节点对的历史（NeurIPS 2025）](sources/gnn/yu-2025-tami.md)
+- [Transformer（NeurIPS 2017）](sources/02_02-pretrain-llm/vaswani-2017-transformer.md) — 以自注意力建立序列依赖。
+- [DAPT（ACL 2020）](sources/02_02-pretrain-llm/gururangan-2020-dapt.md) — 领域语料与任务语料上的继续预训练。
+- [QLoRA（NeurIPS 2023）](sources/02_02-pretrain-llm/dettmers-2023-qlora.md) — 量化基础权重并训练低秩适配器。
+- [PiSSA（NeurIPS 2024）](sources/02_02-pretrain-llm/meng-2024-pissa.md) — 低秩更新的初始化与主奇异分量。
+- [ModernBERT（ACL 2025）](sources/02_02-pretrain-llm/warner-2025-modernbert.md) — 局部与全局注意力交替的双向编码器。
+- [长上下文整表重排（ACL 2025）](sources/02_02-pretrain-llm/liu-2025-full-ranking.md) — 用候选编号序列监督长上下文列表重排。
+- [SemCSE-Multi（ACL 2026）](sources/02_02-pretrain-llm/brinner-2026-semcse-multi.md) — 按研究方面比较科学摘要的语义表示。
 
 ### 检索增强生成（第 2.3 节）
 
-- [Jiménez Gutiérrez et al. (2024) HippoRAG: 受海马体启发的大模型长期记忆 GraphRAG 框架](sources/rag/jimenez-gutierrez-2024-hipporag.md) — 结合 OpenIE 开放 KG、同义边与 PPR 实现单步多跳联想检索，指出无关系语义 PPR 占错因 24%（`JimenezGutierrez2024HippoRAG`）。
-- [Jiménez Gutiérrez et al. (2025) HippoRAG 2: 融合段落节点与识别记忆的非参数持续学习](sources/rag/jimenez-gutierrez-2025-hipporag2-recommendation.md) — 引入段落节点与 Query-to-Triple 匹配及识别记忆过滤，全面修复初代基础 QA 退化（`JimenezGutierrez2025HippoRAG2`）。
-- [检索结果作为生成模型的潜变量（NeurIPS 2020）](sources/rag/lewis-2020-rag.md)
-- [双编码器、内积检索与困难负例（EMNLP 2020）](sources/rag/karpukhin-2020-dpr.md)
-- [用同一语言模型筛选上下文与生成回答（NeurIPS 2024）](sources/rag/yu-2024-rankrag.md)
-- [面向互补证据的段落集合选择（ACL 2025）](sources/rag/lee-2025-setr.md)
-- [从事实三元组和段落种子传播查询相关性（ICML 2025）](sources/rag/jimenez-gutierrez-2025-hipporag2.md)
-- [兼顾相关性与连通性的证据子图（NeurIPS 2024）](sources/rag/he-2024-g-retriever.md)
-- [多跳检索中的桥接证据与上下文截断（EMNLP 2026）](sources/rag/guo-2026-bdtr.md)
+- [检索结果作为生成模型的潜变量（NeurIPS 2020）](sources/02_03-rag/lewis-2020-rag.md)
+- [双编码器、内积检索与困难负例（EMNLP 2020）](sources/02_03-rag/karpukhin-2020-dpr.md)
+- [用同一语言模型筛选上下文与生成回答（NeurIPS 2024）](sources/02_03-rag/yu-2024-rankrag.md)
+- [面向互补证据的段落集合选择（ACL 2025）](sources/02_03-rag/lee-2025-setr.md)
+- [兼顾相关性与连通性的证据子图（NeurIPS 2024）](sources/02_03-rag/he-2024-g-retriever.md)
+- [多跳检索中的桥接证据与上下文截断（EMNLP 2026）](sources/02_03-rag/guo-2026-bdtr.md)
 
-### 其他资料（跨章节标注与开题资料）
+### 其他资料（拓展文献与开题资料）
 
 - [开题资料编译：研究背景与国内外研究现状基线](sources/other/proposal-background-and-survey.md) — 梳理开题背景、信息过载痛点、局部/全局推荐分类及 `[1]`–`[12]` 初始参考文献清单。
-- [Structural Scaffolds for Citation Intent Classification in Scientific Publications（NAACL 2019）](sources/other/cohan-2019-scicite.md) — 从施引语句辨认背景、方法与结果比较意图。
+- [Li & Chen (2025) SciRGC: 多粒度引文推荐与引文句偏好对齐](sources/other/li-2025-scirgc.md) — 融合协同过滤召回、意图增强重排与 CoT/DPO 引文句生成的拓展对比文献（`Li2025SciRGC`）。
 
 ## 2. 方法与代码剖析 (`methods/`)
 

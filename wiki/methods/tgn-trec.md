@@ -5,8 +5,8 @@ status: verified
 created: 2026-11-28
 updated: 2026-12-01
 source:
-  - raw/literature/network-based-rec-pdf/2024_SDU-AAAI_TGN-TRec.pdf
-  - raw/literature/network-based-rec-notes/2024_SDU-AAAI_TGN-TRec.md
+  - raw/literature/pdfs/01_02_02-network-based-rec/2024_SDU-AAAI_TGN-TRec.pdf
+  - raw/literature/notes/01_02_02-network-based-rec/2024_SDU-AAAI_TGN-TRec.md
 citekey: Shen2024TGNTRec
 tags:
   - method
@@ -17,7 +17,7 @@ tags:
 
 # TGN-TRec 动态引文网络论文推荐模型剖析
 
-- **对应文献**：[Shen et al. (2024) TGN-TRec](../sources/network-based-rec/shen-2024-tgn-trec.md)（`Shen2024TGNTRec`）
+- **对应文献**：[Shen et al. (2024) TGN-TRec](../sources/01_02_02-network-based-rec/shen-2024-tgn-trec.md)（`Shen2024TGNTRec`）
 - **底层基础**：[TGN 连续时间动态图通用架构剖析](tgn-framework.md)
 - **横向对比**：[TGN 到动态引文推荐的技术演进](../syntheses/tgn-to-citation-recommendation-evolution.md)
 
