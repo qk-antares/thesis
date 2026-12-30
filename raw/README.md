@@ -15,19 +15,19 @@
 
 ## 文献分类导航
 
-PDF 放在 `raw/literature/<类目>-pdf/`，已有精读笔记和阅读索引放在同名的 `-notes/`，编译页放在 `wiki/sources/<类目>/`。一篇论文按主要用途选一个类目。通用模型按技术基础归档，直接面向文献推荐的方法按对应的研究现状归档。例如，TGN 属于图表示学习，TGN-TRec 属于基于学术网络的推荐。
+文献目录拆分为 `raw/literature/pdfs/` 与 `raw/literature/notes/`，分别保存原始论文 PDF 与精读笔记；两侧与 `wiki/sources/` 采用完全一致的章节前缀子目录。**归档原则：按文献在正文中的首次出现位置归入单一类目**（例如 `SciBERT` 首次出现在 1.2.1，故归入 `01_02_01-content-based-rec`；`HGT` 首次出现在 1.2.2，故归入 `01_02_02-network-based-rec`；`HippoRAG 2` 首次出现在 1.2.3，故归入 `01_02_03-llm-based-rec`）。
 
-| 类目 | 章节与主题 | 论文全文 | 原始笔记 | Wiki 编译页 |
+| 目录名 | 章节与主题 | 论文全文 | 精读笔记 | Wiki 编译页 |
 | --- | --- | --- | --- | --- |
-| `content-based-rec` | 1.2.1 基于文献内容的推荐方法 | [PDF](literature/content-based-rec-pdf/) | [笔记](literature/content-based-rec-notes/) | [Wiki](../wiki/sources/content-based-rec/) |
-| `network-based-rec` | 1.2.2 基于学术网络的推荐方法 | [PDF](literature/network-based-rec-pdf/) | [笔记](literature/network-based-rec-notes/) | [Wiki](../wiki/sources/network-based-rec/) |
-| `llm-based-rec` | 1.2.3 基于大语言模型的推荐方法 | [PDF](literature/llm-based-rec-pdf/) | [笔记](literature/llm-based-rec-notes/) | [Wiki](../wiki/sources/llm-based-rec/) |
-| `pretrain-llm` | 2.1 预训练与大语言模型技术 | [PDF](literature/pretrain-llm-pdf/) | [笔记](literature/pretrain-llm-notes/) | [Wiki](../wiki/sources/pretrain-llm/) |
-| `gnn` | 2.2 图表示学习方法 | [PDF](literature/gnn-pdf/) | [笔记](literature/gnn-notes/) | [Wiki](../wiki/sources/gnn/) |
-| `rag` | 2.3 检索增强生成 | [PDF](literature/rag-pdf/) | [笔记](literature/rag-notes/) | [Wiki](../wiki/sources/rag/) |
-| `other` | 跨章节 其他资料 | [PDF](literature/other-pdf/) | [笔记](literature/other-notes/) | [Wiki](../wiki/sources/other/) |
+| `01_02_01-content-based-rec` | 1.2.1 基于文献内容的推荐方法 | [PDF](literature/pdfs/01_02_01-content-based-rec/) | [笔记](literature/notes/01_02_01-content-based-rec/) | [Wiki](../wiki/sources/01_02_01-content-based-rec/) |
+| `01_02_02-network-based-rec` | 1.2.2 基于学术网络的推荐方法 | [PDF](literature/pdfs/01_02_02-network-based-rec/) | [笔记](literature/notes/01_02_02-network-based-rec/) | [Wiki](../wiki/sources/01_02_02-network-based-rec/) |
+| `01_02_03-llm-based-rec` | 1.2.3 基于大语言模型的推荐方法 | [PDF](literature/pdfs/01_02_03-llm-based-rec/) | [笔记](literature/notes/01_02_03-llm-based-rec/) | [Wiki](../wiki/sources/01_02_03-llm-based-rec/) |
+| `02_01-gnn` | 2.1 图表示学习方法 | [PDF](literature/pdfs/02_01-gnn/) | [笔记](literature/notes/02_01-gnn/) | [Wiki](../wiki/sources/02_01-gnn/) |
+| `02_02-pretrain-llm` | 2.2 预训练与大语言模型技术 | [PDF](literature/pdfs/02_02-pretrain-llm/) | [笔记](literature/notes/02_02-pretrain-llm/) | [Wiki](../wiki/sources/02_02-pretrain-llm/) |
+| `02_03-rag` | 2.3 检索增强生成 | [PDF](literature/pdfs/02_03-rag/) | [笔记](literature/notes/02_03-rag/) | [Wiki](../wiki/sources/02_03-rag/) |
+| `other` | 拓展文献与跨主题索引 | [PDF](literature/pdfs/other/) | [笔记](literature/notes/other/) | [Wiki](../wiki/sources/other/) |
 
-`other` 收录跨章节使用的 SciCite 引用意图标注、开题资料编译页，以及当时跨主题整理的[引文推荐精读索引](literature/other-notes/citation-recommendation-index.md)和[时序图精读索引](literature/other-notes/temporal-graph-index.md)。各篇论文和笔记仍可从索引表直接打开。
+`other` 收录暂未在 1.2/2 章引用的拓展文献（如 `SciRGC`）、开题资料编译页，以及跨主题整理的历史精读索引：[引文推荐精读索引](literature/notes/other/citation-recommendation-index.md)、[时序图精读索引](literature/notes/other/temporal-graph-index.md)与[HippoRAG 系列精读索引](literature/notes/other/hipporag-index.md)。各篇论文和笔记仍可从索引表直接打开。
 
 ## 使用提示
 

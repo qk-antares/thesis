@@ -6,7 +6,7 @@ created: 2026-11-28
 updated: 2026-12-01
 source:
   - raw/proposal/研究点二：时序图增强的引文链接预测模型.md
-  - raw/literature/gnn-pdf/2020_arXiv_TGN.pdf
+  - raw/literature/pdfs/01_02_02-network-based-rec/2020_arXiv_TGN.pdf
   - thesis/profile.md
 tags:
   - concept

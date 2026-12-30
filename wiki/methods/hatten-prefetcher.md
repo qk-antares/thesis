@@ -5,8 +5,8 @@ status: verified
 created: 2026-11-29
 updated: 2026-12-28
 source:
-  - raw/literature/content-based-rec-pdf/2022_arXiv_HAtten.pdf
-  - raw/literature/content-based-rec-notes/2022_arXiv_HAtten.md
+  - raw/literature/pdfs/01_02_01-content-based-rec/2022_arXiv_HAtten.pdf
+  - raw/literature/notes/01_02_01-content-based-rec/2022_arXiv_HAtten.md
 citekey: Gu2022HAtten
 tags:
   - method
@@ -16,7 +16,7 @@ tags:
 
 # HAtten 层级注意力预取器剖析
 
-- **对应文献**：[Gu et al. (2022) HAtten](../sources/content-based-rec/gu-2022-hatten.md)（`Gu2022HAtten`）
+- **对应文献**：[Gu et al. (2022) HAtten](../sources/01_02_01-content-based-rec/gu-2022-hatten.md)（`Gu2022HAtten`）
 - **被复用与演进**：[SymTax](symtax-pipeline.md) | [研究点一（文献表示学习）](../own-work/rp1-paper-representation-learning.md) | [研究点二（意图感知的文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 双层层级注意力架构（Prefetcher）

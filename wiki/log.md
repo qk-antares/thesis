@@ -162,3 +162,11 @@
 - **Inputs**: 导师对原研究点二标题（“引用意图引导的学术文献推荐模型”）未显式体现图结构机制的修改意见及用户最终确认的新标题
 - **Pages**: 更新 `thesis/drafts/00_abstract.md`、`thesis/drafts/00_toc.md`、`thesis/profile.md`、`wiki/own-work/rp2-intent-guided-paper-recommendation.md`、`wiki/own-work/rp1-paper-representation-learning.md`、`wiki/own-work/rp3-citation-recommendation-system.md`、`wiki/methods/citerag-multi-level-rag.md`、`wiki/methods/hatten-prefetcher.md`、`wiki/methods/hipporag-ppr-memory.md`、`wiki/methods/litfm-graph-retriever.md`、`wiki/methods/symtax-pipeline.md`、`wiki/syntheses/local-citation-recommendation-paradigms.md`、`wiki/syntheses/tgn-to-citation-recommendation-evolution.md`、`wiki/index.md`
 - **Notes**: 统一将研究点二标题与第 4 章相关表述调整为“意图感知图检索增强的文献推荐模型”，同步更新中英文摘要、目录（`第 4 章`、`4.3`、`4.3.2`）、论文总档案及全库交叉引用表述，并保留原文件 slug（`rp2-intent-guided-paper-recommendation.md`）以确保历史链接稳定。
+
+## [2026-12-30] write | 调换第 2 章 2.1/2.2 节顺序并重构 `raw/literature/` 与 `wiki/sources/` 目录
+
+- **Inputs**：用户指令（调换 `2.1`/`2.2`、按 `pdfs/` + `notes/` 与章节前缀重构 `raw/literature/` 和 `wiki/sources/`、以 `/home/debian/workspace/codex/paper_read/papers/` 为准补充/覆盖精读笔记并摄入 `2025_arXiv_SciRGC`、合并重复编译页）。
+- **Pages**：
+  - 任务一：对调 [02_01_graph_representation_learning.md](../thesis/drafts/02_01_graph_representation_learning.md)（式 `2-1`–`2-4`、图 `2-1`）与 [02_02_pretraining_and_large_language_models.md](../thesis/drafts/02_02_pretraining_and_large_language_models.md)（式 `2-5`–`2-9`、图 `2-2`）及对应图片文件名；同步更新 [00_toc.md](../thesis/drafts/00_toc.md)、[01_04_thesis_organization.md](../thesis/drafts/01_04_thesis_organization.md) 与 [profile.md](../thesis/profile.md)。
+  - 任务二：重构 `raw/literature/{pdfs,notes}/{01_02_01-content-based-rec,01_02_02-network-based-rec,01_02_03-llm-based-rec,02_01-gnn,02_02-pretrain-llm,02_03-rag,other}/`，共归档 55 篇 PDF（新增 `2025_arXiv_SciRGC.pdf`）与 54 份 Markdown（44 份外部笔记覆盖/补全，保留 6 份工作区独有论文笔记与 4 份索引/专题笔记）；同步将 `wiki/sources/` 目录重命名并按首次出现位置归档，合并 `Hu2020HGT` 与 `JimenezGutierrez2025HippoRAG2` 重复页，新增 [li-2025-scirgc.md](sources/other/li-2025-scirgc.md) 及 BibTeX 条目 `Li2025SciRGC`；同步更新 [index.md](index.md)、[schema.md](schema.md)、[raw/README.md](../raw/README.md) 与 `wiki-ingest` 技能规范。
+- **Notes**：正文第 1.2 与第 2 章共引用 54 篇不重复文献，54 篇 PDF 100% 归位且 0 错位、0 重复；其中 5 篇（`TGAT`、`LitSearch`、`GraphSAGE`、`TGL`、`Transformer`）在两边笔记目录中均暂无精读笔记。

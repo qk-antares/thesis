@@ -14,7 +14,8 @@ status: verified
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source:
-  - raw/literature/<类目>-pdf/<filename>.pdf
+  - raw/literature/pdfs/<类目>/<filename>.pdf
+  - raw/literature/notes/<类目>/<filename>.md
 citekey: Author2024Slug
 tags:
   - literature
@@ -25,7 +26,7 @@ tags:
 
 - **作者与发表信息**：Author1, Author2, ... (Venue Year)
 - **Citekey**：`Author2024Slug`（见 [references.bib](../../../thesis/references.bib)）
-- **原文位置**：`raw/literature/<类目>-pdf/<filename>.pdf`
+- **原文位置**：`raw/literature/pdfs/<类目>/<filename>.pdf` · `raw/literature/notes/<类目>/<filename>.md`
 
 ## 1. 研究动机与解决的核心痛点
 - ...
@@ -56,7 +57,7 @@ status: verified
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source:
-  - raw/literature/<类目>-pdf/<paper>.pdf
+  - raw/literature/pdfs/<类目>/<paper>.pdf
   - raw/code/<repo-dir>
 citekey: Author2024Slug
 tags:

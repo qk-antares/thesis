@@ -37,5 +37,5 @@ raw/code/**/*.ckpt
 raw/code/**/*.bin
 raw/code/**/*.safetensors
 
-demo/dist
-demo/node_modules
+demo/node_modules/
+demo/dist/

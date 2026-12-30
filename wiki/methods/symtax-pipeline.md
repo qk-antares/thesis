@@ -5,8 +5,8 @@ status: verified
 created: 2026-11-29
 updated: 2026-12-28
 source:
-  - raw/literature/network-based-rec-pdf/2024_ACL_SymTax.pdf
-  - raw/literature/network-based-rec-notes/2024_ACL_SymTax.md
+  - raw/literature/pdfs/01_02_02-network-based-rec/2024_ACL_SymTax.pdf
+  - raw/literature/notes/01_02_02-network-based-rec/2024_ACL_SymTax.md
 citekey: Goyal2024SymTax
 tags:
   - method
@@ -16,7 +16,7 @@ tags:
 
 # SymTax 三阶段局部引文推荐剖析
 
-- **对应文献**：[Goyal et al. (2024) SymTax](../sources/network-based-rec/goyal-2024-symtax.md)（`Goyal2024SymTax`）
+- **对应文献**：[Goyal et al. (2024) SymTax](../sources/01_02_02-network-based-rec/goyal-2024-symtax.md)（`Goyal2024SymTax`）
 - **核心参照**：[HAtten](hatten-prefetcher.md) | [研究点二（意图感知的文献推荐）](../own-work/rp2-intent-guided-paper-recommendation.md)
 
 ## 1. 三阶段流水线设计

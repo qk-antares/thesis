@@ -45,7 +45,7 @@ tags:
 - `[1]` 国务院 (2025) — 《关于深入实施“人工智能+”行动的意见》 `[政策文件]`
 - `[2]` 中国科技论文统计与分析课题组 (2025) — 2023年中国科技论文统计与分析简报
 - `[3]` Liu et al. (SIGIR 2024) — SelfGNN（引用作信息过载背景）
-- `[4]` Shen et al. (SDU@AAAI 2024) — **已核验原文**：[TGN-TRec](../network-based-rec/shen-2024-tgn-trec.md)
+- `[4]` Shen et al. (SDU@AAAI 2024) — **已核验原文**：[TGN-TRec](../01_02_02-network-based-rec/shen-2024-tgn-trec.md)
 - `[5]` 扎法 (2021, 东南大学博论) — 基于异构网络嵌入的个性化研究论文推荐 `[待摄入原文]`
 - `[6]` Zhang et al. (KBS 2025) — Enhanced TGN for predicting future citations `[高度相关，建议后续摄入原文]`
 - `[7]` Devlin et al. (NAACL 2019) — BERT `[基础模型]`
